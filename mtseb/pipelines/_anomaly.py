@@ -4,7 +4,12 @@ For each series: window = 2 x the period of the train part, clipped to 32-512 po
 stride = window / 4. A window's score is the mean cosine distance to its 5 nearest windows
 that lie fully in the train part. A point's score is the highest score of the windows that
 cover it. No labels are used and nothing is trained.
+
+A series whose train part holds 5 or fewer full windows cannot be scored and is skipped
+(owner decision 2026-12-07); the dataset score is the mean over the scored series.
 """
+
+import logging
 
 import numpy as np
 
@@ -24,6 +29,8 @@ MAX_WINDOW = 512
 STRIDE_DIVISOR = 4
 NEIGHBOURS = 5
 ROW_BLOCK = 4096
+
+logger = logging.getLogger(__name__)
 
 
 def window_scores(vectors: np.ndarray, is_reference: np.ndarray) -> np.ndarray:
@@ -79,12 +86,26 @@ def score_anomaly(labels: np.ndarray, scores: np.ndarray, period: int) -> dict[s
     }
 
 
-def run_anomaly_series(series: AnomalySeries, embed: Embed) -> dict[str, float]:
-    """Score one series and return its VUS-PR and AUC-PR with the window settings used."""
+def run_anomaly_series(series: AnomalySeries, embed: Embed) -> dict[str, float] | None:
+    """Score one series and return its VUS-PR and AUC-PR with the window settings used.
+
+    Returns ``None`` (the series is skipped, nothing is encoded) when its train part holds
+    too few full windows for the nearest-neighbour score.
+    """
     period = estimate_period(series.values[0, : series.train_end])
     window = window_length(period, minimum=MIN_WINDOW, maximum=MAX_WINDOW)
     length = series.values.shape[1]
     starts = window_starts(length, window, max(1, window // STRIDE_DIVISOR))
+    train_windows = int(np.count_nonzero(starts + window <= series.train_end))
+    if train_windows <= NEIGHBOURS:
+        logger.warning(
+            "%s: skipped, the train part holds %d windows of %d points (more than %d needed)",
+            series.name,
+            train_windows,
+            window,
+            NEIGHBOURS,
+        )
+        return None
     vectors = embed(f"{series.name}-w{window}", cut_windows(series.values, starts, window))
     scores = window_scores(vectors, starts + window <= series.train_end)
     result = score_anomaly(series.labels, point_scores(scores, starts, window, length), period)
@@ -92,10 +113,31 @@ def run_anomaly_series(series: AnomalySeries, embed: Embed) -> dict[str, float]:
 
 
 def run_anomaly(data: list[AnomalySeries], embed: Embed) -> dict[str, object]:
-    """Score every series of a dataset; the dataset score is the mean over its series."""
-    per_series = {series.name: run_anomaly_series(series, embed) for series in data}
+    """Score every series of a dataset; the dataset score is the mean over the scored series.
+
+    Raises
+    ------
+    MetadataError
+        If every series is skipped for having too few train windows.
+    """
+    per_series: dict[str, dict[str, float]] = {}
+    skipped: list[str] = []
+    for series in data:
+        result = run_anomaly_series(series, embed)
+        if result is None:
+            skipped.append(series.name)
+        else:
+            per_series[series.name] = result
+    if not per_series:
+        raise MetadataError(
+            f"every series ({len(data)}) has a train part with too few windows; anomaly scoring "
+            f"needs more than {NEIGHBOURS}"
+        )
     return {
         "vus_pr": float(np.mean([result["vus_pr"] for result in per_series.values()])),
         "auc_pr": float(np.mean([result["auc_pr"] for result in per_series.values()])),
+        "n_series": len(data),
+        "n_series_skipped": len(skipped),
+        "skipped_series": skipped,
         "per_series": per_series,
     }

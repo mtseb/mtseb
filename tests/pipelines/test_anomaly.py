@@ -58,3 +58,38 @@ def test_a_clear_anomaly_is_found() -> None:
     assert isinstance(per_series, dict)
     assert per_series["sine"]["period"] == 50
     assert per_series["sine"]["window"] == 100
+
+
+def sine_series(name: str, train_end: int) -> AnomalySeries:
+    t = np.arange(3000)
+    values = np.sin(2 * np.pi * t / 50)[np.newaxis, :].astype(np.float32)
+    labels = np.zeros(len(t), dtype=np.int8)
+    values[0, 2500:2600] = 3.0
+    labels[2500:2600] = 1
+    return AnomalySeries(name=name, values=values, labels=labels, train_end=train_end)
+
+
+def test_a_series_with_too_few_train_windows_is_skipped() -> None:
+    # Window 100, stride 25: a train part of 200 points holds 5 full windows (too few).
+    scored, short = sine_series("long", 2000), sine_series("short", 200)
+    both = run_anomaly([scored, short], identity_embed)
+    alone = run_anomaly([scored], identity_embed)
+    assert both["vus_pr"] == alone["vus_pr"]
+    assert both["auc_pr"] == alone["auc_pr"]
+    assert both["n_series"] == 2
+    assert both["n_series_skipped"] == 1
+    assert both["skipped_series"] == ["short"]
+    per_series = both["per_series"]
+    assert isinstance(per_series, dict)
+    assert list(per_series) == ["long"]
+
+
+def test_a_series_with_six_train_windows_is_scored() -> None:
+    result = run_anomaly([sine_series("six", 225)], identity_embed)
+    assert result["n_series_skipped"] == 0
+    assert result["skipped_series"] == []
+
+
+def test_a_dataset_whose_every_series_is_skipped_fails() -> None:
+    with pytest.raises(MetadataError, match="too few windows"):
+        run_anomaly([sine_series("a", 200), sine_series("b", 100)], identity_embed)

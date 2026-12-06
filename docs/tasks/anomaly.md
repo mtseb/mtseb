@@ -19,5 +19,10 @@ Scores per series: **VUS-PR** (main; aeon's `range_pr_vus_score` with buffers up
 and AUC-PR. The dataset score is the mean over its series; per-series scores, periods and
 windows are stored.
 
+A series whose train part holds 5 or fewer full windows cannot have 5 neighbours and is skipped
+(owner decision 2026-12-07); the dataset score is then the mean over the scored series, the
+result stores `n_series`, `n_series_skipped` and `skipped_series`, and a dataset whose every
+series is skipped fails.
+
 Open point: TSB-AD computes VUS-PR with its own code; MTSEB uses aeon's implementation of the
 same measure (Paparrizos et al., 2022). A parity check against TSB-AD's code is still to do.

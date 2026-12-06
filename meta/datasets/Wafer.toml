@@ -1,0 +1,28 @@
+name = "Wafer"
+description = "Wafer: classification dataset of the UCR archive (archive problem type SENSOR), 1000 train and 6164 test series."
+source = "tsml"
+archive = "UCR"
+types = ["Classification"]
+domain = "Industry"
+signal = "Physical sensor"
+channels = "univariate"
+length = 152
+revision = "zenodo:11198387"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/11198387"
+reference = "Dau et al. 2019, The UCR time series archive, doi:10.1109/JAS.2019.1911747"
+mentions = 557
+downloads = 4839
+decision = "out"
+reason = "saturated (HC2 1.000 >= 0.99)"
+
+[[files]]
+name = "Wafer_TRAIN.ts"
+url = "https://zenodo.org/api/records/11198387/files/Wafer_TRAIN.ts/content"
+checksum = "md5:02a3160202b18f39bd6c17df5b2247a1"
+
+[[files]]
+name = "Wafer_TEST.ts"
+url = "https://zenodo.org/api/records/11198387/files/Wafer_TEST.ts/content"
+checksum = "md5:fb5dde761a1e319bc7d1ffff91da9e86"

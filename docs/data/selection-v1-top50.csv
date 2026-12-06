@@ -1,0 +1,132 @@
+type,rank,dataset,mentions,downloads,test,basis
+classification,1,ECG200,596,5764,100,mentions
+classification,2,ECG5000,471,6734,4500,mentions
+classification,3,Adiac,426,2867,391,mentions
+classification,4,FordA,386,5256,1320,mentions
+classification,5,ItalyPowerDemand,358,1739,1029,mentions
+classification,6,MoteStrain,351,2397,1252,mentions
+classification,7,Earthquakes,641,2816,139,downloads (common word)
+classification,8,Mallat,350,1570,2345,mentions
+classification,9,ArrowHead,336,1524,175,mentions
+classification,10,Heartbeat,707,2619,205,downloads (common word)
+classification,11,SwedishLeaf,327,2212,625,mentions
+classification,12,OSULeaf,324,1313,242,mentions
+classification,13,ElectricDevices,306,2806,7711,mentions
+classification,14,MedicalImages,299,1912,760,mentions
+classification,15,StarLightCurves,299,1984,8236,mentions
+classification,16,FacesUCR,292,2066,2050,mentions
+classification,17,Libras,292,2215,180,mentions
+classification,18,FordB,290,2502,810,mentions
+classification,19,SelfRegulationSCP1,274,2372,293,mentions
+classification,20,Fish,794,2300,175,downloads (common word)
+classification,21,DiatomSizeReduction,264,2020,306,mentions
+classification,22,NATOPS,264,2807,180,mentions
+classification,23,Ham,631,2278,105,downloads (common word)
+classification,24,ERing,259,2230,270,mentions
+classification,25,Computers,4043,2266,250,downloads (common word)
+classification,26,EthanolConcentration,256,2158,263,mentions
+classification,27,FaceDetection,246,2297,3524,mentions
+classification,28,ChlorineConcentration,245,2590,3840,mentions
+classification,29,Strawberry,315,2120,370,downloads (common word)
+classification,30,HandOutlines,242,1502,370,mentions
+classification,31,InlineSkate,236,1515,550,mentions
+classification,32,RacketSports,230,2302,152,mentions
+classification,33,CricketX,224,2415,390,mentions
+classification,34,ShapesAll,222,1675,600,mentions
+classification,35,ToeSegmentation1,220,1991,228,mentions
+classification,36,ToeSegmentation2,214,1460,130,mentions
+classification,37,LSST,209,1444,2466,mentions
+classification,38,Crop,1011,1955,16800,downloads (common word)
+classification,39,Handwriting,419,1941,850,downloads (common word)
+classification,40,Yoga,397,1865,3000,downloads (common word)
+classification,41,Chinatown,201,6764,343,mentions
+classification,42,SonyAIBORobotSurface1,199,54198,601,mentions
+classification,43,Symbols,1560,1831,995,downloads (common word)
+classification,44,EigenWorms,197,2094,131,mentions
+classification,45,InsectWingbeatSound,193,1601,1980,mentions
+classification,46,ScreenType,191,1421,375,mentions
+classification,47,PowerCons,188,1504,180,mentions
+classification,48,WordSynonyms,184,1459,638,mentions
+classification,49,PhalangesOutlinesCorrect,180,1547,858,mentions
+classification,50,UWaveGestureLibraryAll,180,1530,3582,mentions
+clustering,1,ECG5000,471,6734,4500,mentions
+clustering,2,Adiac,426,2867,391,mentions
+clustering,3,FordA,386,5256,1320,mentions
+clustering,4,ItalyPowerDemand,358,1739,1029,mentions
+clustering,5,MoteStrain,351,2397,1252,mentions
+clustering,6,Mallat,350,1570,2345,mentions
+clustering,7,SwedishLeaf,327,2212,625,mentions
+clustering,8,ElectricDevices,306,2806,7711,mentions
+clustering,9,MedicalImages,299,1912,760,mentions
+clustering,10,StarLightCurves,299,1984,8236,mentions
+clustering,11,FacesUCR,292,2066,2050,mentions
+clustering,12,FordB,290,2502,810,mentions
+clustering,13,DiatomSizeReduction,264,2020,306,mentions
+clustering,14,FaceDetection,246,2297,3524,mentions
+clustering,15,ChlorineConcentration,245,2590,3840,mentions
+clustering,16,Strawberry,315,2120,370,downloads (common word)
+clustering,17,HandOutlines,242,1502,370,mentions
+clustering,18,InlineSkate,236,1515,550,mentions
+clustering,19,CricketX,224,2415,390,mentions
+clustering,20,ShapesAll,222,1675,600,mentions
+clustering,21,LSST,209,1444,2466,mentions
+clustering,22,Crop,1011,1955,16800,downloads (common word)
+clustering,23,Handwriting,419,1941,850,downloads (common word)
+clustering,24,Yoga,397,1865,3000,downloads (common word)
+clustering,25,Chinatown,201,6764,343,mentions
+clustering,26,SonyAIBORobotSurface1,199,54198,601,mentions
+clustering,27,Symbols,1560,1831,995,downloads (common word)
+clustering,28,InsectWingbeatSound,193,1601,1980,mentions
+clustering,29,ScreenType,191,1421,375,mentions
+clustering,30,WordSynonyms,184,1459,638,mentions
+clustering,31,PhalangesOutlinesCorrect,180,1547,858,mentions
+clustering,32,UWaveGestureLibraryAll,180,1530,3582,mentions
+clustering,33,SonyAIBORobotSurface2,178,1946,953,mentions
+clustering,34,Phoneme,315,1573,1896,downloads (common word)
+clustering,35,Haptics,279,1572,308,downloads (common word)
+clustering,36,LargeKitchenAppliances,170,1592,375,mentions
+clustering,37,SmallKitchenAppliances,169,1321,375,mentions
+clustering,38,NonInvasiveFetalECGThorax1,135,1568,1965,mentions
+clustering,39,EthanolLevel,128,1329,500,mentions
+clustering,40,EOGHorizontalSignal,110,1600,362,mentions
+clustering,41,PhonemeSpectra,109,1452,3353,mentions
+clustering,42,SemgHandGenderCh2,104,1117,600,mentions
+clustering,43,MelbournePedestrian_nmv,103,1606,2319,mentions
+clustering,44,MixedShapesRegularTrain,96,1131,2425,mentions
+clustering,45,PLAID_eq,82,1429,537,mentions
+clustering,46,AllGestureWiimoteX_eq,79,1939,700,mentions
+clustering,47,SharePriceIncrease,17,182,966,mentions
+clustering,48,KeplerLightCurves,11,421,399,mentions
+clustering,49,ElectricDeviceDetection,8,193,3768,mentions
+clustering,50,AconityMINIPrinterLarge_eq,2,419,1184,mentions
+regression,1,PPGDalia_eq,22,144,21482,mentions
+regression,2,BenzeneConcentration_nmv,21,513,5163,mentions
+regression,3,FloodModeling1,21,52999,202,mentions
+regression,4,BeijingPM10Quality_nmv,17,256,5048,mentions
+regression,5,LiveFuelMoistureContent,17,153,1510,mentions
+regression,6,HouseholdPowerConsumption1_nmv,14,2217,686,mentions
+regression,7,NewsHeadlineSentiment,12,98,24951,mentions
+regression,8,WindTurbinePower,5,92,256,mentions
+regression,9,CalciumConcentration,5,63,191,mentions
+regression,10,ChilledWaterPredictor,4,77,138,mentions
+regression,11,ElectricityPredictor,4,143,243,mentions
+regression,12,HotwaterPredictor,4,74,106,mentions
+regression,13,SolarRadiationAndalusia_nmv,4,138,202,mentions
+regression,14,DhakaHourlyAirQuality,4,74,621,mentions
+regression,15,IronConcentration,4,71,184,mentions
+regression,16,PrecipitationAndalusia_nmv,4,137,202,mentions
+regression,17,SierraNevadaMountainsSnow,4,70,150,mentions
+regression,18,VentilatorPressure,4,62,22635,mentions
+regression,19,OccupancyDetectionLight,3,71,103,mentions
+regression,20,TetuanEnergyConsumption,3,183,110,mentions
+regression,21,AluminiumConcentration,3,80,189,mentions
+regression,22,BeijingIntAirportPM25Quality,3,60,472,mentions
+regression,23,DailyTemperatureLatitude,3,81,11760,mentions
+regression,24,MadridPM10Quality_nmv,3,126,2077,mentions
+regression,25,MetroInterstateTrafficVolume,3,63,365,mentions
+regression,26,ParkingBirmingham_eq,3,6237,597,mentions
+regression,27,PhosphorusConcentration,3,70,675,mentions
+regression,28,ElectricMotorTemperature,3,102,6645,mentions
+regression,29,GasSensorArrayEthanol,3,89,140,mentions
+regression,30,WaveDataTension,3,74,568,mentions
+regression,31,LPGasMonitoringHomeActivity,2,69,865,mentions

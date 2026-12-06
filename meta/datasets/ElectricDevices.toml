@@ -1,0 +1,28 @@
+name = "ElectricDevices"
+description = "ElectricDevices: classification dataset of the UCR archive (archive problem type DEVICE), 8926 train and 7711 test series."
+source = "tsml"
+archive = "UCR"
+types = ["Classification", "Clustering"]
+domain = "Energy"
+signal = "Electrical power"
+channels = "univariate"
+length = 96
+revision = "zenodo:11190880"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/11190880"
+reference = "Dau et al. 2019, The UCR time series archive, doi:10.1109/JAS.2019.1911747"
+mentions = 306
+downloads = 2806
+decision = "in"
+reason = "v1 classification rank 13 by references; v1 clustering rank 8 by references"
+
+[[files]]
+name = "ElectricDevices_TRAIN.ts"
+url = "https://zenodo.org/api/records/11190880/files/ElectricDevices_TRAIN.ts/content"
+checksum = "md5:8d3995f89026af26a56b3841fdb10f12"
+
+[[files]]
+name = "ElectricDevices_TEST.ts"
+url = "https://zenodo.org/api/records/11190880/files/ElectricDevices_TEST.ts/content"
+checksum = "md5:7fc54f2fb8bedc88ee4ebbadd0e47c40"

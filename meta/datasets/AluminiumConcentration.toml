@@ -1,0 +1,28 @@
+name = "AluminiumConcentration"
+description = "AluminiumConcentration: regression dataset of the TSER archive, 440 train and 189 test series."
+source = "tsml"
+archive = "TSER"
+types = ["Regression"]
+domain = "Environment"
+signal = "Spectrum"
+channels = "univariate"
+length = 2542
+revision = "zenodo:11235367"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/11235367"
+reference = "Tan et al. 2021, Time series extrinsic regression, doi:10.1007/s10618-021-00745-9"
+mentions = 3
+downloads = 80
+decision = "in"
+reason = "v1 regression rank 21 by references"
+
+[[files]]
+name = "AluminiumConcentration_TRAIN.ts"
+url = "https://zenodo.org/api/records/11235367/files/AluminiumConcentration_TRAIN.ts/content"
+checksum = "md5:1f8af77bb16657596df2c5aa3b30c7be"
+
+[[files]]
+name = "AluminiumConcentration_TEST.ts"
+url = "https://zenodo.org/api/records/11235367/files/AluminiumConcentration_TEST.ts/content"
+checksum = "md5:56abfe35a929c1ccd6eae04284c81785"

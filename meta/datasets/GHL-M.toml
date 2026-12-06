@@ -1,0 +1,31 @@
+name = "GHL-M"
+description = "GHL series of TSB-AD-M: 23 evaluation series, length 175001 to 200001."
+source = "tsbad"
+archive = "TSB-AD"
+types = ["Anomaly"]
+domain = "Industry"
+signal = "Physical sensor"
+channels = "multivariate"
+length = 200001
+revision = "tsb-ad:303dffb"
+license = "none stated"
+license_use = "open"
+license_source = "https://kas.pr/ics-research/dataset_ghl_1"
+reference = "Liu and Paparrizos 2024, The elephant in the room: towards a reliable time-series anomaly detection benchmark (TSB-AD), NeurIPS Datasets and Benchmarks"
+mentions = 55
+decision = "out"
+reason = "no licence stated by the source"
+
+[parameters]
+tsbad_source = "GHL"
+variant = "M"
+
+[[files]]
+name = "TSB-AD-M.zip"
+url = "https://www.thedatum.org/datasets/TSB-AD-M.zip"
+checksum = "md5:bbcecf9c561669eefc84888789776f58"
+
+[[files]]
+name = "TSB-AD-M-Eva.csv"
+url = "https://raw.githubusercontent.com/TheDatumOrg/TSB-AD/303dffbfc11612995b17b06633f8c9d0ea0e38e5/Datasets/File_List/TSB-AD-M-Eva.csv"
+checksum = "md5:89c38b0042635ef85f3c849085e70481"

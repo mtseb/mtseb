@@ -1,0 +1,28 @@
+name = "ParkingBirmingham_eq"
+description = "ParkingBirmingham_eq: regression dataset of the TSER archive, 1391 train and 597 test series."
+source = "tsml"
+archive = "TSER"
+types = ["Regression"]
+domain = "Transport"
+signal = "Count/Traffic"
+channels = "univariate"
+length = 14
+revision = "zenodo:11236708"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/11236708"
+reference = "Tan et al. 2021, Time series extrinsic regression, doi:10.1007/s10618-021-00745-9"
+mentions = 3
+downloads = 6237
+decision = "in"
+reason = "v1 regression rank 26 by references"
+
+[[files]]
+name = "ParkingBirmingham_eq_TRAIN.ts"
+url = "https://zenodo.org/api/records/11236708/files/ParkingBirmingham_eq_TRAIN.ts/content"
+checksum = "md5:86c02fdff0f6c30ccb7cefdd90062431"
+
+[[files]]
+name = "ParkingBirmingham_eq_TEST.ts"
+url = "https://zenodo.org/api/records/11236708/files/ParkingBirmingham_eq_TEST.ts/content"
+checksum = "md5:be2d578ecb770e7662fc6a9829c3cdad"

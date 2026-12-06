@@ -1,0 +1,28 @@
+name = "PenDigits"
+description = "PenDigits: classification dataset of the UEA archive (archive problem type MOTION), 7494 train and 3498 test series."
+source = "tsml"
+archive = "UEA"
+types = ["Classification"]
+domain = "Human activity"
+signal = "Motion/IMU"
+channels = "multivariate"
+length = 8
+revision = "zenodo:11206259"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/11206259"
+reference = "Bagnall et al. 2018, The UEA multivariate time series classification archive, arXiv:1811.00075"
+mentions = 217
+downloads = 1644
+decision = "out"
+reason = "saturated (HC2 0.996 >= 0.99)"
+
+[[files]]
+name = "PenDigits_TRAIN.ts"
+url = "https://zenodo.org/api/records/11206259/files/PenDigits_TRAIN.ts/content"
+checksum = "md5:298eeeb97901e55e65e8e0515b89a7e3"
+
+[[files]]
+name = "PenDigits_TEST.ts"
+url = "https://zenodo.org/api/records/11206259/files/PenDigits_TEST.ts/content"
+checksum = "md5:f358d239452a75b0de6a837f2df3b31a"

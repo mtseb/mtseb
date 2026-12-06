@@ -1,0 +1,28 @@
+name = "NATOPS"
+description = "NATOPS: classification dataset of the UEA archive (archive problem type HAR), 180 train and 180 test series."
+source = "tsml"
+archive = "UEA"
+types = ["Classification"]
+domain = "Human activity"
+signal = "Motion/IMU"
+channels = "multivariate"
+length = 51
+revision = "zenodo:11206248"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/11206248"
+reference = "Bagnall et al. 2018, The UEA multivariate time series classification archive, arXiv:1811.00075"
+mentions = 264
+downloads = 2807
+decision = "in"
+reason = "v1 classification rank 22 by references"
+
+[[files]]
+name = "NATOPS_TRAIN.ts"
+url = "https://zenodo.org/api/records/11206248/files/NATOPS_TRAIN.ts/content"
+checksum = "md5:9638c27c76d8a7d8be585f6b03b6c022"
+
+[[files]]
+name = "NATOPS_TEST.ts"
+url = "https://zenodo.org/api/records/11206248/files/NATOPS_TEST.ts/content"
+checksum = "md5:b4fdd06b13f16ef24f9e2aa23fe112d3"

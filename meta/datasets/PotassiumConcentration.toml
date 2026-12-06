@@ -1,0 +1,28 @@
+name = "PotassiumConcentration"
+description = "PotassiumConcentration: regression dataset of the TSER archive, 1561 train and 669 test series."
+source = "tsml"
+archive = "TSER"
+types = ["Regression"]
+domain = "Environment"
+signal = "Spectrum"
+channels = "univariate"
+length = 3578
+revision = "zenodo:11236720"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/11236720"
+reference = "Tan et al. 2021, Time series extrinsic regression, doi:10.1007/s10618-021-00745-9"
+mentions = 3
+downloads = 69
+decision = "out"
+reason = "same input series as PhosphorusConcentration (one per family)"
+
+[[files]]
+name = "PotassiumConcentration_TRAIN.ts"
+url = "https://zenodo.org/api/records/11236720/files/PotassiumConcentration_TRAIN.ts/content"
+checksum = "md5:b38c9eccadafde6bba70889985b0f687"
+
+[[files]]
+name = "PotassiumConcentration_TEST.ts"
+url = "https://zenodo.org/api/records/11236720/files/PotassiumConcentration_TEST.ts/content"
+checksum = "md5:41dc0dafd7753d95a14048a87a108091"

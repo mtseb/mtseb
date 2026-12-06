@@ -1,0 +1,28 @@
+name = "InlineSkate"
+description = "InlineSkate: classification dataset of the UCR archive (archive problem type MOTION), 100 train and 550 test series."
+source = "tsml"
+archive = "UCR"
+types = ["Classification", "Clustering"]
+domain = "Human activity"
+signal = "Motion/IMU"
+channels = "univariate"
+length = 1882
+revision = "zenodo:11197575"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/11197575"
+reference = "Dau et al. 2019, The UCR time series archive, doi:10.1109/JAS.2019.1911747"
+mentions = 236
+downloads = 1515
+decision = "in"
+reason = "v1 classification rank 31 by references; v1 clustering rank 18 by references"
+
+[[files]]
+name = "InlineSkate_TRAIN.ts"
+url = "https://zenodo.org/api/records/11197575/files/InlineSkate_TRAIN.ts/content"
+checksum = "md5:184be0f74469768dcfe0054d286c8477"
+
+[[files]]
+name = "InlineSkate_TEST.ts"
+url = "https://zenodo.org/api/records/11197575/files/InlineSkate_TEST.ts/content"
+checksum = "md5:5b4c11c4398179b9c500df1ccd356e1c"

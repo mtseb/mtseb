@@ -1,0 +1,28 @@
+name = "VentilatorPressure"
+description = "VentilatorPressure: regression dataset of the TSER archive, 52815 train and 22635 test series."
+source = "tsml"
+archive = "TSER"
+types = ["Regression"]
+domain = "Health"
+signal = "Simulated"
+channels = "multivariate"
+length = 80
+revision = "zenodo:11236769"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/11236769"
+reference = "Tan et al. 2021, Time series extrinsic regression, doi:10.1007/s10618-021-00745-9"
+mentions = 4
+downloads = 62
+decision = "in"
+reason = "v1 regression rank 18 by references"
+
+[[files]]
+name = "VentilatorPressure_TRAIN.ts"
+url = "https://zenodo.org/api/records/11236769/files/VentilatorPressure_TRAIN.ts/content"
+checksum = "md5:b31aea4f9cca39612278bacb21ca8ea4"
+
+[[files]]
+name = "VentilatorPressure_TEST.ts"
+url = "https://zenodo.org/api/records/11236769/files/VentilatorPressure_TEST.ts/content"
+checksum = "md5:ac66ae20ba53dafb7ccfdc2fa2cb5ac3"

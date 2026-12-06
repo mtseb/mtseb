@@ -1,0 +1,25 @@
+name = "HAS"
+description = "Human Activity Segmentation challenge (ECML/PKDD 2023): 250 smartphone recordings, accelerometer and magnetometer (6 channels), length 340 to 41465, one annotation each."
+source = "has"
+archive = "HAS"
+types = ["Segmentation"]
+domain = "Human activity"
+signal = "Motion/IMU"
+channels = "multivariate"
+length = 4985
+revision = "has:a77bf78"
+license = "CC BY-NC-SA 4.0"
+license_use = "research-only"
+license_source = "https://github.com/patrickzib/human_activity_segmentation_challenge/blob/a77bf78/README.md"
+reference = "Ermshaus et al. 2023, Human Activity Segmentation Challenge, ECML/PKDD 2023 discovery challenge"
+mentions = 7
+decision = "in"
+reason = "v1 segmentation; only multivariate segmentation set with real annotations"
+
+[parameters]
+margin_fraction = 0.01
+
+[[files]]
+name = "has2023_master.csv.zip"
+url = "https://raw.githubusercontent.com/patrickzib/human_activity_segmentation_challenge/a77bf78d1ff7e7115e64b2214da809660f99d943/datasets/has2023_master.csv.zip"
+checksum = "md5:9f5e7e0ce72469431d5a1c62a2fba304"

@@ -1,0 +1,28 @@
+name = "ProximalPhalanxOutlineCorrect"
+description = "ProximalPhalanxOutlineCorrect: classification dataset of the UCR archive (archive problem type IMAGE), 600 train and 291 test series."
+source = "tsml"
+archive = "UCR"
+types = ["Classification"]
+domain = "Image-derived"
+signal = "Shape outline"
+channels = "univariate"
+length = 80
+revision = "zenodo:11197968"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/11197968"
+reference = "Dau et al. 2019, The UCR time series archive, doi:10.1109/JAS.2019.1911747"
+mentions = 177
+downloads = 1576
+decision = "out"
+reason = "same recordings as PhalangesOutlinesCorrect (one per family)"
+
+[[files]]
+name = "ProximalPhalanxOutlineCorrect_TRAIN.ts"
+url = "https://zenodo.org/api/records/11197968/files/ProximalPhalanxOutlineCorrect_TRAIN.ts/content"
+checksum = "md5:e98e04723c84c44d634496568bbc1911"
+
+[[files]]
+name = "ProximalPhalanxOutlineCorrect_TEST.ts"
+url = "https://zenodo.org/api/records/11197968/files/ProximalPhalanxOutlineCorrect_TEST.ts/content"
+checksum = "md5:1abeea29faeb42fd65c5085cdbd33548"

@@ -1,0 +1,28 @@
+name = "NonInvasiveFetalECGThorax2"
+description = "NonInvasiveFetalECGThorax2: classification dataset of the UCR archive (archive problem type ECG), 1800 train and 1965 test series."
+source = "tsml"
+archive = "UCR"
+types = ["Classification"]
+domain = "Health"
+signal = "ECG"
+channels = "univariate"
+length = 750
+revision = "zenodo:11197831"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/11197831"
+reference = "Dau et al. 2019, The UCR time series archive, doi:10.1109/JAS.2019.1911747"
+mentions = 105
+downloads = 1213
+decision = "out"
+reason = "same recordings as NonInvasiveFetalECGThorax1 (one per family)"
+
+[[files]]
+name = "NonInvasiveFetalECGThorax2_TRAIN.ts"
+url = "https://zenodo.org/api/records/11197831/files/NonInvasiveFetalECGThorax2_TRAIN.ts/content"
+checksum = "md5:e3b40a0ffce6cdf94f2dfe11c32ac1e1"
+
+[[files]]
+name = "NonInvasiveFetalECGThorax2_TEST.ts"
+url = "https://zenodo.org/api/records/11197831/files/NonInvasiveFetalECGThorax2_TEST.ts/content"
+checksum = "md5:786227545ec090102ba800b26a8e05ae"

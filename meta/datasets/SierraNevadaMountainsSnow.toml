@@ -1,0 +1,28 @@
+name = "SierraNevadaMountainsSnow"
+description = "SierraNevadaMountainsSnow: regression dataset of the TSER archive, 350 train and 150 test series."
+source = "tsml"
+archive = "TSER"
+types = ["Regression"]
+domain = "Environment"
+signal = "Physical sensor"
+channels = "multivariate"
+length = 30
+revision = "zenodo:11236739"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/11236739"
+reference = "Tan et al. 2021, Time series extrinsic regression, doi:10.1007/s10618-021-00745-9"
+mentions = 4
+downloads = 70
+decision = "in"
+reason = "v1 regression rank 17 by references"
+
+[[files]]
+name = "SierraNevadaMountainsSnow_TRAIN.ts"
+url = "https://zenodo.org/api/records/11236739/files/SierraNevadaMountainsSnow_TRAIN.ts/content"
+checksum = "md5:e9b395dc4af7f73f16d47e8a153bc3c3"
+
+[[files]]
+name = "SierraNevadaMountainsSnow_TEST.ts"
+url = "https://zenodo.org/api/records/11236739/files/SierraNevadaMountainsSnow_TEST.ts/content"
+checksum = "md5:f344bb41908fdd6a4d10237fa9a8fb48"

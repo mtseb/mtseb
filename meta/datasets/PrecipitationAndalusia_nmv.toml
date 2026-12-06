@@ -1,0 +1,28 @@
+name = "PrecipitationAndalusia_nmv"
+description = "PrecipitationAndalusia_nmv: regression dataset of the TSER archive, 470 train and 202 test series."
+source = "tsml"
+archive = "TSER"
+types = ["Regression"]
+domain = "Environment"
+signal = "Physical sensor"
+channels = "multivariate"
+length = 365
+revision = "zenodo:11236733"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/11236733"
+reference = "Tan et al. 2021, Time series extrinsic regression, doi:10.1007/s10618-021-00745-9"
+mentions = 4
+downloads = 137
+decision = "in"
+reason = "v1 regression rank 16 by references"
+
+[[files]]
+name = "PrecipitationAndalusia_nmv_TRAIN.ts"
+url = "https://zenodo.org/api/records/11236733/files/PrecipitationAndalusia_nmv_TRAIN.ts/content"
+checksum = "md5:89595676d96e45a8f4bdd0ed9c29df7b"
+
+[[files]]
+name = "PrecipitationAndalusia_nmv_TEST.ts"
+url = "https://zenodo.org/api/records/11236733/files/PrecipitationAndalusia_nmv_TEST.ts/content"
+checksum = "md5:69c3292701ba328845ee4386490ce1a2"

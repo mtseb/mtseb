@@ -1,0 +1,28 @@
+name = "KeplerLightCurves"
+description = "KeplerLightCurves: classification dataset of the Bakeoff2024 archive (archive problem type SENSOR), 920 train and 399 test series."
+source = "tsml"
+archive = "Bakeoff2024"
+types = ["Clustering"]
+domain = "Astronomy"
+signal = "Physical sensor"
+channels = "univariate"
+length = 4767
+revision = "zenodo:11218015"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/11218015"
+reference = "Middlehurst et al. 2024, Bake off redux, doi:10.1007/s10618-024-01022-1"
+mentions = 11
+downloads = 421
+decision = "in"
+reason = "v1 clustering rank 48 by references"
+
+[[files]]
+name = "KeplerLightCurves_TRAIN.ts"
+url = "https://zenodo.org/api/records/11218015/files/KeplerLightCurves_TRAIN.ts/content"
+checksum = "md5:3dac4d6d9b13add03a5a1b95d1322375"
+
+[[files]]
+name = "KeplerLightCurves_TEST.ts"
+url = "https://zenodo.org/api/records/11218015/files/KeplerLightCurves_TEST.ts/content"
+checksum = "md5:eb9466af83a9de4469b3268c7e5e7fc7"

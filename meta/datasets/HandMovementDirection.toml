@@ -1,0 +1,28 @@
+name = "HandMovementDirection"
+description = "HandMovementDirection: classification dataset of the UEA archive (archive problem type EEG), 160 train and 74 test series."
+source = "tsml"
+archive = "UEA"
+types = ["Classification"]
+domain = "Health"
+signal = "EEG"
+channels = "multivariate"
+length = 400
+revision = "zenodo:11206224"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/11206224"
+reference = "Bagnall et al. 2018, The UEA multivariate time series classification archive, arXiv:1811.00075"
+mentions = 179
+downloads = 1855
+decision = "out"
+reason = "test too small (74 < 100)"
+
+[[files]]
+name = "HandMovementDirection_TRAIN.ts"
+url = "https://zenodo.org/api/records/11206224/files/HandMovementDirection_TRAIN.ts/content"
+checksum = "md5:0999fac0f6c986ef02e80676a7ec71f9"
+
+[[files]]
+name = "HandMovementDirection_TEST.ts"
+url = "https://zenodo.org/api/records/11206224/files/HandMovementDirection_TEST.ts/content"
+checksum = "md5:6e6b936940caa978ea16b6eeab537648"

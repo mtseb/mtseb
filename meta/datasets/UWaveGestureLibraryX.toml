@@ -1,0 +1,28 @@
+name = "UWaveGestureLibraryX"
+description = "UWaveGestureLibraryX: classification dataset of the UCR archive (archive problem type HAR), 896 train and 3582 test series."
+source = "tsml"
+archive = "UCR"
+types = ["Classification"]
+domain = "Human activity"
+signal = "Motion/IMU"
+channels = "univariate"
+length = 315
+revision = "zenodo:11198374"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/11198374"
+reference = "Dau et al. 2019, The UCR time series archive, doi:10.1109/JAS.2019.1911747"
+mentions = 126
+downloads = 1871
+decision = "out"
+reason = "same recordings as UWaveGestureLibraryAll (one per family)"
+
+[[files]]
+name = "UWaveGestureLibraryX_TRAIN.ts"
+url = "https://zenodo.org/api/records/11198374/files/UWaveGestureLibraryX_TRAIN.ts/content"
+checksum = "md5:ebd7ecfc59c4af128198e604b56d1ad1"
+
+[[files]]
+name = "UWaveGestureLibraryX_TEST.ts"
+url = "https://zenodo.org/api/records/11198374/files/UWaveGestureLibraryX_TEST.ts/content"
+checksum = "md5:09c316c32cbbffd8b5b4366a63a95cd7"

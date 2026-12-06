@@ -1,0 +1,28 @@
+name = "PPGDalia_eq"
+description = "PPGDalia_eq: regression dataset of the TSER archive, 43215 train and 21482 test series."
+source = "tsml"
+archive = "TSER"
+types = ["Regression"]
+domain = "Health"
+signal = "Physical sensor"
+channels = "multivariate"
+length = 256
+revision = "zenodo:18485135"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/18485135"
+reference = "Tan et al. 2021, Time series extrinsic regression, doi:10.1007/s10618-021-00745-9"
+mentions = 22
+downloads = 144
+decision = "in"
+reason = "v1 regression rank 1 by references"
+
+[[files]]
+name = "PPGDalia_eq_TRAIN.ts"
+url = "https://zenodo.org/api/records/18485135/files/PPGDalia_eq_TRAIN.ts/content"
+checksum = "md5:d9604242fb8f38fb4f2a36aeb4e07fd3"
+
+[[files]]
+name = "PPGDalia_eq_TEST.ts"
+url = "https://zenodo.org/api/records/18485135/files/PPGDalia_eq_TEST.ts/content"
+checksum = "md5:86a9bf5f04e1ca17c822a96d90655f14"

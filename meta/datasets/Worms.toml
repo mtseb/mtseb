@@ -1,0 +1,28 @@
+name = "Worms"
+description = "Worms: classification dataset of the UCR archive (archive problem type MOTION), 181 train and 77 test series."
+source = "tsml"
+archive = "UCR"
+types = ["Classification"]
+domain = "Image-derived"
+signal = "Motion/IMU"
+channels = "univariate"
+length = 900
+revision = "zenodo:11198402"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/11198402"
+reference = "Dau et al. 2019, The UCR time series archive, doi:10.1109/JAS.2019.1911747"
+mentions = 333
+downloads = 1543
+decision = "out"
+reason = "test too small (77 < 100)"
+
+[[files]]
+name = "Worms_TRAIN.ts"
+url = "https://zenodo.org/api/records/11198402/files/Worms_TRAIN.ts/content"
+checksum = "md5:20fe827b54adcbadb5a832f6a0b05379"
+
+[[files]]
+name = "Worms_TEST.ts"
+url = "https://zenodo.org/api/records/11198402/files/Worms_TEST.ts/content"
+checksum = "md5:77ee65355ee4e6b7ad90ce499dd4efb3"

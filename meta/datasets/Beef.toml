@@ -1,0 +1,28 @@
+name = "Beef"
+description = "Beef: classification dataset of the UCR archive (archive problem type SPECTRO), 30 train and 30 test series."
+source = "tsml"
+archive = "UCR"
+types = ["Classification"]
+domain = "Food/Chemistry"
+signal = "Spectrum"
+channels = "univariate"
+length = 470
+revision = "zenodo:11185190"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/11185190"
+reference = "Dau et al. 2019, The UCR time series archive, doi:10.1109/JAS.2019.1911747"
+mentions = 556
+downloads = 3130
+decision = "out"
+reason = "test too small (30 < 100); unstable (HC2 sd 0.080 > 0.05 over 30 resamples)"
+
+[[files]]
+name = "Beef_TRAIN.ts"
+url = "https://zenodo.org/api/records/11185190/files/Beef_TRAIN.ts/content"
+checksum = "md5:dcecf7388cb31edd9d06479997f5b5f0"
+
+[[files]]
+name = "Beef_TEST.ts"
+url = "https://zenodo.org/api/records/11185190/files/Beef_TEST.ts/content"
+checksum = "md5:6eda182cbf9a13ada411e2bdcde9cce9"

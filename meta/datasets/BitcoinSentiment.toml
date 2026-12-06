@@ -1,0 +1,28 @@
+name = "BitcoinSentiment"
+description = "BitcoinSentiment: regression dataset of the TSER archive, 232 train and 100 test series."
+source = "tsml"
+archive = "TSER"
+types = ["Regression"]
+domain = "Finance"
+signal = "Price/Volume"
+channels = "multivariate"
+length = 24
+revision = "zenodo:11235440"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/11235440"
+reference = "Tan et al. 2021, Time series extrinsic regression, doi:10.1007/s10618-021-00745-9"
+mentions = 4
+downloads = 66
+decision = "out"
+reason = "financial data with a random (not chronological) split"
+
+[[files]]
+name = "BitcoinSentiment_TRAIN.ts"
+url = "https://zenodo.org/api/records/11235440/files/BitcoinSentiment_TRAIN.ts/content"
+checksum = "md5:f42deac4d3e081aa031e0a5dd063d01d"
+
+[[files]]
+name = "BitcoinSentiment_TEST.ts"
+url = "https://zenodo.org/api/records/11235440/files/BitcoinSentiment_TEST.ts/content"
+checksum = "md5:96fa34e128212a4bfb5a006c46296df5"

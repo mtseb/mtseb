@@ -1,0 +1,31 @@
+name = "TAO-M"
+description = "TAO series of TSB-AD-M: 11 evaluation series, length 10000 to 10000."
+source = "tsbad"
+archive = "TSB-AD"
+types = ["Anomaly"]
+domain = "Environment"
+signal = "Physical sensor"
+channels = "multivariate"
+length = 10000
+revision = "tsb-ad:303dffb"
+license = "not in the TSB-AD licence table"
+license_use = "open"
+license_source = "https://www.pmel.noaa.gov/tao/"
+reference = "Liu and Paparrizos 2024, The elephant in the room: towards a reliable time-series anomaly detection benchmark (TSB-AD), NeurIPS Datasets and Benchmarks"
+mentions = 0
+decision = "out"
+reason = "licence not checked yet"
+
+[parameters]
+tsbad_source = "TAO"
+variant = "M"
+
+[[files]]
+name = "TSB-AD-M.zip"
+url = "https://www.thedatum.org/datasets/TSB-AD-M.zip"
+checksum = "md5:bbcecf9c561669eefc84888789776f58"
+
+[[files]]
+name = "TSB-AD-M-Eva.csv"
+url = "https://raw.githubusercontent.com/TheDatumOrg/TSB-AD/303dffbfc11612995b17b06633f8c9d0ea0e38e5/Datasets/File_List/TSB-AD-M-Eva.csv"
+checksum = "md5:89c38b0042635ef85f3c849085e70481"

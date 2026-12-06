@@ -1,0 +1,31 @@
+name = "CATSv2-M"
+description = "CATSv2 series of TSB-AD-M: 5 evaluation series, length 100000 to 350000."
+source = "tsbad"
+archive = "TSB-AD"
+types = ["Anomaly"]
+domain = "Synthetic"
+signal = "Simulated"
+channels = "multivariate"
+length = 195000
+revision = "tsb-ad:303dffb"
+license = "CC BY 4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/8338435"
+reference = "Liu and Paparrizos 2024, The elephant in the room: towards a reliable time-series anomaly detection benchmark (TSB-AD), NeurIPS Datasets and Benchmarks"
+mentions = 28
+decision = "in"
+reason = "licence CC BY 4.0; 5 evaluation series in TSB-AD-M"
+
+[parameters]
+tsbad_source = "CATSv2"
+variant = "M"
+
+[[files]]
+name = "TSB-AD-M.zip"
+url = "https://www.thedatum.org/datasets/TSB-AD-M.zip"
+checksum = "md5:bbcecf9c561669eefc84888789776f58"
+
+[[files]]
+name = "TSB-AD-M-Eva.csv"
+url = "https://raw.githubusercontent.com/TheDatumOrg/TSB-AD/303dffbfc11612995b17b06633f8c9d0ea0e38e5/Datasets/File_List/TSB-AD-M-Eva.csv"
+checksum = "md5:89c38b0042635ef85f3c849085e70481"

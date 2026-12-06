@@ -1,0 +1,28 @@
+name = "FaceDetection"
+description = "FaceDetection: classification dataset of the UEA archive (archive problem type EEG), 5890 train and 3524 test series."
+source = "tsml"
+archive = "UEA"
+types = ["Classification", "Clustering"]
+domain = "Health"
+signal = "EEG"
+channels = "multivariate"
+length = 62
+revision = "zenodo:11206216"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/11206216"
+reference = "Bagnall et al. 2018, The UEA multivariate time series classification archive, arXiv:1811.00075"
+mentions = 246
+downloads = 2297
+decision = "in"
+reason = "v1 classification rank 27 by references; v1 clustering rank 14 by references"
+
+[[files]]
+name = "FaceDetection_TRAIN.ts"
+url = "https://zenodo.org/api/records/11206216/files/FaceDetection_TRAIN.ts/content"
+checksum = "md5:0819bb39ae6de3a630ab7403a81197d7"
+
+[[files]]
+name = "FaceDetection_TEST.ts"
+url = "https://zenodo.org/api/records/11206216/files/FaceDetection_TEST.ts/content"
+checksum = "md5:01ba8576740c7cd870eeb0bde38eaa5e"

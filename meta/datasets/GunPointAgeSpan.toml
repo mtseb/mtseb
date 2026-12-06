@@ -1,0 +1,28 @@
+name = "GunPointAgeSpan"
+description = "GunPointAgeSpan: classification dataset of the UCR archive (archive problem type HAR), 135 train and 316 test series."
+source = "tsml"
+archive = "UCR"
+types = ["Classification"]
+domain = "Human activity"
+signal = "Motion/IMU"
+channels = "univariate"
+length = 150
+revision = "zenodo:11194425"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/11194425"
+reference = "Dau et al. 2019, The UCR time series archive, doi:10.1109/JAS.2019.1911747"
+mentions = 147
+downloads = 1277
+decision = "out"
+reason = "saturated (HC2 0.997 >= 0.99)"
+
+[[files]]
+name = "GunPointAgeSpan_TRAIN.ts"
+url = "https://zenodo.org/api/records/11194425/files/GunPointAgeSpan_TRAIN.ts/content"
+checksum = "md5:20f758b24dc4d7f4020bf52a3de3a30e"
+
+[[files]]
+name = "GunPointAgeSpan_TEST.ts"
+url = "https://zenodo.org/api/records/11194425/files/GunPointAgeSpan_TEST.ts/content"
+checksum = "md5:d02adc68e5b9dc939a5501e5da1ee3b8"

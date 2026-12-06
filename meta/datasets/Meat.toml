@@ -1,0 +1,28 @@
+name = "Meat"
+description = "Meat: classification dataset of the UCR archive (archive problem type SPECTRO), 60 train and 60 test series."
+source = "tsml"
+archive = "UCR"
+types = ["Classification"]
+domain = "Food/Chemistry"
+signal = "Spectrum"
+channels = "univariate"
+length = 448
+revision = "zenodo:11197742"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/11197742"
+reference = "Dau et al. 2019, The UCR time series archive, doi:10.1109/JAS.2019.1911747"
+mentions = 411
+downloads = 1956
+decision = "out"
+reason = "test too small (60 < 100)"
+
+[[files]]
+name = "Meat_TRAIN.ts"
+url = "https://zenodo.org/api/records/11197742/files/Meat_TRAIN.ts/content"
+checksum = "md5:c48f895a69aa90886dc55a9e981ee45b"
+
+[[files]]
+name = "Meat_TEST.ts"
+url = "https://zenodo.org/api/records/11197742/files/Meat_TEST.ts/content"
+checksum = "md5:af7c94f1ab3940bdfaca0221b23efb9d"

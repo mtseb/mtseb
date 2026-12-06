@@ -1,0 +1,28 @@
+name = "RefrigerationDevices"
+description = "RefrigerationDevices: classification dataset of the UCR archive (archive problem type DEVICE), 375 train and 375 test series."
+source = "tsml"
+archive = "UCR"
+types = ["Classification"]
+domain = "Energy"
+signal = "Electrical power"
+channels = "univariate"
+length = 720
+revision = "zenodo:11197996"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/11197996"
+reference = "Dau et al. 2019, The UCR time series archive, doi:10.1109/JAS.2019.1911747"
+mentions = 172
+downloads = 1461
+decision = "out"
+reason = "unstable (HC2 sd 0.055 > 0.05 over 30 resamples)"
+
+[[files]]
+name = "RefrigerationDevices_TRAIN.ts"
+url = "https://zenodo.org/api/records/11197996/files/RefrigerationDevices_TRAIN.ts/content"
+checksum = "md5:4c00bd10acba9db6a108d863e8465dc9"
+
+[[files]]
+name = "RefrigerationDevices_TEST.ts"
+url = "https://zenodo.org/api/records/11197996/files/RefrigerationDevices_TEST.ts/content"
+checksum = "md5:efbfe030e9aff5014df29fcf55d0916d"

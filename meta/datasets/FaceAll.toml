@@ -1,0 +1,28 @@
+name = "FaceAll"
+description = "FaceAll: classification dataset of the UCR archive (archive problem type IMAGE), 560 train and 1690 test series."
+source = "tsml"
+archive = "UCR"
+types = ["Classification"]
+domain = "Image-derived"
+signal = "Shape outline"
+channels = "univariate"
+length = 131
+revision = "zenodo:11191011"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/11191011"
+reference = "Dau et al. 2019, The UCR time series archive, doi:10.1109/JAS.2019.1911747"
+mentions = 355
+downloads = 2270
+decision = "out"
+reason = "same recordings as FacesUCR (one per family)"
+
+[[files]]
+name = "FaceAll_TRAIN.ts"
+url = "https://zenodo.org/api/records/11191011/files/FaceAll_TRAIN.ts/content"
+checksum = "md5:ae7e0ee99ef2993e063a913c62650acd"
+
+[[files]]
+name = "FaceAll_TEST.ts"
+url = "https://zenodo.org/api/records/11191011/files/FaceAll_TEST.ts/content"
+checksum = "md5:97da2359df3c5113c07a72e3199e65a4"

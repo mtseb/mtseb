@@ -1,0 +1,28 @@
+name = "SelfRegulationSCP1"
+description = "SelfRegulationSCP1: classification dataset of the UEA archive (archive problem type EEG), 268 train and 293 test series."
+source = "tsml"
+archive = "UEA"
+types = ["Classification"]
+domain = "Health"
+signal = "EEG"
+channels = "multivariate"
+length = 896
+revision = "zenodo:11206265"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/11206265"
+reference = "Bagnall et al. 2018, The UEA multivariate time series classification archive, arXiv:1811.00075"
+mentions = 274
+downloads = 2372
+decision = "in"
+reason = "v1 classification rank 19 by references"
+
+[[files]]
+name = "SelfRegulationSCP1_TRAIN.ts"
+url = "https://zenodo.org/api/records/11206265/files/SelfRegulationSCP1_TRAIN.ts/content"
+checksum = "md5:d3bda5fbcc2beadea3adf6318d6b8ced"
+
+[[files]]
+name = "SelfRegulationSCP1_TEST.ts"
+url = "https://zenodo.org/api/records/11206265/files/SelfRegulationSCP1_TEST.ts/content"
+checksum = "md5:9a306cdc0d4aecb2d614222ea2749032"

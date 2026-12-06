@@ -1,0 +1,28 @@
+name = "MixedShapesRegularTrain"
+description = "MixedShapesRegularTrain: classification dataset of the UCR archive (archive problem type unknown), 500 train and 2425 test series."
+source = "tsml"
+archive = "UCR"
+types = ["Clustering"]
+domain = "Image-derived"
+signal = "Shape outline"
+channels = "univariate"
+length = 1024
+revision = "zenodo:11197803"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/11197803"
+reference = "Dau et al. 2019, The UCR time series archive, doi:10.1109/JAS.2019.1911747"
+mentions = 96
+downloads = 1131
+decision = "in"
+reason = "v1 clustering rank 44 by references"
+
+[[files]]
+name = "MixedShapesRegularTrain_TRAIN.ts"
+url = "https://zenodo.org/api/records/11197803/files/MixedShapesRegularTrain_TRAIN.ts/content"
+checksum = "md5:65e98c7416a4b4f4de5a0e1c8d67a51c"
+
+[[files]]
+name = "MixedShapesRegularTrain_TEST.ts"
+url = "https://zenodo.org/api/records/11197803/files/MixedShapesRegularTrain_TEST.ts/content"
+checksum = "md5:b08b5dfb78a5e5ac483c7b510004da3f"

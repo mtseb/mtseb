@@ -1,0 +1,28 @@
+name = "ShapeletSim"
+description = "ShapeletSim: classification dataset of the UCR archive (archive problem type SIMULATED), 20 train and 180 test series."
+source = "tsml"
+archive = "UCR"
+types = ["Classification"]
+domain = "Synthetic"
+signal = "Simulated"
+channels = "univariate"
+length = 500
+revision = "zenodo:11198235"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/11198235"
+reference = "Dau et al. 2019, The UCR time series archive, doi:10.1109/JAS.2019.1911747"
+mentions = 229
+downloads = 1724
+decision = "out"
+reason = "saturated (HC2 1.000 >= 0.99)"
+
+[[files]]
+name = "ShapeletSim_TRAIN.ts"
+url = "https://zenodo.org/api/records/11198235/files/ShapeletSim_TRAIN.ts/content"
+checksum = "md5:7e267c86dba8f5aab27f9098396bc17c"
+
+[[files]]
+name = "ShapeletSim_TEST.ts"
+url = "https://zenodo.org/api/records/11198235/files/ShapeletSim_TEST.ts/content"
+checksum = "md5:ad6f239cfd4a63b955a2c54516bd3d6b"

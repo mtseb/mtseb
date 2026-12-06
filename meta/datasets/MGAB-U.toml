@@ -1,0 +1,31 @@
+name = "MGAB-U"
+description = "MGAB series of TSB-AD-U: 8 evaluation series, length 80000 to 100000."
+source = "tsbad"
+archive = "TSB-AD"
+types = ["Anomaly"]
+domain = "Synthetic"
+signal = "Simulated"
+channels = "univariate"
+length = 100000
+revision = "tsb-ad:303dffb"
+license = "CC0-1.0"
+license_use = "open"
+license_source = "https://github.com/MarkusThill/MGAB"
+reference = "Liu and Paparrizos 2024, The elephant in the room: towards a reliable time-series anomaly detection benchmark (TSB-AD), NeurIPS Datasets and Benchmarks"
+mentions = 51
+decision = "in"
+reason = "licence CC0-1.0; 8 evaluation series in TSB-AD-U"
+
+[parameters]
+tsbad_source = "MGAB"
+variant = "U"
+
+[[files]]
+name = "TSB-AD-U.zip"
+url = "https://www.thedatum.org/datasets/TSB-AD-U.zip"
+checksum = "md5:df863947c975567ad2b96f0603adb0ad"
+
+[[files]]
+name = "TSB-AD-U-Eva.csv"
+url = "https://raw.githubusercontent.com/TheDatumOrg/TSB-AD/303dffbfc11612995b17b06633f8c9d0ea0e38e5/Datasets/File_List/TSB-AD-U-Eva.csv"
+checksum = "md5:af4cdb76ed8006e4cf689d892d9c1f1e"

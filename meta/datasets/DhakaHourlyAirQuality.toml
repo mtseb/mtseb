@@ -1,0 +1,28 @@
+name = "DhakaHourlyAirQuality"
+description = "DhakaHourlyAirQuality: regression dataset of the TSER archive, 1447 train and 621 test series."
+source = "tsml"
+archive = "TSER"
+types = ["Regression"]
+domain = "Environment"
+signal = "Physical sensor"
+channels = "univariate"
+length = 24
+revision = "zenodo:11235519"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/11235519"
+reference = "Tan et al. 2021, Time series extrinsic regression, doi:10.1007/s10618-021-00745-9"
+mentions = 4
+downloads = 74
+decision = "in"
+reason = "v1 regression rank 14 by references"
+
+[[files]]
+name = "DhakaHourlyAirQuality_TRAIN.ts"
+url = "https://zenodo.org/api/records/11235519/files/DhakaHourlyAirQuality_TRAIN.ts/content"
+checksum = "md5:e903fa0125b89a0c2b318d906d43b859"
+
+[[files]]
+name = "DhakaHourlyAirQuality_TEST.ts"
+url = "https://zenodo.org/api/records/11235519/files/DhakaHourlyAirQuality_TEST.ts/content"
+checksum = "md5:0dbd69039acdb91bfb2d6041ad241dd3"

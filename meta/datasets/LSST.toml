@@ -1,0 +1,28 @@
+name = "LSST"
+description = "LSST: classification dataset of the UEA archive (archive problem type OTHER), 2459 train and 2466 test series."
+source = "tsml"
+archive = "UEA"
+types = ["Classification", "Clustering"]
+domain = "Astronomy"
+signal = "Physical sensor"
+channels = "multivariate"
+length = 36
+revision = "zenodo:11206243"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/11206243"
+reference = "Bagnall et al. 2018, The UEA multivariate time series classification archive, arXiv:1811.00075"
+mentions = 209
+downloads = 1444
+decision = "in"
+reason = "v1 classification rank 37 by references; v1 clustering rank 21 by references"
+
+[[files]]
+name = "LSST_TRAIN.ts"
+url = "https://zenodo.org/api/records/11206243/files/LSST_TRAIN.ts/content"
+checksum = "md5:6200dab27388daa1e12b2d826f0f2246"
+
+[[files]]
+name = "LSST_TEST.ts"
+url = "https://zenodo.org/api/records/11206243/files/LSST_TEST.ts/content"
+checksum = "md5:d9e294166d2ebb6b3c03578ce8493060"

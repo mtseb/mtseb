@@ -1,0 +1,28 @@
+name = "ArticularyWordRecognition"
+description = "ArticularyWordRecognition: classification dataset of the UEA archive (archive problem type MOTION), 275 train and 300 test series."
+source = "tsml"
+archive = "UEA"
+types = ["Classification"]
+domain = "Human activity"
+signal = "Motion/IMU"
+channels = "multivariate"
+length = 144
+revision = "zenodo:11204924"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/11204924"
+reference = "Bagnall et al. 2018, The UEA multivariate time series classification archive, arXiv:1811.00075"
+mentions = 200
+downloads = 2239
+decision = "out"
+reason = "saturated (HC2 0.996 >= 0.99)"
+
+[[files]]
+name = "ArticularyWordRecognition_TRAIN.ts"
+url = "https://zenodo.org/api/records/11204924/files/ArticularyWordRecognition_TRAIN.ts/content"
+checksum = "md5:1e1ac46ddbdec567de40601957b2a8a8"
+
+[[files]]
+name = "ArticularyWordRecognition_TEST.ts"
+url = "https://zenodo.org/api/records/11204924/files/ArticularyWordRecognition_TEST.ts/content"
+checksum = "md5:0a559bc59ec12ed786d4096ff6f17701"

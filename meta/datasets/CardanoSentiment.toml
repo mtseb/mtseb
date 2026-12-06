@@ -1,0 +1,28 @@
+name = "CardanoSentiment"
+description = "CardanoSentiment: regression dataset of the TSER archive, 74 train and 33 test series."
+source = "tsml"
+archive = "TSER"
+types = ["Regression"]
+domain = "Finance"
+signal = "Price/Volume"
+channels = "multivariate"
+length = 24
+revision = "zenodo:11235463"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/11235463"
+reference = "Tan et al. 2021, Time series extrinsic regression, doi:10.1007/s10618-021-00745-9"
+mentions = 3
+downloads = 49
+decision = "out"
+reason = "financial data with a random (not chronological) split; test too small (33 < 100)"
+
+[[files]]
+name = "CardanoSentiment_TRAIN.ts"
+url = "https://zenodo.org/api/records/11235463/files/CardanoSentiment_TRAIN.ts/content"
+checksum = "md5:1772dcd566838fd2e21928645b206af8"
+
+[[files]]
+name = "CardanoSentiment_TEST.ts"
+url = "https://zenodo.org/api/records/11235463/files/CardanoSentiment_TEST.ts/content"
+checksum = "md5:ec32e86005fa16b26ae75fa565ebdaed"

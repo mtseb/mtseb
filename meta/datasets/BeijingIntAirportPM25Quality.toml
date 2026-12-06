@@ -1,0 +1,28 @@
+name = "BeijingIntAirportPM25Quality"
+description = "BeijingIntAirportPM25Quality: regression dataset of the TSER archive, 1099 train and 472 test series."
+source = "tsml"
+archive = "TSER"
+types = ["Regression"]
+domain = "Environment"
+signal = "Physical sensor"
+channels = "multivariate"
+length = 24
+revision = "zenodo:11235409"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/11235409"
+reference = "Tan et al. 2021, Time series extrinsic regression, doi:10.1007/s10618-021-00745-9"
+mentions = 3
+downloads = 60
+decision = "in"
+reason = "v1 regression rank 22 by references"
+
+[[files]]
+name = "BeijingIntAirportPM25Quality_TRAIN.ts"
+url = "https://zenodo.org/api/records/11235409/files/BeijingIntAirportPM25Quality_TRAIN.ts/content"
+checksum = "md5:b93491294f67bd08039351b0373fba32"
+
+[[files]]
+name = "BeijingIntAirportPM25Quality_TEST.ts"
+url = "https://zenodo.org/api/records/11235409/files/BeijingIntAirportPM25Quality_TEST.ts/content"
+checksum = "md5:9fe1b9dd2e7d2b44d9eb0f2774d4f25e"

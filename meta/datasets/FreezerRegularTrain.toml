@@ -1,0 +1,28 @@
+name = "FreezerRegularTrain"
+description = "FreezerRegularTrain: classification dataset of the UCR archive (archive problem type SENSOR), 150 train and 2850 test series."
+source = "tsml"
+archive = "UCR"
+types = ["Classification"]
+domain = "Energy"
+signal = "Electrical power"
+channels = "univariate"
+length = 301
+revision = "zenodo:11191184"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/11191184"
+reference = "Dau et al. 2019, The UCR time series archive, doi:10.1109/JAS.2019.1911747"
+mentions = 133
+downloads = 1396
+decision = "out"
+reason = "saturated (HC2 0.999 >= 0.99)"
+
+[[files]]
+name = "FreezerRegularTrain_TRAIN.ts"
+url = "https://zenodo.org/api/records/11191184/files/FreezerRegularTrain_TRAIN.ts/content"
+checksum = "md5:13bcc779eb189f33d1a4982f93f1c758"
+
+[[files]]
+name = "FreezerRegularTrain_TEST.ts"
+url = "https://zenodo.org/api/records/11191184/files/FreezerRegularTrain_TEST.ts/content"
+checksum = "md5:0c6244e96d1265ac3b7436a85c0618b9"

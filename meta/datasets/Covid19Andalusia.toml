@@ -1,0 +1,28 @@
+name = "Covid19Andalusia"
+description = "Covid19Andalusia: regression dataset of the TSER archive, 142 train and 62 test series."
+source = "tsml"
+archive = "TSER"
+types = ["Regression"]
+domain = "Health"
+signal = "Count/Traffic"
+channels = "univariate"
+length = 91
+revision = "zenodo:11235484"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/11235484"
+reference = "Tan et al. 2021, Time series extrinsic regression, doi:10.1007/s10618-021-00745-9"
+mentions = 4
+downloads = 67
+decision = "out"
+reason = "test too small (62 < 100)"
+
+[[files]]
+name = "Covid19Andalusia_TRAIN.ts"
+url = "https://zenodo.org/api/records/11235484/files/Covid19Andalusia_TRAIN.ts/content"
+checksum = "md5:64a0e045770ae352a79173a76c8953bd"
+
+[[files]]
+name = "Covid19Andalusia_TEST.ts"
+url = "https://zenodo.org/api/records/11235484/files/Covid19Andalusia_TEST.ts/content"
+checksum = "md5:d12e82897601c152f59760035a978d63"

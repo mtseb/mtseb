@@ -1,0 +1,22 @@
+task	dataset	paper	citations	year	note
+segmentation	TCPD	An Evaluation of Change Point Detection Algorithms	342	2020	
+segmentation	TSSB	ClaSP: parameter-free time series segmentation	78	2023	
+segmentation	HAS	Human Activity Segmentation Challenge @ ECML/PKDD'23	7	2023	
+anomaly	UCR-Anomaly	Current Time Series Anomaly Detection Benchmarks are Flawed and are Creating the Illusion of Progress	515	2021	
+anomaly	TSB-AD	The Elephant in the Room: Towards A Reliable Time-Series Anomaly Detection Benchmark	265	2024	
+retrieval	PTB-XL	PTB-XL, a large publicly available electrocardiography dataset	2124	2020	text reports
+retrieval	LOTSA	Unified Training of Universal Time Series Forecasting Transformers	1170	2024	
+retrieval	Monash-TSF	Monash Time Series Forecasting Archive	503	2021	
+retrieval	GIFT-Eval	GIFT-Eval: A Benchmark For General Time Series Forecasting Model Evaluation	358	2024	
+retrieval	Time-MMD	Time-MMD: Multi-Domain Multimodal Dataset for Time Series Analysis	250	2024	text pairs
+retrieval	TRUCE	Truth-Conditional Captions for Time Series Data	27	2021	text pairs
+retrieval	fev-bench	(wrong paper matched)		2025	recheck
+similarity	MMTS-Bench	MMTS-BENCH	11	2026	
+similarity	Our gold triplets	(unpublished)	0	2026	
+probe	TSFMI	(no match)			
+probe	SUSHI	(wrong paper matched)			
+probe	TaxoSynth	(wrong paper matched)			
+classification	UCR-archive	The UCR time series archive	1662	2019	
+classification	UEA-archive	The UEA multivariate time series classification archive, 2018	986	2018	
+classification	StarEmbed	StarEmbed	14	2026	
+regression	TSER	Time series extrinsic regression	180	2021	

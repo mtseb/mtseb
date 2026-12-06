@@ -1,0 +1,28 @@
+name = "AllGestureWiimoteY_eq"
+description = "AllGestureWiimoteY_eq: classification dataset of the Bakeoff2024 archive (archive problem type HAR), 300 train and 700 test series."
+source = "tsml"
+archive = "Bakeoff2024"
+types = ["Classification"]
+domain = "Human activity"
+signal = "Motion/IMU"
+channels = "univariate"
+length = 500
+revision = "zenodo:11185107"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/11185107"
+reference = "Middlehurst et al. 2024, Bake off redux, doi:10.1007/s10618-024-01022-1"
+mentions = 74
+downloads = 1671
+decision = "out"
+reason = "same recordings as AllGestureWiimoteX_eq (one per family)"
+
+[[files]]
+name = "AllGestureWiimoteY_eq_TRAIN.ts"
+url = "https://zenodo.org/api/records/11185107/files/AllGestureWiimoteY_eq_TRAIN.ts/content"
+checksum = "md5:04e7bf4505dbbb429182839e0ddebd83"
+
+[[files]]
+name = "AllGestureWiimoteY_eq_TEST.ts"
+url = "https://zenodo.org/api/records/11185107/files/AllGestureWiimoteY_eq_TEST.ts/content"
+checksum = "md5:2caa2a6fe81ed9f1d61aa7e7f4040ddd"

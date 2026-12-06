@@ -1,0 +1,28 @@
+name = "CopperConcentration"
+description = "CopperConcentration: regression dataset of the TSER archive, 440 train and 189 test series."
+source = "tsml"
+archive = "TSER"
+types = ["Regression"]
+domain = "Environment"
+signal = "Spectrum"
+channels = "univariate"
+length = 2542
+revision = "zenodo:11235478"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/11235478"
+reference = "Tan et al. 2021, Time series extrinsic regression, doi:10.1007/s10618-021-00745-9"
+mentions = 4
+downloads = 82
+decision = "out"
+reason = "same input series as AluminiumConcentration (one per family)"
+
+[[files]]
+name = "CopperConcentration_TRAIN.ts"
+url = "https://zenodo.org/api/records/11235478/files/CopperConcentration_TRAIN.ts/content"
+checksum = "md5:1030955095c131d58299dfc093702e29"
+
+[[files]]
+name = "CopperConcentration_TEST.ts"
+url = "https://zenodo.org/api/records/11235478/files/CopperConcentration_TEST.ts/content"
+checksum = "md5:e79ebba75114e7e95bbf07111b98327c"

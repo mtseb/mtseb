@@ -1,0 +1,28 @@
+name = "LiveFuelMoistureContent"
+description = "LiveFuelMoistureContent: regression dataset of the TSER archive, 3493 train and 1510 test series."
+source = "tsml"
+archive = "TSER"
+types = ["Regression"]
+domain = "Environment"
+signal = "Physical sensor"
+channels = "multivariate"
+length = 365
+revision = "zenodo:18484619"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/18484619"
+reference = "Tan et al. 2021, Time series extrinsic regression, doi:10.1007/s10618-021-00745-9"
+mentions = 17
+downloads = 153
+decision = "in"
+reason = "v1 regression rank 5 by references"
+
+[[files]]
+name = "LiveFuelMoistureContent_TRAIN.ts"
+url = "https://zenodo.org/api/records/18484619/files/LiveFuelMoistureContent_TRAIN.ts/content"
+checksum = "md5:105a582a350b9dbb3ca8a4abdb82469b"
+
+[[files]]
+name = "LiveFuelMoistureContent_TEST.ts"
+url = "https://zenodo.org/api/records/18484619/files/LiveFuelMoistureContent_TEST.ts/content"
+checksum = "md5:e81fefce2c2370379019a6a21b7f6051"

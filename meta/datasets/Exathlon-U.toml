@@ -1,0 +1,31 @@
+name = "Exathlon-U"
+description = "Exathlon series of TSB-AD-U: 30 evaluation series, length 43066 to 46660."
+source = "tsbad"
+archive = "TSB-AD"
+types = ["Anomaly"]
+domain = "Web/IT"
+signal = "Count/Traffic"
+channels = "univariate"
+length = 43066
+revision = "tsb-ad:303dffb"
+license = "Apache-2.0"
+license_use = "open"
+license_source = "https://github.com/exathlonbenchmark/exathlon"
+reference = "Liu and Paparrizos 2024, The elephant in the room: towards a reliable time-series anomaly detection benchmark (TSB-AD), NeurIPS Datasets and Benchmarks"
+mentions = 142
+decision = "in"
+reason = "licence Apache-2.0; 30 evaluation series in TSB-AD-U"
+
+[parameters]
+tsbad_source = "Exathlon"
+variant = "U"
+
+[[files]]
+name = "TSB-AD-U.zip"
+url = "https://www.thedatum.org/datasets/TSB-AD-U.zip"
+checksum = "md5:df863947c975567ad2b96f0603adb0ad"
+
+[[files]]
+name = "TSB-AD-U-Eva.csv"
+url = "https://raw.githubusercontent.com/TheDatumOrg/TSB-AD/303dffbfc11612995b17b06633f8c9d0ea0e38e5/Datasets/File_List/TSB-AD-U-Eva.csv"
+checksum = "md5:af4cdb76ed8006e4cf689d892d9c1f1e"

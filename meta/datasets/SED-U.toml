@@ -1,0 +1,31 @@
+name = "SED-U"
+description = "SED series of TSB-AD-U: 2 evaluation series, length 19999 to 39999."
+source = "tsbad"
+archive = "TSB-AD"
+types = ["Anomaly"]
+domain = "Industry"
+signal = "Physical sensor"
+channels = "univariate"
+length = 29999
+revision = "tsb-ad:303dffb"
+license = "none stated"
+license_use = "open"
+license_source = "https://helios2.mi.parisdescartes.fr/~themisp/SAND/"
+reference = "Liu and Paparrizos 2024, The elephant in the room: towards a reliable time-series anomaly detection benchmark (TSB-AD), NeurIPS Datasets and Benchmarks"
+mentions = 576
+decision = "out"
+reason = "no licence stated by the source"
+
+[parameters]
+tsbad_source = "SED"
+variant = "U"
+
+[[files]]
+name = "TSB-AD-U.zip"
+url = "https://www.thedatum.org/datasets/TSB-AD-U.zip"
+checksum = "md5:df863947c975567ad2b96f0603adb0ad"
+
+[[files]]
+name = "TSB-AD-U-Eva.csv"
+url = "https://raw.githubusercontent.com/TheDatumOrg/TSB-AD/303dffbfc11612995b17b06633f8c9d0ea0e38e5/Datasets/File_List/TSB-AD-U-Eva.csv"
+checksum = "md5:af4cdb76ed8006e4cf689d892d9c1f1e"

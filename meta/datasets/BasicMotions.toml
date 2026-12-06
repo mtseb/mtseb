@@ -1,0 +1,28 @@
+name = "BasicMotions"
+description = "BasicMotions: classification dataset of the UEA archive (archive problem type HAR), 40 train and 40 test series."
+source = "tsml"
+archive = "UEA"
+types = ["Classification"]
+domain = "Human activity"
+signal = "Motion/IMU"
+channels = "multivariate"
+length = 100
+revision = "zenodo:11206179"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/11206179"
+reference = "Bagnall et al. 2018, The UEA multivariate time series classification archive, arXiv:1811.00075"
+mentions = 254
+downloads = 2096
+decision = "out"
+reason = "test too small (40 < 100)"
+
+[[files]]
+name = "BasicMotions_TRAIN.ts"
+url = "https://zenodo.org/api/records/11206179/files/BasicMotions_TRAIN.ts/content"
+checksum = "md5:c4b8bb1092657e02a2f1df4a2d20e0fa"
+
+[[files]]
+name = "BasicMotions_TEST.ts"
+url = "https://zenodo.org/api/records/11206179/files/BasicMotions_TEST.ts/content"
+checksum = "md5:8a9b72d065a52333a085f9bc945408e2"

@@ -1,0 +1,28 @@
+name = "AppliancesEnergy"
+description = "AppliancesEnergy: regression dataset of the TSER archive, 95 train and 42 test series."
+source = "tsml"
+archive = "TSER"
+types = ["Regression"]
+domain = "Energy"
+signal = "Electrical power"
+channels = "multivariate"
+length = 144
+revision = "zenodo:18484626"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/18484626"
+reference = "Tan et al. 2021, Time series extrinsic regression, doi:10.1007/s10618-021-00745-9"
+mentions = 24
+downloads = 322
+decision = "out"
+reason = "test too small (42 < 100)"
+
+[[files]]
+name = "AppliancesEnergy_TRAIN.ts"
+url = "https://zenodo.org/api/records/18484626/files/AppliancesEnergy_TRAIN.ts/content"
+checksum = "md5:14e8be098c3c4caa688006732f66e127"
+
+[[files]]
+name = "AppliancesEnergy_TEST.ts"
+url = "https://zenodo.org/api/records/18484626/files/AppliancesEnergy_TEST.ts/content"
+checksum = "md5:14d132c5f37cae5c6d2c5fe521ff2390"

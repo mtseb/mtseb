@@ -1,0 +1,28 @@
+name = "HandOutlines"
+description = "HandOutlines: classification dataset of the UCR archive (archive problem type IMAGE), 1000 train and 370 test series."
+source = "tsml"
+archive = "UCR"
+types = ["Classification", "Clustering"]
+domain = "Image-derived"
+signal = "Shape outline"
+channels = "univariate"
+length = 2709
+revision = "zenodo:11197528"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/11197528"
+reference = "Dau et al. 2019, The UCR time series archive, doi:10.1109/JAS.2019.1911747"
+mentions = 242
+downloads = 1502
+decision = "in"
+reason = "v1 classification rank 30 by references; v1 clustering rank 17 by references"
+
+[[files]]
+name = "HandOutlines_TRAIN.ts"
+url = "https://zenodo.org/api/records/11197528/files/HandOutlines_TRAIN.ts/content"
+checksum = "md5:ca41b8ce3c21644a5cd978720fc154ea"
+
+[[files]]
+name = "HandOutlines_TEST.ts"
+url = "https://zenodo.org/api/records/11197528/files/HandOutlines_TEST.ts/content"
+checksum = "md5:4c8e6a1b98aa5bc0fb4babaee966e8d6"

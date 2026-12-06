@@ -1,0 +1,28 @@
+name = "IronConcentration"
+description = "IronConcentration: regression dataset of the TSER archive, 427 train and 184 test series."
+source = "tsml"
+archive = "TSER"
+types = ["Regression"]
+domain = "Environment"
+signal = "Spectrum"
+channels = "univariate"
+length = 1716
+revision = "zenodo:11236615"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/11236615"
+reference = "Tan et al. 2021, Time series extrinsic regression, doi:10.1007/s10618-021-00745-9"
+mentions = 4
+downloads = 71
+decision = "in"
+reason = "v1 regression rank 15 by references"
+
+[[files]]
+name = "IronConcentration_TRAIN.ts"
+url = "https://zenodo.org/api/records/11236615/files/IronConcentration_TRAIN.ts/content"
+checksum = "md5:ec55910d092ea70ee1c52be36e0273dd"
+
+[[files]]
+name = "IronConcentration_TEST.ts"
+url = "https://zenodo.org/api/records/11236615/files/IronConcentration_TEST.ts/content"
+checksum = "md5:328333ace9284681fba366510039ffd0"

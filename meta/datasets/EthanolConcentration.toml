@@ -1,0 +1,28 @@
+name = "EthanolConcentration"
+description = "EthanolConcentration: classification dataset of the UEA archive (archive problem type SPECTRO), 261 train and 263 test series."
+source = "tsml"
+archive = "UEA"
+types = ["Classification"]
+domain = "Food/Chemistry"
+signal = "Spectrum"
+channels = "multivariate"
+length = 1751
+revision = "zenodo:11206212"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/11206212"
+reference = "Bagnall et al. 2018, The UEA multivariate time series classification archive, arXiv:1811.00075"
+mentions = 256
+downloads = 2158
+decision = "in"
+reason = "v1 classification rank 26 by references"
+
+[[files]]
+name = "EthanolConcentration_TRAIN.ts"
+url = "https://zenodo.org/api/records/11206212/files/EthanolConcentration_TRAIN.ts/content"
+checksum = "md5:7cd458ae798716ab23d1fcd301b81ec3"
+
+[[files]]
+name = "EthanolConcentration_TEST.ts"
+url = "https://zenodo.org/api/records/11206212/files/EthanolConcentration_TEST.ts/content"
+checksum = "md5:4a1574a4ae951888cc90ccd62a85fafc"

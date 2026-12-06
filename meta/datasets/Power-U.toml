@@ -1,0 +1,31 @@
+name = "Power-U"
+description = "Power series of TSB-AD-U: 1 evaluation series, length 35040 to 35040."
+source = "tsbad"
+archive = "TSB-AD"
+types = ["Anomaly"]
+domain = "Energy"
+signal = "Electrical power"
+channels = "univariate"
+length = 35040
+revision = "tsb-ad:303dffb"
+license = "none stated"
+license_use = "open"
+license_source = "https://link.springer.com/article/10.1007/s10115-006-0034-6"
+reference = "Liu and Paparrizos 2024, The elephant in the room: towards a reliable time-series anomaly detection benchmark (TSB-AD), NeurIPS Datasets and Benchmarks"
+mentions = 0
+decision = "out"
+reason = "no licence stated by the source"
+
+[parameters]
+tsbad_source = "Power"
+variant = "U"
+
+[[files]]
+name = "TSB-AD-U.zip"
+url = "https://www.thedatum.org/datasets/TSB-AD-U.zip"
+checksum = "md5:df863947c975567ad2b96f0603adb0ad"
+
+[[files]]
+name = "TSB-AD-U-Eva.csv"
+url = "https://raw.githubusercontent.com/TheDatumOrg/TSB-AD/303dffbfc11612995b17b06633f8c9d0ea0e38e5/Datasets/File_List/TSB-AD-U-Eva.csv"
+checksum = "md5:af4cdb76ed8006e4cf689d892d9c1f1e"

@@ -1,0 +1,28 @@
+name = "ZincConcentration"
+description = "ZincConcentration: regression dataset of the TSER archive, 445 train and 191 test series."
+source = "tsml"
+archive = "TSER"
+types = ["Regression"]
+domain = "Environment"
+signal = "Spectrum"
+channels = "univariate"
+length = 2307
+revision = "zenodo:11236784"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/11236784"
+reference = "Tan et al. 2021, Time series extrinsic regression, doi:10.1007/s10618-021-00745-9"
+mentions = 3
+downloads = 71
+decision = "out"
+reason = "same input series as CalciumConcentration (one per family)"
+
+[[files]]
+name = "ZincConcentration_TRAIN.ts"
+url = "https://zenodo.org/api/records/11236784/files/ZincConcentration_TRAIN.ts/content"
+checksum = "md5:f726c6dd678c6d7d84b4beed7bcd960e"
+
+[[files]]
+name = "ZincConcentration_TEST.ts"
+url = "https://zenodo.org/api/records/11236784/files/ZincConcentration_TEST.ts/content"
+checksum = "md5:be48f110b241f4e4c48282abd16395d6"

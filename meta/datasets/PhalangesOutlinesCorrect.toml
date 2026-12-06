@@ -1,0 +1,28 @@
+name = "PhalangesOutlinesCorrect"
+description = "PhalangesOutlinesCorrect: classification dataset of the UCR archive (archive problem type IMAGE), 1800 train and 858 test series."
+source = "tsml"
+archive = "UCR"
+types = ["Classification", "Clustering"]
+domain = "Image-derived"
+signal = "Shape outline"
+channels = "univariate"
+length = 80
+revision = "zenodo:11197875"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/11197875"
+reference = "Dau et al. 2019, The UCR time series archive, doi:10.1109/JAS.2019.1911747"
+mentions = 180
+downloads = 1547
+decision = "in"
+reason = "v1 classification rank 49 by references; v1 clustering rank 31 by references"
+
+[[files]]
+name = "PhalangesOutlinesCorrect_TRAIN.ts"
+url = "https://zenodo.org/api/records/11197875/files/PhalangesOutlinesCorrect_TRAIN.ts/content"
+checksum = "md5:1533f3474d2c18d7b8c79f1e68c37967"
+
+[[files]]
+name = "PhalangesOutlinesCorrect_TEST.ts"
+url = "https://zenodo.org/api/records/11197875/files/PhalangesOutlinesCorrect_TEST.ts/content"
+checksum = "md5:3ceb334ed66764437d83266d43064499"

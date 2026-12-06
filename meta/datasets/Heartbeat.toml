@@ -1,0 +1,28 @@
+name = "Heartbeat"
+description = "Heartbeat: classification dataset of the UEA archive (archive problem type AUDIO), 204 train and 205 test series."
+source = "tsml"
+archive = "UEA"
+types = ["Classification"]
+domain = "Health"
+signal = "Audio"
+channels = "multivariate"
+length = 405
+revision = "zenodo:11206229"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/11206229"
+reference = "Bagnall et al. 2018, The UEA multivariate time series classification archive, arXiv:1811.00075"
+mentions = 707
+downloads = 2619
+decision = "in"
+reason = "v1 classification rank 10 by references"
+
+[[files]]
+name = "Heartbeat_TRAIN.ts"
+url = "https://zenodo.org/api/records/11206229/files/Heartbeat_TRAIN.ts/content"
+checksum = "md5:41201fe940923b2a342ad8e6899f00f4"
+
+[[files]]
+name = "Heartbeat_TEST.ts"
+url = "https://zenodo.org/api/records/11206229/files/Heartbeat_TEST.ts/content"
+checksum = "md5:b51f0828d903adb590bccfbba1abfb86"

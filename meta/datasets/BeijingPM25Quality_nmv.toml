@@ -1,0 +1,28 @@
+name = "BeijingPM25Quality_nmv"
+description = "BeijingPM25Quality_nmv: regression dataset of the TSER archive, 11918 train and 5048 test series."
+source = "tsml"
+archive = "TSER"
+types = ["Regression"]
+domain = "Environment"
+signal = "Physical sensor"
+channels = "multivariate"
+length = 24
+revision = "zenodo:18484804"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/18484804"
+reference = "Tan et al. 2021, Time series extrinsic regression, doi:10.1007/s10618-021-00745-9"
+mentions = 18
+downloads = 283
+decision = "out"
+reason = "same input series as BeijingPM10Quality_nmv (one per family)"
+
+[[files]]
+name = "BeijingPM25Quality_nmv_TRAIN.ts"
+url = "https://zenodo.org/api/records/18484804/files/BeijingPM25Quality_nmv_TRAIN.ts/content"
+checksum = "md5:fa6b8d26d109d714091c3dc218f3a370"
+
+[[files]]
+name = "BeijingPM25Quality_nmv_TEST.ts"
+url = "https://zenodo.org/api/records/18484804/files/BeijingPM25Quality_nmv_TEST.ts/content"
+checksum = "md5:2d792e0d327ad1e5f50b4b5635dc253a"

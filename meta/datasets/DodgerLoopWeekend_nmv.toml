@@ -1,0 +1,28 @@
+name = "DodgerLoopWeekend_nmv"
+description = "DodgerLoopWeekend_nmv: classification dataset of the Bakeoff2024 archive (archive problem type SENSOR), 18 train and 126 test series."
+source = "tsml"
+archive = "Bakeoff2024"
+types = ["Classification"]
+domain = "Transport"
+signal = "Count/Traffic"
+channels = "univariate"
+length = 288
+revision = "zenodo:11186647"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/11186647"
+reference = "Middlehurst et al. 2024, Bake off redux, doi:10.1007/s10618-024-01022-1"
+mentions = 97
+downloads = 1694
+decision = "out"
+reason = "same recordings as DodgerLoopGame_nmv (one per family)"
+
+[[files]]
+name = "DodgerLoopWeekend_nmv_TRAIN.ts"
+url = "https://zenodo.org/api/records/11186647/files/DodgerLoopWeekend_nmv_TRAIN.ts/content"
+checksum = "md5:8770e2589a05ccf46351029aedb330a9"
+
+[[files]]
+name = "DodgerLoopWeekend_nmv_TEST.ts"
+url = "https://zenodo.org/api/records/11186647/files/DodgerLoopWeekend_nmv_TEST.ts/content"
+checksum = "md5:5aad03604e6220a146623e39f429793e"

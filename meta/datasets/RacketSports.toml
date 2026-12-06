@@ -1,0 +1,28 @@
+name = "RacketSports"
+description = "RacketSports: classification dataset of the UEA archive (archive problem type HAR), 151 train and 152 test series."
+source = "tsml"
+archive = "UEA"
+types = ["Classification"]
+domain = "Human activity"
+signal = "Motion/IMU"
+channels = "multivariate"
+length = 30
+revision = "zenodo:11206263"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/11206263"
+reference = "Bagnall et al. 2018, The UEA multivariate time series classification archive, arXiv:1811.00075"
+mentions = 230
+downloads = 2302
+decision = "in"
+reason = "v1 classification rank 32 by references"
+
+[[files]]
+name = "RacketSports_TRAIN.ts"
+url = "https://zenodo.org/api/records/11206263/files/RacketSports_TRAIN.ts/content"
+checksum = "md5:4d6b5d3351de0361216da67e77cbeaff"
+
+[[files]]
+name = "RacketSports_TEST.ts"
+url = "https://zenodo.org/api/records/11206263/files/RacketSports_TEST.ts/content"
+checksum = "md5:965e15556649bbd106a480716b765977"

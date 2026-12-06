@@ -1,0 +1,31 @@
+name = "SVDB-M"
+description = "SVDB series of TSB-AD-M: 28 evaluation series, length 80400 to 230400."
+source = "tsbad"
+archive = "TSB-AD"
+types = ["Anomaly"]
+domain = "Health"
+signal = "ECG"
+channels = "multivariate"
+length = 230400
+revision = "tsb-ad:303dffb"
+license = "ODC-By 1.0"
+license_use = "open"
+license_source = "https://physionet.org/content/svdb/1.0.0/"
+reference = "Liu and Paparrizos 2024, The elephant in the room: towards a reliable time-series anomaly detection benchmark (TSB-AD), NeurIPS Datasets and Benchmarks"
+mentions = 82
+decision = "in"
+reason = "licence ODC-By 1.0; 28 evaluation series in TSB-AD-M"
+
+[parameters]
+tsbad_source = "SVDB"
+variant = "M"
+
+[[files]]
+name = "TSB-AD-M.zip"
+url = "https://www.thedatum.org/datasets/TSB-AD-M.zip"
+checksum = "md5:bbcecf9c561669eefc84888789776f58"
+
+[[files]]
+name = "TSB-AD-M-Eva.csv"
+url = "https://raw.githubusercontent.com/TheDatumOrg/TSB-AD/303dffbfc11612995b17b06633f8c9d0ea0e38e5/Datasets/File_List/TSB-AD-M-Eva.csv"
+checksum = "md5:89c38b0042635ef85f3c849085e70481"

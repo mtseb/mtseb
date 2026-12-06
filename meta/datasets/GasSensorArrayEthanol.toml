@@ -1,0 +1,28 @@
+name = "GasSensorArrayEthanol"
+description = "GasSensorArrayEthanol: regression dataset of the TSER archive, 324 train and 140 test series."
+source = "tsml"
+archive = "TSER"
+types = ["Regression"]
+domain = "Food/Chemistry"
+signal = "Physical sensor"
+channels = "univariate"
+length = 7500
+revision = "zenodo:11235596"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/11235596"
+reference = "Tan et al. 2021, Time series extrinsic regression, doi:10.1007/s10618-021-00745-9"
+mentions = 3
+downloads = 89
+decision = "in"
+reason = "v1 regression rank 29 by references"
+
+[[files]]
+name = "GasSensorArrayEthanol_TRAIN.ts"
+url = "https://zenodo.org/api/records/11235596/files/GasSensorArrayEthanol_TRAIN.ts/content"
+checksum = "md5:cc626b4db14e25dd6d297d0557f8821c"
+
+[[files]]
+name = "GasSensorArrayEthanol_TEST.ts"
+url = "https://zenodo.org/api/records/11235596/files/GasSensorArrayEthanol_TEST.ts/content"
+checksum = "md5:40c2d1975395ded6ef5c961ad6bf4f0c"

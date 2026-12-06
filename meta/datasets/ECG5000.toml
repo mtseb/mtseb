@@ -1,0 +1,28 @@
+name = "ECG5000"
+description = "ECG5000: classification dataset of the UCR archive (archive problem type ECG), 500 train and 4500 test series."
+source = "tsml"
+archive = "UCR"
+types = ["Classification", "Clustering"]
+domain = "Health"
+signal = "ECG"
+channels = "univariate"
+length = 140
+revision = "zenodo:11186692"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/11186692"
+reference = "Dau et al. 2019, The UCR time series archive, doi:10.1109/JAS.2019.1911747"
+mentions = 471
+downloads = 6734
+decision = "in"
+reason = "v1 classification rank 2 by references; v1 clustering rank 1 by references"
+
+[[files]]
+name = "ECG5000_TRAIN.ts"
+url = "https://zenodo.org/api/records/11186692/files/ECG5000_TRAIN.ts/content"
+checksum = "md5:a1465f2d667b157427fde903eaf2e533"
+
+[[files]]
+name = "ECG5000_TEST.ts"
+url = "https://zenodo.org/api/records/11186692/files/ECG5000_TEST.ts/content"
+checksum = "md5:c2a9aa8f2141a293493c68e8eea9a06c"

@@ -1,0 +1,28 @@
+name = "PEMS-SF"
+description = "PEMS-SF: classification dataset of the UEA archive (archive problem type OTHER), 267 train and 173 test series."
+source = "tsml"
+archive = "UEA"
+types = ["Classification"]
+domain = "Transport"
+signal = "Count/Traffic"
+channels = "multivariate"
+length = 144
+revision = "zenodo:11206252"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/11206252"
+reference = "Bagnall et al. 2018, The UEA multivariate time series classification archive, arXiv:1811.00075"
+mentions = 244
+downloads = 2080
+decision = "out"
+reason = "saturated (HC2 0.998 >= 0.99)"
+
+[[files]]
+name = "PEMS-SF_TRAIN.ts"
+url = "https://zenodo.org/api/records/11206252/files/PEMS-SF_TRAIN.ts/content"
+checksum = "md5:12dd9097e159ac27c010487096922c3a"
+
+[[files]]
+name = "PEMS-SF_TEST.ts"
+url = "https://zenodo.org/api/records/11206252/files/PEMS-SF_TEST.ts/content"
+checksum = "md5:f68d5520a434feeb67c9486b3011a55c"

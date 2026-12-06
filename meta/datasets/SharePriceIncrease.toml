@@ -1,0 +1,28 @@
+name = "SharePriceIncrease"
+description = "SharePriceIncrease: classification dataset of the Bakeoff2024 archive (archive problem type FINANCIAL), 965 train and 966 test series."
+source = "tsml"
+archive = "Bakeoff2024"
+types = ["Clustering"]
+domain = "Finance"
+signal = "Price/Volume"
+channels = "univariate"
+length = 60
+revision = "zenodo:11218021"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/11218021"
+reference = "Middlehurst et al. 2024, Bake off redux, doi:10.1007/s10618-024-01022-1"
+mentions = 17
+downloads = 182
+decision = "in"
+reason = "v1 clustering rank 47 by references"
+
+[[files]]
+name = "SharePriceIncrease_TRAIN.ts"
+url = "https://zenodo.org/api/records/11218021/files/SharePriceIncrease_TRAIN.ts/content"
+checksum = "md5:2073d6337cd590a64fe8a4dfb4183c8e"
+
+[[files]]
+name = "SharePriceIncrease_TEST.ts"
+url = "https://zenodo.org/api/records/11218021/files/SharePriceIncrease_TEST.ts/content"
+checksum = "md5:824b5908c2a8366df698bf81ca887f70"

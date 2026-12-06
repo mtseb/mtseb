@@ -1,0 +1,28 @@
+name = "FaceFour"
+description = "FaceFour: classification dataset of the UCR archive (archive problem type IMAGE), 24 train and 88 test series."
+source = "tsml"
+archive = "UCR"
+types = ["Classification"]
+domain = "Image-derived"
+signal = "Shape outline"
+channels = "univariate"
+length = 350
+revision = "zenodo:11191042"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/11191042"
+reference = "Dau et al. 2019, The UCR time series archive, doi:10.1109/JAS.2019.1911747"
+mentions = 369
+downloads = 2376
+decision = "out"
+reason = "test too small (88 < 100)"
+
+[[files]]
+name = "FaceFour_TRAIN.ts"
+url = "https://zenodo.org/api/records/11191042/files/FaceFour_TRAIN.ts/content"
+checksum = "md5:989bfc2309d729cc55a12aa25f450caf"
+
+[[files]]
+name = "FaceFour_TEST.ts"
+url = "https://zenodo.org/api/records/11191042/files/FaceFour_TEST.ts/content"
+checksum = "md5:1231ed0f29f03d55f76b688876c5a117"

@@ -1,0 +1,28 @@
+name = "AllGestureWiimoteX_eq"
+description = "AllGestureWiimoteX_eq: classification dataset of the Bakeoff2024 archive (archive problem type HAR), 300 train and 700 test series."
+source = "tsml"
+archive = "Bakeoff2024"
+types = ["Clustering"]
+domain = "Human activity"
+signal = "Motion/IMU"
+channels = "univariate"
+length = 500
+revision = "zenodo:11185036"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/11185036"
+reference = "Middlehurst et al. 2024, Bake off redux, doi:10.1007/s10618-024-01022-1"
+mentions = 79
+downloads = 1939
+decision = "in"
+reason = "v1 clustering rank 46 by references"
+
+[[files]]
+name = "AllGestureWiimoteX_eq_TRAIN.ts"
+url = "https://zenodo.org/api/records/11185036/files/AllGestureWiimoteX_eq_TRAIN.ts/content"
+checksum = "md5:0ca753e4d237d54396b172d2daebad0b"
+
+[[files]]
+name = "AllGestureWiimoteX_eq_TEST.ts"
+url = "https://zenodo.org/api/records/11185036/files/AllGestureWiimoteX_eq_TEST.ts/content"
+checksum = "md5:5a6e1683e8479bc99af9b60b013a9cfb"

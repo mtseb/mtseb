@@ -1,0 +1,28 @@
+name = "MiddlePhalanxOutlineAgeGroup"
+description = "MiddlePhalanxOutlineAgeGroup: classification dataset of the UCR archive (archive problem type IMAGE), 400 train and 154 test series."
+source = "tsml"
+archive = "UCR"
+types = ["Classification"]
+domain = "Image-derived"
+signal = "Shape outline"
+channels = "univariate"
+length = 80
+revision = "zenodo:11197771"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/11197771"
+reference = "Dau et al. 2019, The UCR time series archive, doi:10.1109/JAS.2019.1911747"
+mentions = 176
+downloads = 1347
+decision = "out"
+reason = "same recordings as PhalangesOutlinesCorrect (one per family)"
+
+[[files]]
+name = "MiddlePhalanxOutlineAgeGroup_TRAIN.ts"
+url = "https://zenodo.org/api/records/11197771/files/MiddlePhalanxOutlineAgeGroup_TRAIN.ts/content"
+checksum = "md5:566825709d8b1ec77a45595745911a66"
+
+[[files]]
+name = "MiddlePhalanxOutlineAgeGroup_TEST.ts"
+url = "https://zenodo.org/api/records/11197771/files/MiddlePhalanxOutlineAgeGroup_TEST.ts/content"
+checksum = "md5:74e3431f0e5d07893fb7bbffe2acaf32"

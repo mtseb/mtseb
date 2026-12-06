@@ -1,0 +1,28 @@
+name = "MixedShapesSmallTrain"
+description = "MixedShapesSmallTrain: classification dataset of the UCR archive (archive problem type IMAGE), 100 train and 2425 test series."
+source = "tsml"
+archive = "UCR"
+types = ["Classification"]
+domain = "Image-derived"
+signal = "Shape outline"
+channels = "univariate"
+length = 1024
+revision = "zenodo:11197811"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/11197811"
+reference = "Dau et al. 2019, The UCR time series archive, doi:10.1109/JAS.2019.1911747"
+mentions = 89
+downloads = 1078
+decision = "out"
+reason = "same recordings as MixedShapesRegularTrain (one per family)"
+
+[[files]]
+name = "MixedShapesSmallTrain_TRAIN.ts"
+url = "https://zenodo.org/api/records/11197811/files/MixedShapesSmallTrain_TRAIN.ts/content"
+checksum = "md5:7ff4cb329ece2c32dd4cae5de051f077"
+
+[[files]]
+name = "MixedShapesSmallTrain_TEST.ts"
+url = "https://zenodo.org/api/records/11197811/files/MixedShapesSmallTrain_TEST.ts/content"
+checksum = "md5:b5311e0263d50fa101b325e23a312d7c"

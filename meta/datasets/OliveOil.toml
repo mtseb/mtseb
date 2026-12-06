@@ -1,0 +1,28 @@
+name = "OliveOil"
+description = "OliveOil: classification dataset of the UCR archive (archive problem type SPECTRO), 30 train and 30 test series."
+source = "tsml"
+archive = "UCR"
+types = ["Classification"]
+domain = "Food/Chemistry"
+signal = "Spectrum"
+channels = "univariate"
+length = 570
+revision = "zenodo:11197843"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/11197843"
+reference = "Dau et al. 2019, The UCR time series archive, doi:10.1109/JAS.2019.1911747"
+mentions = 357
+downloads = 1997
+decision = "out"
+reason = "test too small (30 < 100)"
+
+[[files]]
+name = "OliveOil_TRAIN.ts"
+url = "https://zenodo.org/api/records/11197843/files/OliveOil_TRAIN.ts/content"
+checksum = "md5:09ed450a83b80f4fa4c1c43a5961621c"
+
+[[files]]
+name = "OliveOil_TEST.ts"
+url = "https://zenodo.org/api/records/11197843/files/OliveOil_TEST.ts/content"
+checksum = "md5:69d1047a0a83bb7048903b9a548598fe"

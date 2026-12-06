@@ -1,0 +1,160 @@
+name = "TCPD"
+description = "Turing Change Point Dataset: 27 of 42 real-world series (lengths 54 to 816; run_log has 2 channels, the rest 1), each annotated by up to 5 people. Left out: apple (Yahoo Finance, not redistributable); bee_waggle_6 (no licence stated); bitcoin (blockchain.com, not redistributable); centralia (15 points, shorter than 48 (3 windows of 16)); debt_ireland (21 points, shorter than 48 (3 windows of 16)); gdp_croatia (24 points, shorter than 48 (3 windows of 16)); iceland_tourism (unclear licence); measles (not clearly licensed); occupancy (unclear licence according to TCPD); rail_lines (37 points, shorter than 48 (3 windows of 16)); ratner_stock (Yahoo Finance, not redistributable); robocalls (unclear licence); scanline_126007 (BSD300 images, unclear licence); scanline_42049 (BSD300 images, unclear licence); uk_coal_employ (Open Government Licence v3, but 2 missing values (v1 needs complete series))."
+source = "tcpd"
+archive = "TCPD"
+types = ["Segmentation"]
+domain = "Finance"
+signal = "Price/Volume"
+channels = "univariate"
+length = 301
+revision = "tcpd:e8f19a3"
+license = "per series, see description and docs/data/scripts/segmentation_meta.py"
+license_use = "open"
+license_source = "https://github.com/alan-turing-institute/TCPD/tree/e8f19a3/datasets"
+reference = "van den Burg and Williams 2020, An evaluation of change point detection algorithms, arXiv:2003.06222"
+mentions = 342
+decision = "out"
+reason = "dropped from v1 by the owner (2026-12-06): series too short for window embeddings (median about 300 points, 4 shorter than 48); kept here for a later version"
+
+[parameters]
+margin_points = 5
+
+[[files]]
+name = "annotations.json"
+url = "https://raw.githubusercontent.com/alan-turing-institute/TCPD/e8f19a3635e3b7f1a8aff59ce7f4d9bea17525c0/annotations.json"
+checksum = "md5:d6f4693acaf73ece23e5268fddd79f5e"
+
+[[files]]
+name = "bank.json"
+url = "https://raw.githubusercontent.com/alan-turing-institute/TCPD/e8f19a3635e3b7f1a8aff59ce7f4d9bea17525c0/datasets/bank/bank.json"
+checksum = "md5:5207135ea53fc6fa2a8119908da73abf"
+
+[[files]]
+name = "brent_spot.json"
+url = "https://raw.githubusercontent.com/alan-turing-institute/TCPD/e8f19a3635e3b7f1a8aff59ce7f4d9bea17525c0/datasets/brent_spot/brent_spot.json"
+checksum = "md5:79892116ef8a0aa16e2450123655b31d"
+
+[[files]]
+name = "businv.json"
+url = "https://raw.githubusercontent.com/alan-turing-institute/TCPD/e8f19a3635e3b7f1a8aff59ce7f4d9bea17525c0/datasets/businv/businv.json"
+checksum = "md5:d2ab178da17b2e659a10a102a4b9f332"
+
+[[files]]
+name = "children_per_woman.json"
+url = "https://raw.githubusercontent.com/alan-turing-institute/TCPD/e8f19a3635e3b7f1a8aff59ce7f4d9bea17525c0/datasets/children_per_woman/children_per_woman.json"
+checksum = "md5:826e0a2328b8a8a085050115768eef98"
+
+[[files]]
+name = "co2_canada.json"
+url = "https://raw.githubusercontent.com/alan-turing-institute/TCPD/e8f19a3635e3b7f1a8aff59ce7f4d9bea17525c0/datasets/co2_canada/co2_canada.json"
+checksum = "md5:de8d2cac911d2a8e3ce5addacbaed8e0"
+
+[[files]]
+name = "construction.json"
+url = "https://raw.githubusercontent.com/alan-turing-institute/TCPD/e8f19a3635e3b7f1a8aff59ce7f4d9bea17525c0/datasets/construction/construction.json"
+checksum = "md5:fb0347dc9fd353b11b35e99f7d531f13"
+
+[[files]]
+name = "gdp_argentina.json"
+url = "https://raw.githubusercontent.com/alan-turing-institute/TCPD/e8f19a3635e3b7f1a8aff59ce7f4d9bea17525c0/datasets/gdp_argentina/gdp_argentina.json"
+checksum = "md5:694212b5682ebd808d740ffd83d4bc16"
+
+[[files]]
+name = "gdp_iran.json"
+url = "https://raw.githubusercontent.com/alan-turing-institute/TCPD/e8f19a3635e3b7f1a8aff59ce7f4d9bea17525c0/datasets/gdp_iran/gdp_iran.json"
+checksum = "md5:889e9fc6292125189fd3188396167431"
+
+[[files]]
+name = "gdp_japan.json"
+url = "https://raw.githubusercontent.com/alan-turing-institute/TCPD/e8f19a3635e3b7f1a8aff59ce7f4d9bea17525c0/datasets/gdp_japan/gdp_japan.json"
+checksum = "md5:17026e80ab363d9f668d69900824d9ae"
+
+[[files]]
+name = "global_co2.json"
+url = "https://raw.githubusercontent.com/alan-turing-institute/TCPD/e8f19a3635e3b7f1a8aff59ce7f4d9bea17525c0/datasets/global_co2/global_co2.json"
+checksum = "md5:7c8edd8887f51a6f841cc9d806ab4e56"
+
+[[files]]
+name = "homeruns.json"
+url = "https://raw.githubusercontent.com/alan-turing-institute/TCPD/e8f19a3635e3b7f1a8aff59ce7f4d9bea17525c0/datasets/homeruns/homeruns.json"
+checksum = "md5:987bbab63e2c72acba1c07325303720c"
+
+[[files]]
+name = "jfk_passengers.json"
+url = "https://raw.githubusercontent.com/alan-turing-institute/TCPD/e8f19a3635e3b7f1a8aff59ce7f4d9bea17525c0/datasets/jfk_passengers/jfk_passengers.json"
+checksum = "md5:9655295214078f2a45a4c18e6c4e6d0d"
+
+[[files]]
+name = "lga_passengers.json"
+url = "https://raw.githubusercontent.com/alan-turing-institute/TCPD/e8f19a3635e3b7f1a8aff59ce7f4d9bea17525c0/datasets/lga_passengers/lga_passengers.json"
+checksum = "md5:3e7bf55fac17f59b400f8a558d3f0337"
+
+[[files]]
+name = "nile.json"
+url = "https://raw.githubusercontent.com/alan-turing-institute/TCPD/e8f19a3635e3b7f1a8aff59ce7f4d9bea17525c0/datasets/nile/nile.json"
+checksum = "md5:5b08800e3ec692bfa5385b978658199b"
+
+[[files]]
+name = "ozone.json"
+url = "https://raw.githubusercontent.com/alan-turing-institute/TCPD/e8f19a3635e3b7f1a8aff59ce7f4d9bea17525c0/datasets/ozone/ozone.json"
+checksum = "md5:348b1f85c3ec3da3b8989afe04c33b80"
+
+[[files]]
+name = "quality_control_1.json"
+url = "https://raw.githubusercontent.com/alan-turing-institute/TCPD/e8f19a3635e3b7f1a8aff59ce7f4d9bea17525c0/datasets/quality_control_1/quality_control_1.json"
+checksum = "md5:fcfd5b0323a0dbd499c22b32c77f6a43"
+
+[[files]]
+name = "quality_control_2.json"
+url = "https://raw.githubusercontent.com/alan-turing-institute/TCPD/e8f19a3635e3b7f1a8aff59ce7f4d9bea17525c0/datasets/quality_control_2/quality_control_2.json"
+checksum = "md5:919a55440bd00d635db80fe83e921c7d"
+
+[[files]]
+name = "quality_control_3.json"
+url = "https://raw.githubusercontent.com/alan-turing-institute/TCPD/e8f19a3635e3b7f1a8aff59ce7f4d9bea17525c0/datasets/quality_control_3/quality_control_3.json"
+checksum = "md5:94f55ddedd03197bc3e660f6e1d840ee"
+
+[[files]]
+name = "quality_control_4.json"
+url = "https://raw.githubusercontent.com/alan-turing-institute/TCPD/e8f19a3635e3b7f1a8aff59ce7f4d9bea17525c0/datasets/quality_control_4/quality_control_4.json"
+checksum = "md5:1efedb9a52cd0b9a9250cf9781c5f7ef"
+
+[[files]]
+name = "quality_control_5.json"
+url = "https://raw.githubusercontent.com/alan-turing-institute/TCPD/e8f19a3635e3b7f1a8aff59ce7f4d9bea17525c0/datasets/quality_control_5/quality_control_5.json"
+checksum = "md5:2ebb10acafae18ebabf0217218717970"
+
+[[files]]
+name = "run_log.json"
+url = "https://raw.githubusercontent.com/alan-turing-institute/TCPD/e8f19a3635e3b7f1a8aff59ce7f4d9bea17525c0/datasets/run_log/run_log.json"
+checksum = "md5:2c78a8fa0b4a2f8e2d22ba3ad4dfd49f"
+
+[[files]]
+name = "seatbelts.json"
+url = "https://raw.githubusercontent.com/alan-turing-institute/TCPD/e8f19a3635e3b7f1a8aff59ce7f4d9bea17525c0/datasets/seatbelts/seatbelts.json"
+checksum = "md5:976ef4318e7b6381ff37dd4ac8029718"
+
+[[files]]
+name = "shanghai_license.json"
+url = "https://raw.githubusercontent.com/alan-turing-institute/TCPD/e8f19a3635e3b7f1a8aff59ce7f4d9bea17525c0/datasets/shanghai_license/shanghai_license.json"
+checksum = "md5:b4ac173eb6c0a1a4d10268abc109eda1"
+
+[[files]]
+name = "unemployment_nl.json"
+url = "https://raw.githubusercontent.com/alan-turing-institute/TCPD/e8f19a3635e3b7f1a8aff59ce7f4d9bea17525c0/datasets/unemployment_nl/unemployment_nl.json"
+checksum = "md5:26d8c0359de7f733a6fb51d4d60b5af6"
+
+[[files]]
+name = "us_population.json"
+url = "https://raw.githubusercontent.com/alan-turing-institute/TCPD/e8f19a3635e3b7f1a8aff59ce7f4d9bea17525c0/datasets/us_population/us_population.json"
+checksum = "md5:77037fc5ff0338516a56ae686aa4dcba"
+
+[[files]]
+name = "usd_isk.json"
+url = "https://raw.githubusercontent.com/alan-turing-institute/TCPD/e8f19a3635e3b7f1a8aff59ce7f4d9bea17525c0/datasets/usd_isk/usd_isk.json"
+checksum = "md5:5cac2807a0e280c8ffd7321662e339ac"
+
+[[files]]
+name = "well_log.json"
+url = "https://raw.githubusercontent.com/alan-turing-institute/TCPD/e8f19a3635e3b7f1a8aff59ce7f4d9bea17525c0/datasets/well_log/well_log.json"
+checksum = "md5:7c80d2cbd5864b923e6a653aad115de6"

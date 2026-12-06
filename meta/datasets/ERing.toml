@@ -1,0 +1,28 @@
+name = "ERing"
+description = "ERing: classification dataset of the UEA archive (archive problem type HAR), 30 train and 270 test series."
+source = "tsml"
+archive = "UEA"
+types = ["Classification"]
+domain = "Human activity"
+signal = "Motion/IMU"
+channels = "multivariate"
+length = 65
+revision = "zenodo:11206210"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/11206210"
+reference = "Bagnall et al. 2018, The UEA multivariate time series classification archive, arXiv:1811.00075"
+mentions = 259
+downloads = 2230
+decision = "in"
+reason = "v1 classification rank 24 by references"
+
+[[files]]
+name = "ERing_TRAIN.ts"
+url = "https://zenodo.org/api/records/11206210/files/ERing_TRAIN.ts/content"
+checksum = "md5:89b38a035b86d6eccd7430b69834fcbf"
+
+[[files]]
+name = "ERing_TEST.ts"
+url = "https://zenodo.org/api/records/11206210/files/ERing_TEST.ts/content"
+checksum = "md5:c9420dd81ae708db1c48d4c571841149"

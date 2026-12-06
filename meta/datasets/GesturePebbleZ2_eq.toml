@@ -1,0 +1,28 @@
+name = "GesturePebbleZ2_eq"
+description = "GesturePebbleZ2_eq: classification dataset of the Bakeoff2024 archive (archive problem type HAR), 146 train and 158 test series."
+source = "tsml"
+archive = "Bakeoff2024"
+types = ["Classification"]
+domain = "Human activity"
+signal = "Motion/IMU"
+channels = "univariate"
+length = 455
+revision = "zenodo:11197520"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/11197520"
+reference = "Middlehurst et al. 2024, Bake off redux, doi:10.1007/s10618-024-01022-1"
+mentions = 78
+downloads = 1306
+decision = "out"
+reason = "same recordings as GesturePebbleZ1_eq (one per family)"
+
+[[files]]
+name = "GesturePebbleZ2_eq_TRAIN.ts"
+url = "https://zenodo.org/api/records/11197520/files/GesturePebbleZ2_eq_TRAIN.ts/content"
+checksum = "md5:5c9536af7ddb780f9bfaaafcaa3b2dfc"
+
+[[files]]
+name = "GesturePebbleZ2_eq_TEST.ts"
+url = "https://zenodo.org/api/records/11197520/files/GesturePebbleZ2_eq_TEST.ts/content"
+checksum = "md5:ff3eeb72231311013c157006798cf581"

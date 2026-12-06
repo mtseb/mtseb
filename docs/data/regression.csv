@@ -1,0 +1,64 @@
+dataset,in_monash19,test,train,channels,length,best_model,best_rmse,ridge_rmse,best_rmse_cv,family,decision,reason
+AppliancesEnergy,True,42,95,24,144,FreshPRINCE,2.054,4.6956,0.126,,out,test too small (42 < 100)
+HouseholdPowerConsumption1_nmv,False,686,745,5,1440,FreshPRINCE,104.0404,203.5437,0.368,HouseholdPower,in,
+HouseholdPowerConsumption2_nmv,False,686,745,5,1440,MultiROCKET,28.2357,57.7109,0.04,HouseholdPower,out,same input series as HouseholdPowerConsumption1_nmv (one per family)
+AustraliaRainfall,True,48081,112186,3,24,FCN,14.8206,,0.62,,out,unstable (best-model RMSE sd/mean 0.62 > 0.5 over 30 resamples)
+BeijingPM10Quality_nmv,False,5048,11918,9,24,InceptionT,63.8483,92.3502,0.09,BeijingPM,in,
+BeijingPM25Quality_nmv,False,5048,11918,9,24,InceptionT,40.3607,60.9148,0.097,BeijingPM,out,same input series as BeijingPM10Quality_nmv (one per family)
+BenzeneConcentration_nmv,False,5163,3349,7,240,XGBoost,0.2188,1.1326,0.399,,in,
+FloodModeling1,True,202,471,1,266,InceptionT,0.0064,0.021,0.203,Flood,in,
+FloodModeling2,True,201,466,1,266,MultiROCKET,0.004,0.0142,0.448,Flood,out,same input series as FloodModeling1 (one per family)
+FloodModeling3,True,184,429,1,266,MultiROCKET,0.0051,0.019,0.249,Flood,out,same input series as FloodModeling1 (one per family)
+LiveFuelMoistureContent,True,1510,3493,7,365,DrCIF,40.6101,835.0272,0.027,,in,
+BIDMC32HR,True,2399,5550,2,4000,InceptionT,0.5784,13.7557,2.133,BIDMC,out,unstable (best-model RMSE sd/mean 2.13 > 0.5 over 30 resamples)
+BIDMC32RR,True,2399,5471,2,4000,ResNet,0.481,3.0176,0.995,BIDMC,out,unstable (best-model RMSE sd/mean 0.99 > 0.5 over 30 resamples)
+BIDMC32SpO2,True,2399,5550,2,4000,ResNet,0.2779,3.3576,3.423,BIDMC,out,unstable (best-model RMSE sd/mean 3.42 > 0.5 over 30 resamples)
+Covid3Month,True,61,140,1,84,FreshPRINCE,0.0383,0.4646,0.1,,out,test too small (61 < 100)
+IEEEPPG,True,1328,1768,5,1000,InceptionT,3.6982,47.5028,0.983,,out,unstable (best-model RMSE sd/mean 0.98 > 0.5 over 30 resamples)
+PPGDalia_eq,False,21482,43215,4,256,InceptionT,6.6805,21.4265,0.123,,in,
+NewsHeadlineSentiment,True,24951,58213,3,144,FPCR,0.1416,0.1436,0.004,News,in,
+NewsTitleSentiment,True,24951,58213,3,144,FPCR,0.1366,0.1389,0.006,News,out,same input series as NewsHeadlineSentiment (one per family)
+DailyOilGasPrices,False,58,133,2,30,FreshPRINCE,1.4904,2.3636,0.176,,out,financial data with a random (not chronological) split; test too small (58 < 100)
+ChilledWaterPredictor,False,138,321,4,168,RDST,1744.3704,4346.009,0.292,,in,
+ElectricityPredictor,False,243,567,4,168,FPCR,455.9411,574.5584,0.07,,in,
+HotwaterPredictor,False,106,245,4,168,FCN,1072.5027,2719.3833,0.085,,in,
+OccupancyDetectionLight,False,103,237,3,60,FreshPRINCE,67.1073,224.9267,0.118,,in,
+SolarRadiationAndalusia_nmv,False,202,470,2,365,RDST,0.61,0.7699,0.067,,in,
+SteamPredictor,False,90,210,4,168,FCN,29315.721,76160.5307,0.222,,out,test too small (90 < 100)
+TetuanEnergyConsumption,False,110,254,5,144,RIST,1206.2919,2844.2657,0.068,,in,
+WindTurbinePower,False,256,596,1,144,FreshPRINCE,44.6578,62206.2416,0.064,,in,
+AcousticContaminationMadrid_nmv,False,72,166,1,365,FreshPRINCE,3.281,5.3876,0.101,,out,test too small (72 < 100)
+AluminiumConcentration,False,189,440,1,2542,RDST,225.9958,237.0224,0.026,Soil2542,in,
+BeijingIntAirportPM25Quality,False,472,1099,6,24,RotF,50.2698,59.6759,0.035,,in,
+BoronConcentration,False,188,438,1,2542,Grid-SVR,1.6256,1.8028,0.882,Soil2542,out,unstable (best-model RMSE sd/mean 0.88 > 0.5 over 30 resamples)
+CalciumConcentration,False,191,444,1,2307,RotF,1783.895,2103.2232,0.201,Soil2307,in,
+CopperConcentration,False,189,440,1,2542,Ridge,1.8199,1.8199,0.18,Soil2542,out,same input series as AluminiumConcentration (one per family)
+DailyTemperatureLatitude,False,11760,27440,1,365,InceptionT,1.616,10.0309,0.014,,in,
+DhakaHourlyAirQuality,False,621,1447,1,24,FreshPRINCE,1.7843,12.457,0.123,,in,
+IronConcentration,False,184,427,1,1716,RDST,55.2945,60.5825,0.057,Soil1716,in,
+MadridPM10Quality_nmv,False,2077,4845,3,168,InceptionT,6.9512,9.0033,0.024,,in,
+MagnesiumConcentration,False,669,1560,1,3578,InceptionT,127.5101,140.4055,0.254,Soil3578,out,same input series as PhosphorusConcentration (one per family)
+ManganeseConcentration,False,184,427,1,1716,RDST,79.7279,84.6138,0.065,Soil1716,out,same input series as IronConcentration (one per family)
+MetroInterstateTrafficVolume,False,365,849,4,24,RIST,542.9684,857.6179,0.014,,in,
+ParkingBirmingham_eq,False,597,1391,1,14,RotF,0.1114,0.2115,0.043,,in,
+PhosphorusConcentration,False,675,1573,1,3578,InceptionT,17.7658,22.7437,0.294,Soil3578,in,
+PotassiumConcentration,False,669,1561,1,3578,DrCIF,167.6802,211.2084,0.203,Soil3578,out,same input series as PhosphorusConcentration (one per family)
+PrecipitationAndalusia_nmv,False,202,470,4,365,ROCKET,0.3452,0.7985,0.122,,in,
+SierraNevadaMountainsSnow,False,150,350,3,30,InceptionT,33.8338,52.2769,0.129,,in,
+SodiumConcentration,False,183,424,1,1716,RIST,190.9043,415.4721,0.396,Soil1716,out,same input series as IronConcentration (one per family)
+SulphurConcentration,False,191,444,1,2307,Grid-SVR,197.989,213.6158,0.53,Soil2307,out,unstable (best-model RMSE sd/mean 0.53 > 0.5 over 30 resamples)
+ZincConcentration,False,191,445,1,2307,MultiROCKET,1.3815,1.4403,0.16,Soil2307,out,same input series as CalciumConcentration (one per family)
+ElectricMotorTemperature,False,6645,15503,6,60,FreshPRINCE,4.6502,11.9828,0.017,,in,
+GasSensorArrayAcetone,False,140,324,1,7500,MultiROCKET,0.1435,0.2623,0.585,GasSensorArray,out,unstable (best-model RMSE sd/mean 0.58 > 0.5 over 30 resamples)
+GasSensorArrayEthanol,False,140,324,1,7500,RIST,0.1201,0.1849,0.122,GasSensorArray,in,
+LPGasMonitoringHomeActivity,False,865,2017,1,100,DrCIF,1.262,1.3049,0.023,HomeGas,in,
+MethaneMonitoringHomeActivity,False,865,2017,1,100,DrCIF,0.5052,0.5887,0.051,HomeGas,out,same input series as LPGasMonitoringHomeActivity (one per family)
+WaveDataTension,False,568,1325,1,57,Ridge,14.0801,14.0801,0.024,,in,
+BarCrawl6min,False,61,140,3,360,RDST,0.0436,631035.9953,0.026,,out,test too small (61 < 100)
+Covid19Andalusia,False,62,142,1,91,RDST,0.012,0.0523,0.134,,out,test too small (62 < 100)
+VentilatorPressure,False,22635,52815,2,80,InceptionT,0.3762,2.0723,0.018,,in,
+BinanceCoinSentiment,False,79,184,2,24,RIST,0.3359,0.5139,0.036,,out,financial data with a random (not chronological) split; test too small (79 < 100)
+BitcoinSentiment,False,100,232,2,24,DrCIF,0.1971,0.2324,0.107,,out,financial data with a random (not chronological) split
+CardanoSentiment,False,33,74,2,24,RDST,0.2836,0.3881,0.076,,out,financial data with a random (not chronological) split; test too small (33 < 100)
+EthereumSentiment,False,107,249,2,24,DrCIF,0.2234,0.2622,0.08,,out,financial data with a random (not chronological) split
+NaturalGasPricesSentiment,False,28,65,1,20,TSF,0.0548,0.0796,0.141,,out,financial data with a random (not chronological) split; test too small (28 < 100)

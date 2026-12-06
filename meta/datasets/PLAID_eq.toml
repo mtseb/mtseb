@@ -1,0 +1,28 @@
+name = "PLAID_eq"
+description = "PLAID_eq: classification dataset of the Bakeoff2024 archive (archive problem type DEVICE), 537 train and 537 test series."
+source = "tsml"
+archive = "Bakeoff2024"
+types = ["Clustering"]
+domain = "Energy"
+signal = "Electrical power"
+channels = "univariate"
+length = 1345
+revision = "zenodo:11197936"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/11197936"
+reference = "Middlehurst et al. 2024, Bake off redux, doi:10.1007/s10618-024-01022-1"
+mentions = 82
+downloads = 1429
+decision = "in"
+reason = "v1 clustering rank 45 by references"
+
+[[files]]
+name = "PLAID_eq_TRAIN.ts"
+url = "https://zenodo.org/api/records/11197936/files/PLAID_eq_TRAIN.ts/content"
+checksum = "md5:d2e6135e444753e05bed2deb78b12435"
+
+[[files]]
+name = "PLAID_eq_TEST.ts"
+url = "https://zenodo.org/api/records/11197936/files/PLAID_eq_TEST.ts/content"
+checksum = "md5:7ba577202f96f0b33fb2da925532f064"

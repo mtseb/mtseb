@@ -1,0 +1,28 @@
+name = "Handwriting"
+description = "Handwriting: classification dataset of the UEA archive (archive problem type HAR), 150 train and 850 test series."
+source = "tsml"
+archive = "UEA"
+types = ["Classification", "Clustering"]
+domain = "Human activity"
+signal = "Motion/IMU"
+channels = "multivariate"
+length = 152
+revision = "zenodo:11206227"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/11206227"
+reference = "Bagnall et al. 2018, The UEA multivariate time series classification archive, arXiv:1811.00075"
+mentions = 419
+downloads = 1941
+decision = "in"
+reason = "v1 classification rank 39 by references; v1 clustering rank 23 by references"
+
+[[files]]
+name = "Handwriting_TRAIN.ts"
+url = "https://zenodo.org/api/records/11206227/files/Handwriting_TRAIN.ts/content"
+checksum = "md5:13ebeffc8186263e88bde79d7e3c558c"
+
+[[files]]
+name = "Handwriting_TEST.ts"
+url = "https://zenodo.org/api/records/11206227/files/Handwriting_TEST.ts/content"
+checksum = "md5:230cbc221d42c491c85f9979d62d4494"

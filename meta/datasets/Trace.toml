@@ -1,0 +1,28 @@
+name = "Trace"
+description = "Trace: classification dataset of the UCR archive (archive problem type SENSOR), 100 train and 100 test series."
+source = "tsml"
+archive = "UCR"
+types = ["Classification"]
+domain = "Synthetic"
+signal = "Simulated"
+channels = "univariate"
+length = 275
+revision = "zenodo:11198344"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/11198344"
+reference = "Dau et al. 2019, The UCR time series archive, doi:10.1109/JAS.2019.1911747"
+mentions = 2015
+downloads = 2944
+decision = "out"
+reason = "saturated (HC2 1.000 >= 0.99)"
+
+[[files]]
+name = "Trace_TRAIN.ts"
+url = "https://zenodo.org/api/records/11198344/files/Trace_TRAIN.ts/content"
+checksum = "md5:b59a78e8bbd3ad1fdca267e920bcd932"
+
+[[files]]
+name = "Trace_TEST.ts"
+url = "https://zenodo.org/api/records/11198344/files/Trace_TEST.ts/content"
+checksum = "md5:7d0c461162ef955fad9c567ccd9d7577"

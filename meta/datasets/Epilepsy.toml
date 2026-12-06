@@ -1,0 +1,28 @@
+name = "Epilepsy"
+description = "Epilepsy: classification dataset of the UEA archive (archive problem type HAR), 137 train and 138 test series."
+source = "tsml"
+archive = "UEA"
+types = ["Classification"]
+domain = "Human activity"
+signal = "Motion/IMU"
+channels = "multivariate"
+length = 206
+revision = "zenodo:11206204"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/11206204"
+reference = "Bagnall et al. 2018, The UEA multivariate time series classification archive, arXiv:1811.00075"
+mentions = 446
+downloads = 2943
+decision = "out"
+reason = "saturated (HC2 0.998 >= 0.99)"
+
+[[files]]
+name = "Epilepsy_TRAIN.ts"
+url = "https://zenodo.org/api/records/11206204/files/Epilepsy_TRAIN.ts/content"
+checksum = "md5:5a91e56945516fe08b857ad5c94337b2"
+
+[[files]]
+name = "Epilepsy_TEST.ts"
+url = "https://zenodo.org/api/records/11206204/files/Epilepsy_TEST.ts/content"
+checksum = "md5:603bf7354d26d8af695dd191486fc3b0"

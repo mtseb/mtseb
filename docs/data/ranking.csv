@@ -1,0 +1,232 @@
+task,dataset,mentions,downloads,score,basis,test,family,quality,quality_reason
+classification,ECG200,596,5764,0.993,mentions,100,,in,
+classification,CBF,575,3413,0.986,mentions,900,,out,saturated (HC2 0.998 >= 0.99)
+classification,ECG5000,471,6734,0.979,mentions,4500,,in,
+classification,GunPoint,455,2507,0.972,mentions,150,,out,saturated (HC2 0.998 >= 0.99)
+classification,Adiac,426,2867,0.965,mentions,391,,in,
+classification,Wafer,557,4839,0.964,downloads (common word),6164,,out,saturated (HC2 1.000 >= 0.99)
+classification,Coffee,736,4632,0.958,downloads (common word),28,,out,test too small (28 < 100); saturated (HC2 1.000 >= 0.99)
+classification,ECGFiveDays,413,2584,0.958,mentions,861,,out,saturated (HC2 0.992 >= 0.99)
+classification,Cricket,313,4256,0.952,downloads (common word),72,Cricket,out,test too small (72 < 100); saturated (HC2 1.000 >= 0.99)
+classification,FordA,386,5256,0.951,mentions,1320,,in,
+classification,TwoLeadECG,381,3007,0.944,mentions,1139,,out,saturated (HC2 0.998 >= 0.99)
+classification,FaceFour,369,2376,0.937,mentions,88,,out,test too small (88 < 100)
+classification,Beef,556,3130,0.935,downloads (common word),30,,out,test too small (30 < 100); unstable (HC2 sd 0.080 > 0.05 over 30 resamples)
+classification,ItalyPowerDemand,358,1739,0.93,mentions,1029,,in,
+classification,Trace,2015,2944,0.923,downloads (common word),100,,out,saturated (HC2 1.000 >= 0.99)
+classification,OliveOil,357,1997,0.923,mentions,30,,out,test too small (30 < 100)
+classification,Epilepsy,446,2943,0.917,downloads (common word),138,,out,saturated (HC2 0.998 >= 0.99)
+classification,FaceAll,355,2270,0.915,mentions,1690,Faces,out,same recordings as FacesUCR (one per family)
+classification,MoteStrain,351,2397,0.908,mentions,1252,,in,
+classification,Earthquakes,641,2816,0.905,downloads (common word),139,,in,
+classification,Mallat,350,1570,0.901,mentions,2345,,in,
+classification,ArrowHead,336,1524,0.894,mentions,175,,in,
+classification,Heartbeat,707,2619,0.887,downloads (common word),205,,in,
+classification,SwedishLeaf,327,2212,0.887,mentions,625,,in,
+classification,OSULeaf,324,1313,0.88,mentions,242,,in,
+classification,BeetleFly,312,4095,0.873,mentions,20,,out,test too small (20 < 100); unstable (HC2 sd 0.067 > 0.05 over 30 resamples)
+classification,Plane,1061,2572,0.869,downloads (common word),105,,out,saturated (HC2 1.000 >= 0.99)
+classification,ElectricDevices,306,2806,0.866,mentions,7711,,in,
+classification,MedicalImages,299,1912,0.852,mentions,760,,in,
+classification,StarLightCurves,299,1984,0.852,mentions,8236,,in,
+classification,UWaveGestureLibrary,293,2308,0.845,mentions,320,UWave,out,same recordings as UWaveGestureLibraryAll (one per family)
+classification,FacesUCR,292,2066,0.831,mentions,2050,Faces,in,
+classification,Libras,292,2215,0.831,mentions,180,,in,
+classification,BirdChicken,290,2506,0.817,mentions,20,,out,test too small (20 < 100); unstable (HC2 sd 0.061 > 0.05 over 30 resamples)
+classification,FordB,290,2502,0.817,mentions,810,,in,
+classification,Car,1280,2307,0.81,downloads (common word),60,,out,test too small (60 < 100)
+classification,SelfRegulationSCP1,274,2372,0.81,mentions,293,,in,
+classification,Fish,794,2300,0.798,downloads (common word),175,,in,
+classification,DiatomSizeReduction,264,2020,0.789,mentions,306,,in,
+classification,TwoPatterns,264,2037,0.789,mentions,4000,,out,saturated (HC2 1.000 >= 0.99)
+classification,NATOPS,264,2807,0.789,mentions,180,,in,
+classification,Ham,631,2278,0.786,downloads (common word),105,,in,
+classification,ERing,259,2230,0.782,mentions,270,,in,
+classification,SelfRegulationSCP2,257,1750,0.775,mentions,180,,out,"near chance (best 0.537, chance 0.500)"
+classification,Computers,4043,2266,0.774,downloads (common word),250,,in,
+classification,EthanolConcentration,256,2158,0.768,mentions,263,,in,
+classification,BasicMotions,254,2096,0.761,mentions,40,,out,test too small (40 < 100)
+classification,SyntheticControl,248,2437,0.754,mentions,300,,out,saturated (HC2 0.999 >= 0.99)
+classification,Lightning7,247,1885,0.746,mentions,73,,out,test too small (73 < 100); unstable (HC2 sd 0.059 > 0.05 over 30 resamples)
+classification,Wine,440,2173,0.744,downloads (common word),54,,out,test too small (54 < 100)
+classification,FaceDetection,246,2297,0.739,mentions,3524,,in,
+classification,ChlorineConcentration,245,2590,0.732,mentions,3840,,in,
+classification,Strawberry,315,2120,0.726,downloads (common word),370,,in,
+classification,PEMS-SF,244,2080,0.725,mentions,173,,out,saturated (HC2 0.998 >= 0.99)
+classification,HandOutlines,242,1502,0.718,mentions,370,,in,
+classification,InlineSkate,236,1515,0.711,mentions,550,,in,
+classification,Lightning2,235,2118,0.704,mentions,61,,out,test too small (61 < 100)
+classification,RacketSports,230,2302,0.697,mentions,152,,in,
+classification,Herring,325,2063,0.69,downloads (common word),64,,out,test too small (64 < 100)
+classification,DistalPhalanxTW,229,1630,0.683,mentions,139,Phalanges,out,same recordings as PhalangesOutlinesCorrect (one per family)
+classification,ShapeletSim,229,1724,0.683,mentions,180,,out,saturated (HC2 1.000 >= 0.99)
+classification,CricketX,224,2415,0.676,mentions,390,Cricket,in,
+classification,ShapesAll,222,1675,0.669,mentions,600,,in,
+classification,ToeSegmentation1,220,1991,0.662,mentions,228,,in,
+classification,PenDigits,217,1644,0.655,mentions,3498,,out,saturated (HC2 0.996 >= 0.99)
+classification,ToeSegmentation2,214,1460,0.648,mentions,130,,in,
+classification,FingerMovements,212,2018,0.641,mentions,100,,out,"near chance (best 0.561, chance 0.500)"
+classification,Meat,411,1956,0.637,downloads (common word),60,,out,test too small (60 < 100)
+classification,LSST,209,1444,0.634,mentions,2466,,in,
+classification,Crop,1011,1955,0.631,downloads (common word),16800,,in,
+classification,CinCECGTorso,208,1834,0.627,mentions,1380,,out,saturated (HC2 0.993 >= 0.99)
+classification,MiddlePhalanxTW,206,1381,0.62,mentions,154,Phalanges,out,same recordings as PhalangesOutlinesCorrect (one per family)
+classification,Handwriting,419,1941,0.619,downloads (common word),850,,in,
+classification,DistalPhalanxOutlineAgeGroup,204,1812,0.599,mentions,139,Phalanges,out,same recordings as PhalangesOutlinesCorrect (one per family)
+classification,DistalPhalanxOutlineCorrect,204,2136,0.599,mentions,276,Phalanges,out,same recordings as PhalangesOutlinesCorrect (one per family)
+classification,ProximalPhalanxTW,204,1327,0.599,mentions,205,Phalanges,out,same recordings as PhalangesOutlinesCorrect (one per family)
+classification,MotorImagery,202,2017,0.592,mentions,100,,out,"near chance (best 0.540, chance 0.500)"
+classification,Yoga,397,1865,0.577,downloads (common word),3000,,in,
+classification,Chinatown,201,6764,0.577,mentions,343,,in,
+classification,CricketY,201,1630,0.577,mentions,390,Cricket,out,same recordings as CricketX (one per family)
+classification,ArticularyWordRecognition,200,2239,0.57,mentions,300,,out,saturated (HC2 0.996 >= 0.99)
+classification,SonyAIBORobotSurface1,199,54198,0.563,mentions,601,,in,
+classification,Symbols,1560,1831,0.56,downloads (common word),995,,in,
+classification,EigenWorms,197,2094,0.556,mentions,131,,in,
+classification,BME,196,1773,0.542,mentions,150,,out,saturated (HC2 0.999 >= 0.99)
+classification,CricketZ,196,1583,0.542,mentions,390,Cricket,out,same recordings as CricketX (one per family)
+classification,InsectWingbeatSound,193,1601,0.535,mentions,1980,,in,
+classification,ScreenType,191,1421,0.528,mentions,375,,in,
+classification,WormsTwoClass,190,1539,0.521,mentions,77,Worms,out,test too small (77 < 100)
+classification,AtrialFibrillation,189,1981,0.514,mentions,15,,out,test too small (15 < 100); unstable (HC2 sd 0.098 > 0.05 over 30 resamples)
+classification,PowerCons,188,1504,0.5,mentions,180,,in,
+classification,StandWalkJump,188,1342,0.5,mentions,15,,out,test too small (15 < 100); unstable (HC2 sd 0.127 > 0.05 over 30 resamples)
+classification,WordSynonyms,184,1459,0.493,mentions,638,Words,in,
+classification,FiftyWords,182,1914,0.486,mentions,455,Words,out,same recordings as WordSynonyms (one per family)
+classification,PhalangesOutlinesCorrect,180,1547,0.472,mentions,858,Phalanges,in,
+classification,UWaveGestureLibraryAll,180,1530,0.472,mentions,3582,UWave,in,
+classification,HandMovementDirection,179,1855,0.465,mentions,74,,out,test too small (74 < 100)
+classification,SonyAIBORobotSurface2,178,1946,0.458,mentions,953,,in,
+classification,ProximalPhalanxOutlineAgeGroup,177,1332,0.444,mentions,205,Phalanges,out,same recordings as PhalangesOutlinesCorrect (one per family)
+classification,ProximalPhalanxOutlineCorrect,177,1576,0.444,mentions,291,Phalanges,out,same recordings as PhalangesOutlinesCorrect (one per family)
+classification,MiddlePhalanxOutlineAgeGroup,176,1347,0.437,mentions,154,Phalanges,out,same recordings as PhalangesOutlinesCorrect (one per family)
+classification,Phoneme,315,1573,0.435,downloads (common word),1896,,in,
+classification,UMD,175,1318,0.43,mentions,144,,in,
+classification,Haptics,279,1572,0.429,downloads (common word),308,,in,
+classification,MiddlePhalanxOutlineCorrect,173,1519,0.423,mentions,291,Phalanges,out,same recordings as PhalangesOutlinesCorrect (one per family)
+classification,RefrigerationDevices,172,1461,0.415,mentions,375,,out,unstable (HC2 sd 0.055 > 0.05 over 30 resamples)
+classification,LargeKitchenAppliances,170,1592,0.408,mentions,375,,in,
+classification,SmallKitchenAppliances,169,1321,0.401,mentions,375,,in,
+classification,Worms,333,1543,0.399,downloads (common word),77,Worms,out,test too small (77 < 100)
+classification,DuckDuckGeese,148,1902,0.394,mentions,50,,out,test too small (50 < 100); unstable (HC2 sd 0.063 > 0.05 over 30 resamples)
+classification,GunPointAgeSpan,147,1277,0.387,mentions,316,GunPoint2018,out,saturated (HC2 0.997 >= 0.99)
+classification,ACSF1,137,773,0.38,mentions,100,,in,
+classification,NonInvasiveFetalECGThorax1,135,1568,0.373,mentions,1965,FetalECG,in,
+classification,FreezerRegularTrain,133,1396,0.366,mentions,2850,Freezer,out,saturated (HC2 0.999 >= 0.99)
+classification,HouseTwenty,130,1254,0.359,mentions,119,,in,
+classification,EthanolLevel,128,1329,0.331,mentions,500,,in,
+classification,GunPointMaleVersusFemale,128,1176,0.331,mentions,316,GunPoint2018,out,saturated (HC2 1.000 >= 0.99)
+classification,GunPointOldVersusYoung,128,1216,0.331,mentions,315,GunPoint2018,out,saturated (HC2 1.000 >= 0.99)
+classification,SmoothSubspace,128,1307,0.331,mentions,150,,in,
+classification,UWaveGestureLibraryX,126,1871,0.324,mentions,3582,UWave,out,same recordings as UWaveGestureLibraryAll (one per family)
+classification,PigCVP,118,1033,0.317,mentions,208,Pig,out,same recordings as PigAirwayPressure (one per family)
+classification,FreezerSmallTrain,117,1280,0.31,mentions,2850,Freezer,out,saturated (HC2 0.994 >= 0.99)
+classification,UWaveGestureLibraryY,114,1528,0.303,mentions,3582,UWave,out,same recordings as UWaveGestureLibraryAll (one per family)
+classification,EOGHorizontalSignal,110,1600,0.296,mentions,362,EOG,in,
+classification,SemgHandMovementCh2,109,1293,0.282,mentions,450,SemgHand,out,same recordings as SemgHandGenderCh2 (one per family)
+classification,PhonemeSpectra,109,1452,0.282,mentions,3353,,in,
+classification,PigAirwayPressure,108,1053,0.275,mentions,208,Pig,in,
+classification,InsectEPGRegularTrain,105,1169,0.261,mentions,249,InsectEPG,out,saturated (HC2 1.000 >= 0.99)
+classification,NonInvasiveFetalECGThorax2,105,1213,0.261,mentions,1965,FetalECG,out,same recordings as NonInvasiveFetalECGThorax1 (one per family)
+classification,EOGVerticalSignal,104,1544,0.239,mentions,362,EOG,out,same recordings as EOGHorizontalSignal (one per family)
+classification,PigArtPressure,104,991,0.239,mentions,208,Pig,out,same recordings as PigAirwayPressure (one per family)
+classification,SemgHandGenderCh2,104,1117,0.239,mentions,600,SemgHand,in,
+classification,DodgerLoopGame_nmv,103,1676,0.225,mentions,127,DodgerLoop,in,
+classification,MelbournePedestrian_nmv,103,1606,0.225,mentions,2319,,in,
+classification,UWaveGestureLibraryZ,101,1412,0.218,mentions,3582,UWave,out,same recordings as UWaveGestureLibraryAll (one per family)
+classification,DodgerLoopDay_nmv,99,1685,0.211,mentions,77,DodgerLoop,out,test too small (77 < 100)
+classification,DodgerLoopWeekend_nmv,97,1694,0.204,mentions,126,DodgerLoop,out,same recordings as DodgerLoopGame_nmv (one per family)
+classification,MixedShapesRegularTrain,96,1131,0.197,mentions,2425,MixedShapes,in,
+classification,InsectEPGSmallTrain,95,1044,0.19,mentions,249,InsectEPG,out,saturated (HC2 1.000 >= 0.99)
+classification,SemgHandSubjectCh2,93,992,0.183,mentions,450,SemgHand,out,same recordings as SemgHandGenderCh2 (one per family)
+classification,MixedShapesSmallTrain,89,1078,0.176,mentions,2425,MixedShapes,out,same recordings as MixedShapesRegularTrain (one per family)
+classification,PLAID_eq,82,1429,0.169,mentions,537,,in,
+classification,GesturePebbleZ1_eq,80,1356,0.162,mentions,172,GesturePebble,in,
+classification,Rock,490,1183,0.161,downloads (common word),50,,out,test too small (50 < 100)
+classification,AllGestureWiimoteX_eq,79,1939,0.155,mentions,700,AllGestureWiimote,in,
+classification,AllGestureWiimoteZ_eq,78,1658,0.141,mentions,700,AllGestureWiimote,out,same recordings as AllGestureWiimoteX_eq (one per family)
+classification,GesturePebbleZ2_eq,78,1306,0.141,mentions,158,GesturePebble,out,same recordings as GesturePebbleZ1_eq (one per family)
+classification,GestureMidAirD1_eq,76,1420,0.134,mentions,130,GestureMidAir,in,
+classification,AllGestureWiimoteY_eq,74,1671,0.127,mentions,700,AllGestureWiimote,out,same recordings as AllGestureWiimoteX_eq (one per family)
+classification,ShakeGestureWiimoteZ_eq,72,1291,0.12,mentions,50,,out,test too small (50 < 100)
+classification,GestureMidAirD2_eq,69,1421,0.106,mentions,130,GestureMidAir,out,same recordings as GestureMidAirD1_eq (one per family)
+classification,GestureMidAirD3_eq,69,1338,0.106,mentions,130,GestureMidAir,out,same recordings as GestureMidAirD1_eq (one per family)
+classification,PickupGestureWiimoteZ_eq,67,666,0.099,mentions,50,,out,test too small (50 < 100)
+classification,SharePriceIncrease,17,182,0.092,mentions,966,,in,
+classification,KeplerLightCurves,11,421,0.085,mentions,399,,in,
+classification,Colposcopy,9,219,0.077,mentions,101,,in,
+classification,ElectricDeviceDetection,8,193,0.07,mentions,3768,,in,
+classification,PhoneHeartbeatSound,4,135,0.063,mentions,182,,in,
+classification,AconityMINIPrinterSmall_eq,3,378,0.049,mentions,292,Aconity,out,same recordings as AconityMINIPrinterLarge_eq (one per family)
+classification,Covid3Month_disc,3,130,0.049,mentions,61,,out,duplicate of a regression dataset (_disc); test too small (61 < 100)
+classification,AconityMINIPrinterLarge_eq,2,419,0.021,mentions,1184,Aconity,in,
+classification,FloodModeling1_disc,2,132,0.021,mentions,202,,out,duplicate of a regression dataset (_disc)
+classification,FloodModeling2_disc,2,139,0.021,mentions,201,,out,duplicate of a regression dataset (_disc)
+classification,FloodModeling3_disc,2,114,0.021,mentions,184,,out,duplicate of a regression dataset (_disc)
+classification,Tools,3759,131,0.012,downloads (common word),134,,in,
+classification,AsphaltObstaclesUni_eq,1,347,0.0,mentions,391,Asphalt,out,same recordings as AsphaltPavementTypeUni_eq (one per family)
+classification,AsphaltPavementTypeUni_eq,1,433,0.0,mentions,1056,Asphalt,in,
+classification,AsphaltRegularityUni_eq,1,305,0.0,mentions,751,Asphalt,out,same recordings as AsphaltPavementTypeUni_eq (one per family)
+regression,IEEEPPG,35,156,0.984,mentions,1328,,out,unstable (best-model RMSE sd/mean 0.98 > 0.5 over 30 resamples)
+regression,AppliancesEnergy,24,322,0.968,mentions,42,,out,test too small (42 < 100)
+regression,PPGDalia_eq,22,144,0.952,mentions,21482,,in,
+regression,BenzeneConcentration_nmv,21,513,0.905,mentions,5163,,in,
+regression,FloodModeling1,21,52999,0.905,mentions,202,Flood,in,
+regression,Covid3Month,21,117,0.905,mentions,61,,out,test too small (61 < 100)
+regression,FloodModeling2,19,1362,0.873,mentions,201,Flood,out,same input series as FloodModeling1 (one per family)
+regression,FloodModeling3,19,195,0.873,mentions,184,Flood,out,same input series as FloodModeling1 (one per family)
+regression,BeijingPM25Quality_nmv,18,283,0.857,mentions,5048,BeijingPM,out,same input series as BeijingPM10Quality_nmv (one per family)
+regression,BeijingPM10Quality_nmv,17,256,0.81,mentions,5048,BeijingPM,in,
+regression,LiveFuelMoistureContent,17,153,0.81,mentions,1510,,in,
+regression,BIDMC32HR,17,159,0.81,mentions,2399,BIDMC,out,unstable (best-model RMSE sd/mean 2.13 > 0.5 over 30 resamples)
+regression,HouseholdPowerConsumption1_nmv,14,2217,0.794,mentions,686,HouseholdPower,in,
+regression,BIDMC32SpO2,13,66,0.778,mentions,2399,BIDMC,out,unstable (best-model RMSE sd/mean 3.42 > 0.5 over 30 resamples)
+regression,AustraliaRainfall,12,96,0.746,mentions,48081,,out,unstable (best-model RMSE sd/mean 0.62 > 0.5 over 30 resamples)
+regression,NewsHeadlineSentiment,12,98,0.746,mentions,24951,News,in,
+regression,NewsTitleSentiment,11,93,0.73,mentions,24951,News,out,same input series as NewsHeadlineSentiment (one per family)
+regression,BIDMC32RR,10,75,0.714,mentions,2399,BIDMC,out,unstable (best-model RMSE sd/mean 0.99 > 0.5 over 30 resamples)
+regression,HouseholdPowerConsumption2_nmv,9,120,0.698,mentions,686,HouseholdPower,out,same input series as HouseholdPowerConsumption1_nmv (one per family)
+regression,WindTurbinePower,5,92,0.667,mentions,256,,in,
+regression,CalciumConcentration,5,63,0.667,mentions,191,Soil2307,in,
+regression,DailyOilGasPrices,4,62,0.429,mentions,58,,out,financial data with a random (not chronological) split; test too small (58 < 100)
+regression,ChilledWaterPredictor,4,77,0.429,mentions,138,,in,
+regression,ElectricityPredictor,4,143,0.429,mentions,243,,in,
+regression,HotwaterPredictor,4,74,0.429,mentions,106,,in,
+regression,SolarRadiationAndalusia_nmv,4,138,0.429,mentions,202,,in,
+regression,SteamPredictor,4,60,0.429,mentions,90,,out,test too small (90 < 100)
+regression,AcousticContaminationMadrid_nmv,4,138,0.429,mentions,72,,out,test too small (72 < 100)
+regression,CopperConcentration,4,82,0.429,mentions,189,Soil2542,out,same input series as AluminiumConcentration (one per family)
+regression,DhakaHourlyAirQuality,4,74,0.429,mentions,621,,in,
+regression,IronConcentration,4,71,0.429,mentions,184,Soil1716,in,
+regression,PrecipitationAndalusia_nmv,4,137,0.429,mentions,202,,in,
+regression,SierraNevadaMountainsSnow,4,70,0.429,mentions,150,,in,
+regression,Covid19Andalusia,4,67,0.429,mentions,62,,out,test too small (62 < 100)
+regression,VentilatorPressure,4,62,0.429,mentions,22635,,in,
+regression,BitcoinSentiment,4,66,0.429,mentions,100,,out,financial data with a random (not chronological) split
+regression,OccupancyDetectionLight,3,71,0.032,mentions,103,,in,
+regression,TetuanEnergyConsumption,3,183,0.032,mentions,110,,in,
+regression,AluminiumConcentration,3,80,0.032,mentions,189,Soil2542,in,
+regression,BeijingIntAirportPM25Quality,3,60,0.032,mentions,472,,in,
+regression,BoronConcentration,3,70,0.032,mentions,188,Soil2542,out,unstable (best-model RMSE sd/mean 0.88 > 0.5 over 30 resamples)
+regression,DailyTemperatureLatitude,3,81,0.032,mentions,11760,,in,
+regression,MadridPM10Quality_nmv,3,126,0.032,mentions,2077,,in,
+regression,MagnesiumConcentration,3,56,0.032,mentions,669,Soil3578,out,same input series as PhosphorusConcentration (one per family)
+regression,ManganeseConcentration,3,65,0.032,mentions,184,Soil1716,out,same input series as IronConcentration (one per family)
+regression,MetroInterstateTrafficVolume,3,63,0.032,mentions,365,,in,
+regression,ParkingBirmingham_eq,3,6237,0.032,mentions,597,,in,
+regression,PhosphorusConcentration,3,70,0.032,mentions,675,Soil3578,in,
+regression,PotassiumConcentration,3,69,0.032,mentions,669,Soil3578,out,same input series as PhosphorusConcentration (one per family)
+regression,SodiumConcentration,3,67,0.032,mentions,183,Soil1716,out,same input series as IronConcentration (one per family)
+regression,SulphurConcentration,3,61,0.032,mentions,191,Soil2307,out,unstable (best-model RMSE sd/mean 0.53 > 0.5 over 30 resamples)
+regression,ZincConcentration,3,71,0.032,mentions,191,Soil2307,out,same input series as CalciumConcentration (one per family)
+regression,ElectricMotorTemperature,3,102,0.032,mentions,6645,,in,
+regression,GasSensorArrayAcetone,3,85,0.032,mentions,140,GasSensorArray,out,unstable (best-model RMSE sd/mean 0.58 > 0.5 over 30 resamples)
+regression,GasSensorArrayEthanol,3,89,0.032,mentions,140,GasSensorArray,in,
+regression,WaveDataTension,3,74,0.032,mentions,568,,in,
+regression,BarCrawl6min,3,3146,0.032,mentions,61,,out,test too small (61 < 100)
+regression,BinanceCoinSentiment,3,66,0.032,mentions,79,,out,financial data with a random (not chronological) split; test too small (79 < 100)
+regression,CardanoSentiment,3,49,0.032,mentions,33,,out,financial data with a random (not chronological) split; test too small (33 < 100)
+regression,EthereumSentiment,3,59,0.032,mentions,107,,out,financial data with a random (not chronological) split
+regression,NaturalGasPricesSentiment,3,1343,0.032,mentions,28,,out,financial data with a random (not chronological) split; test too small (28 < 100)
+regression,LPGasMonitoringHomeActivity,2,69,0.0,mentions,865,HomeGas,in,
+regression,MethaneMonitoringHomeActivity,2,63,0.0,mentions,865,HomeGas,out,same input series as LPGasMonitoringHomeActivity (one per family)

@@ -1,0 +1,28 @@
+name = "Colposcopy"
+description = "Colposcopy: classification dataset of the Bakeoff2024 archive (archive problem type IMAGE), 99 train and 101 test series."
+source = "tsml"
+archive = "Bakeoff2024"
+types = ["Classification"]
+domain = "Image-derived"
+signal = "Shape outline"
+channels = "univariate"
+length = 180
+revision = "zenodo:11217999"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/11217999"
+reference = "Middlehurst et al. 2024, Bake off redux, doi:10.1007/s10618-024-01022-1"
+mentions = 9
+downloads = 219
+decision = "out"
+reason = "passes the checks but is outside the v1 top 50 by references"
+
+[[files]]
+name = "Colposcopy_TRAIN.ts"
+url = "https://zenodo.org/api/records/11217999/files/Colposcopy_TRAIN.ts/content"
+checksum = "md5:17e1477cb8fb785d44129b94cf8d4381"
+
+[[files]]
+name = "Colposcopy_TEST.ts"
+url = "https://zenodo.org/api/records/11217999/files/Colposcopy_TEST.ts/content"
+checksum = "md5:04dc89431abfba1f91b24c179c749267"

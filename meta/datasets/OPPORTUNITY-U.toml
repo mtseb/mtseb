@@ -1,0 +1,31 @@
+name = "OPPORTUNITY-U"
+description = "OPPORTUNITY series of TSB-AD-U: 27 evaluation series, length 9057 to 29182."
+source = "tsbad"
+archive = "TSB-AD"
+types = ["Anomaly"]
+domain = "Human activity"
+signal = "Motion/IMU"
+channels = "univariate"
+length = 15653
+revision = "tsb-ad:303dffb"
+license = "CC BY 4.0"
+license_use = "open"
+license_source = "https://archive.ics.uci.edu/dataset/226/opportunity+activity+recognition"
+reference = "Liu and Paparrizos 2024, The elephant in the room: towards a reliable time-series anomaly detection benchmark (TSB-AD), NeurIPS Datasets and Benchmarks"
+mentions = 0
+decision = "in"
+reason = "licence CC BY 4.0; 27 evaluation series in TSB-AD-U"
+
+[parameters]
+tsbad_source = "OPPORTUNITY"
+variant = "U"
+
+[[files]]
+name = "TSB-AD-U.zip"
+url = "https://www.thedatum.org/datasets/TSB-AD-U.zip"
+checksum = "md5:df863947c975567ad2b96f0603adb0ad"
+
+[[files]]
+name = "TSB-AD-U-Eva.csv"
+url = "https://raw.githubusercontent.com/TheDatumOrg/TSB-AD/303dffbfc11612995b17b06633f8c9d0ea0e38e5/Datasets/File_List/TSB-AD-U-Eva.csv"
+checksum = "md5:af4cdb76ed8006e4cf689d892d9c1f1e"

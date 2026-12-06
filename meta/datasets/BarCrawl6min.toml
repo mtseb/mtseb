@@ -1,0 +1,28 @@
+name = "BarCrawl6min"
+description = "BarCrawl6min: regression dataset of the TSER archive, 140 train and 61 test series."
+source = "tsml"
+archive = "TSER"
+types = ["Regression"]
+domain = "Health"
+signal = "Motion/IMU"
+channels = "multivariate"
+length = 360
+revision = "zenodo:11235391"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/11235391"
+reference = "Tan et al. 2021, Time series extrinsic regression, doi:10.1007/s10618-021-00745-9"
+mentions = 3
+downloads = 3146
+decision = "out"
+reason = "test too small (61 < 100)"
+
+[[files]]
+name = "BarCrawl6min_TRAIN.ts"
+url = "https://zenodo.org/api/records/11235391/files/BarCrawl6min_TRAIN.ts/content"
+checksum = "md5:6ee5dce7bf6cbcb2675ff23bacb7b327"
+
+[[files]]
+name = "BarCrawl6min_TEST.ts"
+url = "https://zenodo.org/api/records/11235391/files/BarCrawl6min_TEST.ts/content"
+checksum = "md5:f50c61681f5db609522454b50f53a9ad"

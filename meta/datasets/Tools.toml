@@ -1,0 +1,28 @@
+name = "Tools"
+description = "Tools: classification dataset of the Bakeoff2024 archive (archive problem type unknown), 310 train and 134 test series."
+source = "tsml"
+archive = "Bakeoff2024"
+types = ["Classification"]
+domain = "Human activity"
+signal = "Motion/IMU"
+channels = "univariate"
+length = 2926
+revision = "zenodo:11218023"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/11218023"
+reference = "Middlehurst et al. 2024, Bake off redux, doi:10.1007/s10618-024-01022-1"
+mentions = 3759
+downloads = 131
+decision = "out"
+reason = "passes the checks but is outside the v1 top 50 by references"
+
+[[files]]
+name = "Tools_TRAIN.ts"
+url = "https://zenodo.org/api/records/11218023/files/Tools_TRAIN.ts/content"
+checksum = "md5:2fb4092df05f2c89fde9e349a789f829"
+
+[[files]]
+name = "Tools_TEST.ts"
+url = "https://zenodo.org/api/records/11218023/files/Tools_TEST.ts/content"
+checksum = "md5:d0dbe521b97af62ca080b416445bb88e"

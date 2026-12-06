@@ -1,0 +1,28 @@
+name = "MagnesiumConcentration"
+description = "MagnesiumConcentration: regression dataset of the TSER archive, 1560 train and 669 test series."
+source = "tsml"
+archive = "TSER"
+types = ["Regression"]
+domain = "Environment"
+signal = "Spectrum"
+channels = "univariate"
+length = 3578
+revision = "zenodo:11236668"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/11236668"
+reference = "Tan et al. 2021, Time series extrinsic regression, doi:10.1007/s10618-021-00745-9"
+mentions = 3
+downloads = 56
+decision = "out"
+reason = "same input series as PhosphorusConcentration (one per family)"
+
+[[files]]
+name = "MagnesiumConcentration_TRAIN.ts"
+url = "https://zenodo.org/api/records/11236668/files/MagnesiumConcentration_TRAIN.ts/content"
+checksum = "md5:c7c7b4d5612dc9bb0c3b4682155210b9"
+
+[[files]]
+name = "MagnesiumConcentration_TEST.ts"
+url = "https://zenodo.org/api/records/11236668/files/MagnesiumConcentration_TEST.ts/content"
+checksum = "md5:b83db7888d507c3a38a348eb4fad97e1"

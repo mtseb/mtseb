@@ -1,0 +1,28 @@
+name = "AustraliaRainfall"
+description = "AustraliaRainfall: regression dataset of the TSER archive, 112186 train and 48081 test series."
+source = "tsml"
+archive = "TSER"
+types = ["Regression"]
+domain = "Environment"
+signal = "Physical sensor"
+channels = "multivariate"
+length = 24
+revision = "zenodo:18484479"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/18484479"
+reference = "Tan et al. 2021, Time series extrinsic regression, doi:10.1007/s10618-021-00745-9"
+mentions = 12
+downloads = 96
+decision = "out"
+reason = "unstable (best-model RMSE sd/mean 0.62 > 0.5 over 30 resamples)"
+
+[[files]]
+name = "AustraliaRainfall_TRAIN.ts"
+url = "https://zenodo.org/api/records/18484479/files/AustraliaRainfall_TRAIN.ts/content"
+checksum = "md5:6d8f9fe355a46035defeaa0855b67ff7"
+
+[[files]]
+name = "AustraliaRainfall_TEST.ts"
+url = "https://zenodo.org/api/records/18484479/files/AustraliaRainfall_TEST.ts/content"
+checksum = "md5:ac0d0c919bfc096bc42ad00d5f4c8e63"

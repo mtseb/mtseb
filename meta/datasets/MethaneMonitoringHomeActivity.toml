@@ -1,0 +1,28 @@
+name = "MethaneMonitoringHomeActivity"
+description = "MethaneMonitoringHomeActivity: regression dataset of the TSER archive, 2017 train and 865 test series."
+source = "tsml"
+archive = "TSER"
+types = ["Regression"]
+domain = "Environment"
+signal = "Physical sensor"
+channels = "univariate"
+length = 100
+revision = "zenodo:11236678"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/11236678"
+reference = "Tan et al. 2021, Time series extrinsic regression, doi:10.1007/s10618-021-00745-9"
+mentions = 2
+downloads = 63
+decision = "out"
+reason = "same input series as LPGasMonitoringHomeActivity (one per family)"
+
+[[files]]
+name = "MethaneMonitoringHomeActivity_TRAIN.ts"
+url = "https://zenodo.org/api/records/11236678/files/MethaneMonitoringHomeActivity_TRAIN.ts/content"
+checksum = "md5:9df0bcc6b632dc341eacc0678d4e8b87"
+
+[[files]]
+name = "MethaneMonitoringHomeActivity_TEST.ts"
+url = "https://zenodo.org/api/records/11236678/files/MethaneMonitoringHomeActivity_TEST.ts/content"
+checksum = "md5:3994a083d5c346bc7149cfea22f12670"

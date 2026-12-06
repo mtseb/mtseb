@@ -1,0 +1,28 @@
+name = "DailyOilGasPrices"
+description = "DailyOilGasPrices: regression dataset of the TSER archive, 133 train and 58 test series."
+source = "tsml"
+archive = "TSER"
+types = ["Regression"]
+domain = "Finance"
+signal = "Price/Volume"
+channels = "multivariate"
+length = 30
+revision = "zenodo:11235494"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/11235494"
+reference = "Tan et al. 2021, Time series extrinsic regression, doi:10.1007/s10618-021-00745-9"
+mentions = 4
+downloads = 62
+decision = "out"
+reason = "financial data with a random (not chronological) split; test too small (58 < 100)"
+
+[[files]]
+name = "DailyOilGasPrices_TRAIN.ts"
+url = "https://zenodo.org/api/records/11235494/files/DailyOilGasPrices_TRAIN.ts/content"
+checksum = "md5:e68899f956d746b48d34e16a336b0b83"
+
+[[files]]
+name = "DailyOilGasPrices_TEST.ts"
+url = "https://zenodo.org/api/records/11235494/files/DailyOilGasPrices_TEST.ts/content"
+checksum = "md5:ae70f3dd0ad8209ed2be9dac825222ac"

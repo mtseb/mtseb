@@ -1,0 +1,28 @@
+name = "EthereumSentiment"
+description = "EthereumSentiment: regression dataset of the TSER archive, 249 train and 107 test series."
+source = "tsml"
+archive = "TSER"
+types = ["Regression"]
+domain = "Finance"
+signal = "Price/Volume"
+channels = "multivariate"
+length = 24
+revision = "zenodo:11235577"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/11235577"
+reference = "Tan et al. 2021, Time series extrinsic regression, doi:10.1007/s10618-021-00745-9"
+mentions = 3
+downloads = 59
+decision = "out"
+reason = "financial data with a random (not chronological) split"
+
+[[files]]
+name = "EthereumSentiment_TRAIN.ts"
+url = "https://zenodo.org/api/records/11235577/files/EthereumSentiment_TRAIN.ts/content"
+checksum = "md5:b696f2d4850999c20ea0d05cb4bf5517"
+
+[[files]]
+name = "EthereumSentiment_TEST.ts"
+url = "https://zenodo.org/api/records/11235577/files/EthereumSentiment_TEST.ts/content"
+checksum = "md5:e36d002e382871c0a221ccfeeb2cd377"

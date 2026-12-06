@@ -1,0 +1,28 @@
+name = "Covid3Month_disc"
+description = "Covid3Month_disc: classification dataset of the Bakeoff2024 archive (archive problem type unknown), 140 train and 61 test series."
+source = "tsml"
+archive = "Bakeoff2024"
+types = ["Classification"]
+domain = "Health"
+signal = "Count/Traffic"
+channels = "univariate"
+length = 84
+revision = "zenodo:11218003"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/11218003"
+reference = "Middlehurst et al. 2024, Bake off redux, doi:10.1007/s10618-024-01022-1"
+mentions = 3
+downloads = 130
+decision = "out"
+reason = "duplicate of a regression dataset (_disc); test too small (61 < 100)"
+
+[[files]]
+name = "Covid3Month_disc_TRAIN.ts"
+url = "https://zenodo.org/api/records/11218003/files/Covid3Month_disc_TRAIN.ts/content"
+checksum = "md5:d16975f19dbcbd2d6678e7dd1870c215"
+
+[[files]]
+name = "Covid3Month_disc_TEST.ts"
+url = "https://zenodo.org/api/records/11218003/files/Covid3Month_disc_TEST.ts/content"
+checksum = "md5:12516889dc8d42394696e0cda4b0c47e"

@@ -1,0 +1,28 @@
+name = "LPGasMonitoringHomeActivity"
+description = "LPGasMonitoringHomeActivity: regression dataset of the TSER archive, 2017 train and 865 test series."
+source = "tsml"
+archive = "TSER"
+types = ["Regression"]
+domain = "Environment"
+signal = "Physical sensor"
+channels = "univariate"
+length = 100
+revision = "zenodo:11236623"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/11236623"
+reference = "Tan et al. 2021, Time series extrinsic regression, doi:10.1007/s10618-021-00745-9"
+mentions = 2
+downloads = 69
+decision = "in"
+reason = "v1 regression rank 31 by references"
+
+[[files]]
+name = "LPGasMonitoringHomeActivity_TRAIN.ts"
+url = "https://zenodo.org/api/records/11236623/files/LPGasMonitoringHomeActivity_TRAIN.ts/content"
+checksum = "md5:aa3bbbe092b2f4dcf23a67020c7d9225"
+
+[[files]]
+name = "LPGasMonitoringHomeActivity_TEST.ts"
+url = "https://zenodo.org/api/records/11236623/files/LPGasMonitoringHomeActivity_TEST.ts/content"
+checksum = "md5:09683454e6322f4f1f618a95579aa7e5"

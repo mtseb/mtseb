@@ -1,0 +1,28 @@
+name = "AtrialFibrillation"
+description = "AtrialFibrillation: classification dataset of the UEA archive (archive problem type ECG), 15 train and 15 test series."
+source = "tsml"
+archive = "UEA"
+types = ["Classification"]
+domain = "Health"
+signal = "ECG"
+channels = "multivariate"
+length = 640
+revision = "zenodo:11206175"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/11206175"
+reference = "Bagnall et al. 2018, The UEA multivariate time series classification archive, arXiv:1811.00075"
+mentions = 189
+downloads = 1981
+decision = "out"
+reason = "test too small (15 < 100); unstable (HC2 sd 0.098 > 0.05 over 30 resamples)"
+
+[[files]]
+name = "AtrialFibrillation_TRAIN.ts"
+url = "https://zenodo.org/api/records/11206175/files/AtrialFibrillation_TRAIN.ts/content"
+checksum = "md5:a806e08600067ce7e2244367681ccc2f"
+
+[[files]]
+name = "AtrialFibrillation_TEST.ts"
+url = "https://zenodo.org/api/records/11206175/files/AtrialFibrillation_TEST.ts/content"
+checksum = "md5:d2ad9c06d1f0bca26a158f4c5157f3e3"

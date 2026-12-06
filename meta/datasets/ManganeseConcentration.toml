@@ -1,0 +1,28 @@
+name = "ManganeseConcentration"
+description = "ManganeseConcentration: regression dataset of the TSER archive, 427 train and 184 test series."
+source = "tsml"
+archive = "TSER"
+types = ["Regression"]
+domain = "Environment"
+signal = "Spectrum"
+channels = "univariate"
+length = 1716
+revision = "zenodo:11236670"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/11236670"
+reference = "Tan et al. 2021, Time series extrinsic regression, doi:10.1007/s10618-021-00745-9"
+mentions = 3
+downloads = 65
+decision = "out"
+reason = "same input series as IronConcentration (one per family)"
+
+[[files]]
+name = "ManganeseConcentration_TRAIN.ts"
+url = "https://zenodo.org/api/records/11236670/files/ManganeseConcentration_TRAIN.ts/content"
+checksum = "md5:d6d5006f500e183ed11a4e8c15db0ed9"
+
+[[files]]
+name = "ManganeseConcentration_TEST.ts"
+url = "https://zenodo.org/api/records/11236670/files/ManganeseConcentration_TEST.ts/content"
+checksum = "md5:cefcccde7979b1038ffabb0034580742"

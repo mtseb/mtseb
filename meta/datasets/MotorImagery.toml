@@ -1,0 +1,28 @@
+name = "MotorImagery"
+description = "MotorImagery: classification dataset of the UEA archive (archive problem type EEG), 278 train and 100 test series."
+source = "tsml"
+archive = "UEA"
+types = ["Classification"]
+domain = "Health"
+signal = "EEG"
+channels = "multivariate"
+length = 3000
+revision = "zenodo:11206246"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/11206246"
+reference = "Bagnall et al. 2018, The UEA multivariate time series classification archive, arXiv:1811.00075"
+mentions = 202
+downloads = 2017
+decision = "out"
+reason = "near chance (best 0.540, chance 0.500)"
+
+[[files]]
+name = "MotorImagery_TRAIN.ts"
+url = "https://zenodo.org/api/records/11206246/files/MotorImagery_TRAIN.ts/content"
+checksum = "md5:cce0bc3f0ed0f9d7000636634150b414"
+
+[[files]]
+name = "MotorImagery_TEST.ts"
+url = "https://zenodo.org/api/records/11206246/files/MotorImagery_TEST.ts/content"
+checksum = "md5:e228f7d6f709e2a141f138b76e91f709"

@@ -1,0 +1,28 @@
+name = "Libras"
+description = "Libras: classification dataset of the UEA archive (archive problem type HAR), 180 train and 180 test series."
+source = "tsml"
+archive = "UEA"
+types = ["Classification"]
+domain = "Human activity"
+signal = "Motion/IMU"
+channels = "multivariate"
+length = 45
+revision = "zenodo:11206239"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/11206239"
+reference = "Bagnall et al. 2018, The UEA multivariate time series classification archive, arXiv:1811.00075"
+mentions = 292
+downloads = 2215
+decision = "in"
+reason = "v1 classification rank 17 by references"
+
+[[files]]
+name = "Libras_TRAIN.ts"
+url = "https://zenodo.org/api/records/11206239/files/Libras_TRAIN.ts/content"
+checksum = "md5:6103d6c4896978a02c7a0b3767ccc312"
+
+[[files]]
+name = "Libras_TEST.ts"
+url = "https://zenodo.org/api/records/11206239/files/Libras_TEST.ts/content"
+checksum = "md5:2261b028cc99344c7cd608001653d0b6"

@@ -1,0 +1,28 @@
+name = "MiddlePhalanxOutlineCorrect"
+description = "MiddlePhalanxOutlineCorrect: classification dataset of the UCR archive (archive problem type IMAGE), 600 train and 291 test series."
+source = "tsml"
+archive = "UCR"
+types = ["Classification"]
+domain = "Image-derived"
+signal = "Shape outline"
+channels = "univariate"
+length = 80
+revision = "zenodo:11197782"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/11197782"
+reference = "Dau et al. 2019, The UCR time series archive, doi:10.1109/JAS.2019.1911747"
+mentions = 173
+downloads = 1519
+decision = "out"
+reason = "same recordings as PhalangesOutlinesCorrect (one per family)"
+
+[[files]]
+name = "MiddlePhalanxOutlineCorrect_TRAIN.ts"
+url = "https://zenodo.org/api/records/11197782/files/MiddlePhalanxOutlineCorrect_TRAIN.ts/content"
+checksum = "md5:7c304709866fbb9d454ba68e0b762bca"
+
+[[files]]
+name = "MiddlePhalanxOutlineCorrect_TEST.ts"
+url = "https://zenodo.org/api/records/11197782/files/MiddlePhalanxOutlineCorrect_TEST.ts/content"
+checksum = "md5:a438d46321f67aa7f42f531283c6eb22"

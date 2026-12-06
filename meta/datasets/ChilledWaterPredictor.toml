@@ -1,0 +1,28 @@
+name = "ChilledWaterPredictor"
+description = "ChilledWaterPredictor: regression dataset of the TSER archive, 321 train and 138 test series."
+source = "tsml"
+archive = "TSER"
+types = ["Regression"]
+domain = "Energy"
+signal = "Physical sensor"
+channels = "multivariate"
+length = 168
+revision = "zenodo:11235475"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/11235475"
+reference = "Tan et al. 2021, Time series extrinsic regression, doi:10.1007/s10618-021-00745-9"
+mentions = 4
+downloads = 77
+decision = "in"
+reason = "v1 regression rank 10 by references"
+
+[[files]]
+name = "ChilledWaterPredictor_TRAIN.ts"
+url = "https://zenodo.org/api/records/11235475/files/ChilledWaterPredictor_TRAIN.ts/content"
+checksum = "md5:d63af65993fdc7dba5f32aeac5aacf97"
+
+[[files]]
+name = "ChilledWaterPredictor_TEST.ts"
+url = "https://zenodo.org/api/records/11235475/files/ChilledWaterPredictor_TEST.ts/content"
+checksum = "md5:38eb3cda100406315bd9bd49e351b31e"

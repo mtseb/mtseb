@@ -1,0 +1,28 @@
+name = "Lightning7"
+description = "Lightning7: classification dataset of the UCR archive (archive problem type SENSOR), 70 train and 73 test series."
+source = "tsml"
+archive = "UCR"
+types = ["Classification"]
+domain = "Environment"
+signal = "Physical sensor"
+channels = "univariate"
+length = 319
+revision = "zenodo:11197706"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/11197706"
+reference = "Dau et al. 2019, The UCR time series archive, doi:10.1109/JAS.2019.1911747"
+mentions = 247
+downloads = 1885
+decision = "out"
+reason = "test too small (73 < 100); unstable (HC2 sd 0.059 > 0.05 over 30 resamples)"
+
+[[files]]
+name = "Lightning7_TRAIN.ts"
+url = "https://zenodo.org/api/records/11197706/files/Lightning7_TRAIN.ts/content"
+checksum = "md5:96647deb1a2b9490462e35c8fd899dca"
+
+[[files]]
+name = "Lightning7_TEST.ts"
+url = "https://zenodo.org/api/records/11197706/files/Lightning7_TEST.ts/content"
+checksum = "md5:51511a45be7662ac3a14b00156d580ed"

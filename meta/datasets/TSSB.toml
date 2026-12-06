@@ -1,0 +1,25 @@
+name = "TSSB"
+description = "Time Series Segmentation Benchmark: 75 univariate series made by joining UCR classes, length 240 to 20700, one annotation each."
+source = "tssb"
+archive = "UCR"
+types = ["Segmentation"]
+domain = "Image-derived"
+signal = "Shape outline"
+channels = "univariate"
+length = 3456
+revision = "tssb:e0c7a1f"
+license = "BSD-3-Clause"
+license_use = "open"
+license_source = "https://github.com/ermshaua/time-series-segmentation-benchmark/blob/e0c7a1f/LICENSE"
+reference = "Schäfer, Ermshaus and Leser 2021, ClaSP: time series segmentation, CIKM (TSSB introduced there)"
+mentions = 78
+decision = "in"
+reason = "v1 segmentation; built from UCR, so a model that saw UCR has seen it"
+
+[parameters]
+margin_fraction = 0.01
+
+[[files]]
+name = "tssb.csv.zip"
+url = "https://raw.githubusercontent.com/ermshaua/time-series-segmentation-benchmark/e0c7a1f6cee6874e60cbacd3b8601f2de259606e/tssb/datasets/tssb.csv.zip"
+checksum = "md5:a83d6533e46cb2c3b72be93bf1dab100"

@@ -1,0 +1,28 @@
+name = "MedicalImages"
+description = "MedicalImages: classification dataset of the UCR archive (archive problem type IMAGE), 381 train and 760 test series."
+source = "tsml"
+archive = "UCR"
+types = ["Classification", "Clustering"]
+domain = "Image-derived"
+signal = "Shape outline"
+channels = "univariate"
+length = 99
+revision = "zenodo:11197752"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/11197752"
+reference = "Dau et al. 2019, The UCR time series archive, doi:10.1109/JAS.2019.1911747"
+mentions = 299
+downloads = 1912
+decision = "in"
+reason = "v1 classification rank 14 by references; v1 clustering rank 9 by references"
+
+[[files]]
+name = "MedicalImages_TRAIN.ts"
+url = "https://zenodo.org/api/records/11197752/files/MedicalImages_TRAIN.ts/content"
+checksum = "md5:1d9f7563053803dcc1cc30737133d391"
+
+[[files]]
+name = "MedicalImages_TEST.ts"
+url = "https://zenodo.org/api/records/11197752/files/MedicalImages_TEST.ts/content"
+checksum = "md5:8c015f991885f1ec93d3fa4587c5282b"

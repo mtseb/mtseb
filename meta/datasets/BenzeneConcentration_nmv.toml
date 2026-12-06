@@ -1,0 +1,28 @@
+name = "BenzeneConcentration_nmv"
+description = "BenzeneConcentration_nmv: regression dataset of the TSER archive, 3349 train and 5163 test series."
+source = "tsml"
+archive = "TSER"
+types = ["Regression"]
+domain = "Environment"
+signal = "Physical sensor"
+channels = "multivariate"
+length = 240
+revision = "zenodo:21871727"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/21871727"
+reference = "Tan et al. 2021, Time series extrinsic regression, doi:10.1007/s10618-021-00745-9"
+mentions = 21
+downloads = 513
+decision = "in"
+reason = "v1 regression rank 2 by references"
+
+[[files]]
+name = "BenzeneConcentration_nmv_TRAIN.ts"
+url = "https://zenodo.org/api/records/21871727/files/BenzeneConcentration_nmv_TRAIN.ts/content"
+checksum = "md5:466acef2290f4a4c86b27273320981f7"
+
+[[files]]
+name = "BenzeneConcentration_nmv_TEST.ts"
+url = "https://zenodo.org/api/records/21871727/files/BenzeneConcentration_nmv_TEST.ts/content"
+checksum = "md5:cbb32547c19094d71860082d619b7891"

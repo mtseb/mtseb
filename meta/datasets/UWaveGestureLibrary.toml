@@ -1,0 +1,28 @@
+name = "UWaveGestureLibrary"
+description = "UWaveGestureLibrary: classification dataset of the UEA archive (archive problem type HAR), 120 train and 320 test series."
+source = "tsml"
+archive = "UEA"
+types = ["Classification"]
+domain = "Human activity"
+signal = "Motion/IMU"
+channels = "multivariate"
+length = 315
+revision = "zenodo:11206282"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/11206282"
+reference = "Bagnall et al. 2018, The UEA multivariate time series classification archive, arXiv:1811.00075"
+mentions = 293
+downloads = 2308
+decision = "out"
+reason = "same recordings as UWaveGestureLibraryAll (one per family)"
+
+[[files]]
+name = "UWaveGestureLibrary_TRAIN.ts"
+url = "https://zenodo.org/api/records/11206282/files/UWaveGestureLibrary_TRAIN.ts/content"
+checksum = "md5:a5469b8697378d343239329dd7579eb2"
+
+[[files]]
+name = "UWaveGestureLibrary_TEST.ts"
+url = "https://zenodo.org/api/records/11206282/files/UWaveGestureLibrary_TEST.ts/content"
+checksum = "md5:af2fd28d69a3faf1173f3c13b18c00de"

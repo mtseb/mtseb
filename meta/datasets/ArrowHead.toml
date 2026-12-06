@@ -1,0 +1,28 @@
+name = "ArrowHead"
+description = "ArrowHead: classification dataset of the UCR archive (archive problem type IMAGE), 36 train and 175 test series."
+source = "tsml"
+archive = "UCR"
+types = ["Classification"]
+domain = "Image-derived"
+signal = "Shape outline"
+channels = "univariate"
+length = 251
+revision = "zenodo:11185163"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/11185163"
+reference = "Dau et al. 2019, The UCR time series archive, doi:10.1109/JAS.2019.1911747"
+mentions = 336
+downloads = 1524
+decision = "in"
+reason = "v1 classification rank 9 by references"
+
+[[files]]
+name = "ArrowHead_TRAIN.ts"
+url = "https://zenodo.org/api/records/11185163/files/ArrowHead_TRAIN.ts/content"
+checksum = "md5:4baec0db4de7938295d7d1214b8c22ca"
+
+[[files]]
+name = "ArrowHead_TEST.ts"
+url = "https://zenodo.org/api/records/11185163/files/ArrowHead_TEST.ts/content"
+checksum = "md5:9103215ce588c9a8afa9869710436cc0"

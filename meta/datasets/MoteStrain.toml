@@ -1,0 +1,28 @@
+name = "MoteStrain"
+description = "MoteStrain: classification dataset of the UCR archive (archive problem type SENSOR), 20 train and 1252 test series."
+source = "tsml"
+archive = "UCR"
+types = ["Classification", "Clustering"]
+domain = "Industry"
+signal = "Physical sensor"
+channels = "univariate"
+length = 84
+revision = "zenodo:11197817"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/11197817"
+reference = "Dau et al. 2019, The UCR time series archive, doi:10.1109/JAS.2019.1911747"
+mentions = 351
+downloads = 2397
+decision = "in"
+reason = "v1 classification rank 6 by references; v1 clustering rank 5 by references"
+
+[[files]]
+name = "MoteStrain_TRAIN.ts"
+url = "https://zenodo.org/api/records/11197817/files/MoteStrain_TRAIN.ts/content"
+checksum = "md5:f894263222bf74e798537007c8bb380b"
+
+[[files]]
+name = "MoteStrain_TEST.ts"
+url = "https://zenodo.org/api/records/11197817/files/MoteStrain_TEST.ts/content"
+checksum = "md5:6168942fe28ea706c4e0a9077194967c"

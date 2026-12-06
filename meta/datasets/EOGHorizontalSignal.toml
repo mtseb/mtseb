@@ -1,0 +1,28 @@
+name = "EOGHorizontalSignal"
+description = "EOGHorizontalSignal: classification dataset of the UCR archive (archive problem type EOG), 362 train and 362 test series."
+source = "tsml"
+archive = "UCR"
+types = ["Clustering"]
+domain = "Health"
+signal = "Physical sensor"
+channels = "univariate"
+length = 1250
+revision = "zenodo:11190930"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/11190930"
+reference = "Dau et al. 2019, The UCR time series archive, doi:10.1109/JAS.2019.1911747"
+mentions = 110
+downloads = 1600
+decision = "in"
+reason = "v1 clustering rank 40 by references"
+
+[[files]]
+name = "EOGHorizontalSignal_TRAIN.ts"
+url = "https://zenodo.org/api/records/11190930/files/EOGHorizontalSignal_TRAIN.ts/content"
+checksum = "md5:0fef924300deed6bac5a3f6ed600bad2"
+
+[[files]]
+name = "EOGHorizontalSignal_TEST.ts"
+url = "https://zenodo.org/api/records/11190930/files/EOGHorizontalSignal_TEST.ts/content"
+checksum = "md5:4107112c4d730f4c30ac99c9205c45ce"

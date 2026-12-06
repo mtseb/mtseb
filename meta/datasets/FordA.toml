@@ -1,0 +1,28 @@
+name = "FordA"
+description = "FordA: classification dataset of the UCR archive (archive problem type SENSOR), 3601 train and 1320 test series."
+source = "tsml"
+archive = "UCR"
+types = ["Classification", "Clustering"]
+domain = "Industry"
+signal = "Physical sensor"
+channels = "univariate"
+length = 500
+revision = "zenodo:11191164"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/11191164"
+reference = "Dau et al. 2019, The UCR time series archive, doi:10.1109/JAS.2019.1911747"
+mentions = 386
+downloads = 5256
+decision = "in"
+reason = "v1 classification rank 4 by references; v1 clustering rank 3 by references"
+
+[[files]]
+name = "FordA_TRAIN.ts"
+url = "https://zenodo.org/api/records/11191164/files/FordA_TRAIN.ts/content"
+checksum = "md5:b587b60f7bb7292ca0587d1b89eac041"
+
+[[files]]
+name = "FordA_TEST.ts"
+url = "https://zenodo.org/api/records/11191164/files/FordA_TEST.ts/content"
+checksum = "md5:a781b68879d0d64c40d2d9ae1240a5d8"

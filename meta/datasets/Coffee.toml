@@ -1,0 +1,28 @@
+name = "Coffee"
+description = "Coffee: classification dataset of the UCR archive (archive problem type SPECTRO), 28 train and 28 test series."
+source = "tsml"
+archive = "UCR"
+types = ["Classification"]
+domain = "Food/Chemistry"
+signal = "Spectrum"
+channels = "univariate"
+length = 286
+revision = "zenodo:11186266"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/11186266"
+reference = "Dau et al. 2019, The UCR time series archive, doi:10.1109/JAS.2019.1911747"
+mentions = 736
+downloads = 4632
+decision = "out"
+reason = "test too small (28 < 100); saturated (HC2 1.000 >= 0.99)"
+
+[[files]]
+name = "Coffee_TRAIN.ts"
+url = "https://zenodo.org/api/records/11186266/files/Coffee_TRAIN.ts/content"
+checksum = "md5:45ee98ee41dc1761912a88b0eacd5319"
+
+[[files]]
+name = "Coffee_TEST.ts"
+url = "https://zenodo.org/api/records/11186266/files/Coffee_TEST.ts/content"
+checksum = "md5:942c1cef682520ef62aa448bd7101a18"

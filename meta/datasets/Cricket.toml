@@ -1,0 +1,28 @@
+name = "Cricket"
+description = "Cricket: classification dataset of the UEA archive (archive problem type HAR), 108 train and 72 test series."
+source = "tsml"
+archive = "UEA"
+types = ["Classification"]
+domain = "Human activity"
+signal = "Motion/IMU"
+channels = "multivariate"
+length = 1197
+revision = "zenodo:11206185"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/11206185"
+reference = "Bagnall et al. 2018, The UEA multivariate time series classification archive, arXiv:1811.00075"
+mentions = 313
+downloads = 4256
+decision = "out"
+reason = "test too small (72 < 100); saturated (HC2 1.000 >= 0.99)"
+
+[[files]]
+name = "Cricket_TRAIN.ts"
+url = "https://zenodo.org/api/records/11206185/files/Cricket_TRAIN.ts/content"
+checksum = "md5:d8e869c65445516a9d837215b377cd52"
+
+[[files]]
+name = "Cricket_TEST.ts"
+url = "https://zenodo.org/api/records/11206185/files/Cricket_TEST.ts/content"
+checksum = "md5:64fbe3c1fdd2d81db6a85b7608a9f5db"

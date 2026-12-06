@@ -1,0 +1,28 @@
+name = "HotwaterPredictor"
+description = "HotwaterPredictor: regression dataset of the TSER archive, 245 train and 106 test series."
+source = "tsml"
+archive = "TSER"
+types = ["Regression"]
+domain = "Energy"
+signal = "Physical sensor"
+channels = "multivariate"
+length = 168
+revision = "zenodo:11236611"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/11236611"
+reference = "Tan et al. 2021, Time series extrinsic regression, doi:10.1007/s10618-021-00745-9"
+mentions = 4
+downloads = 74
+decision = "in"
+reason = "v1 regression rank 12 by references"
+
+[[files]]
+name = "HotwaterPredictor_TRAIN.ts"
+url = "https://zenodo.org/api/records/11236611/files/HotwaterPredictor_TRAIN.ts/content"
+checksum = "md5:fff63299eba1617e375107de46c7d8d8"
+
+[[files]]
+name = "HotwaterPredictor_TEST.ts"
+url = "https://zenodo.org/api/records/11236611/files/HotwaterPredictor_TEST.ts/content"
+checksum = "md5:6725b8477e09f7f5a980a052febc5a92"

@@ -1,0 +1,28 @@
+name = "Rock"
+description = "Rock: classification dataset of the UCR archive (archive problem type SPECTRO), 20 train and 50 test series."
+source = "tsml"
+archive = "UCR"
+types = ["Classification"]
+domain = "Environment"
+signal = "Spectrum"
+channels = "univariate"
+length = 2844
+revision = "zenodo:11198001"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/11198001"
+reference = "Dau et al. 2019, The UCR time series archive, doi:10.1109/JAS.2019.1911747"
+mentions = 490
+downloads = 1183
+decision = "out"
+reason = "test too small (50 < 100)"
+
+[[files]]
+name = "Rock_TRAIN.ts"
+url = "https://zenodo.org/api/records/11198001/files/Rock_TRAIN.ts/content"
+checksum = "md5:f4506e950759afb0cb4d863d67f25335"
+
+[[files]]
+name = "Rock_TEST.ts"
+url = "https://zenodo.org/api/records/11198001/files/Rock_TEST.ts/content"
+checksum = "md5:34c2f720aac9aa30f4770523411a4d44"

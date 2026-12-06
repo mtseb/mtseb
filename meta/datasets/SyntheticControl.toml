@@ -1,0 +1,28 @@
+name = "SyntheticControl"
+description = "SyntheticControl: classification dataset of the UCR archive (archive problem type SIMULATED), 300 train and 300 test series."
+source = "tsml"
+archive = "UCR"
+types = ["Classification"]
+domain = "Synthetic"
+signal = "Simulated"
+channels = "univariate"
+length = 60
+revision = "zenodo:11198330"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/11198330"
+reference = "Dau et al. 2019, The UCR time series archive, doi:10.1109/JAS.2019.1911747"
+mentions = 248
+downloads = 2437
+decision = "out"
+reason = "saturated (HC2 0.999 >= 0.99)"
+
+[[files]]
+name = "SyntheticControl_TRAIN.ts"
+url = "https://zenodo.org/api/records/11198330/files/SyntheticControl_TRAIN.ts/content"
+checksum = "md5:023f1aea17e262bf7b91bc17a69c0218"
+
+[[files]]
+name = "SyntheticControl_TEST.ts"
+url = "https://zenodo.org/api/records/11198330/files/SyntheticControl_TEST.ts/content"
+checksum = "md5:273bb3d06fd9049b83eb0557a5383a20"

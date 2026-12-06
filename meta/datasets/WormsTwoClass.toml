@@ -1,0 +1,28 @@
+name = "WormsTwoClass"
+description = "WormsTwoClass: classification dataset of the UCR archive (archive problem type MOTION), 181 train and 77 test series."
+source = "tsml"
+archive = "UCR"
+types = ["Classification"]
+domain = "Image-derived"
+signal = "Motion/IMU"
+channels = "univariate"
+length = 900
+revision = "zenodo:11198406"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/11198406"
+reference = "Dau et al. 2019, The UCR time series archive, doi:10.1109/JAS.2019.1911747"
+mentions = 190
+downloads = 1539
+decision = "out"
+reason = "test too small (77 < 100)"
+
+[[files]]
+name = "WormsTwoClass_TRAIN.ts"
+url = "https://zenodo.org/api/records/11198406/files/WormsTwoClass_TRAIN.ts/content"
+checksum = "md5:60456946ab0548e394141108cb72489f"
+
+[[files]]
+name = "WormsTwoClass_TEST.ts"
+url = "https://zenodo.org/api/records/11198406/files/WormsTwoClass_TEST.ts/content"
+checksum = "md5:edd9615b8d2532add474a19160db427b"

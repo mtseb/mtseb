@@ -1,0 +1,28 @@
+name = "GunPointOldVersusYoung"
+description = "GunPointOldVersusYoung: classification dataset of the UCR archive (archive problem type HAR), 136 train and 315 test series."
+source = "tsml"
+archive = "UCR"
+types = ["Classification"]
+domain = "Human activity"
+signal = "Motion/IMU"
+channels = "univariate"
+length = 150
+revision = "zenodo:11194437"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/11194437"
+reference = "Dau et al. 2019, The UCR time series archive, doi:10.1109/JAS.2019.1911747"
+mentions = 128
+downloads = 1216
+decision = "out"
+reason = "saturated (HC2 1.000 >= 0.99)"
+
+[[files]]
+name = "GunPointOldVersusYoung_TRAIN.ts"
+url = "https://zenodo.org/api/records/11194437/files/GunPointOldVersusYoung_TRAIN.ts/content"
+checksum = "md5:d77a7c96f1e5b141e29e9bf1bdb2a721"
+
+[[files]]
+name = "GunPointOldVersusYoung_TEST.ts"
+url = "https://zenodo.org/api/records/11194437/files/GunPointOldVersusYoung_TEST.ts/content"
+checksum = "md5:f8a0256f97e449a03bc337acf6870fc7"

@@ -1,0 +1,28 @@
+name = "ElectricDeviceDetection"
+description = "ElectricDeviceDetection: classification dataset of the Bakeoff2024 archive (archive problem type SENSOR), 624 train and 3768 test series."
+source = "tsml"
+archive = "Bakeoff2024"
+types = ["Clustering"]
+domain = "Energy"
+signal = "Electrical power"
+channels = "univariate"
+length = 256
+revision = "zenodo:11218007"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/11218007"
+reference = "Middlehurst et al. 2024, Bake off redux, doi:10.1007/s10618-024-01022-1"
+mentions = 8
+downloads = 193
+decision = "in"
+reason = "v1 clustering rank 49 by references"
+
+[[files]]
+name = "ElectricDeviceDetection_TRAIN.ts"
+url = "https://zenodo.org/api/records/11218007/files/ElectricDeviceDetection_TRAIN.ts/content"
+checksum = "md5:f0bd63e385428b8fa23f6ceb0f0e828a"
+
+[[files]]
+name = "ElectricDeviceDetection_TEST.ts"
+url = "https://zenodo.org/api/records/11218007/files/ElectricDeviceDetection_TEST.ts/content"
+checksum = "md5:b32ba1b17c6278ea2c1134e57376388b"

@@ -1,0 +1,28 @@
+name = "BIDMC32RR"
+description = "BIDMC32RR: regression dataset of the TSER archive, 5471 train and 2399 test series."
+source = "tsml"
+archive = "TSER"
+types = ["Regression"]
+domain = "Health"
+signal = "Physical sensor"
+channels = "multivariate"
+length = 4000
+revision = "zenodo:18485020"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/18485020"
+reference = "Tan et al. 2021, Time series extrinsic regression, doi:10.1007/s10618-021-00745-9"
+mentions = 10
+downloads = 75
+decision = "out"
+reason = "unstable (best-model RMSE sd/mean 0.99 > 0.5 over 30 resamples)"
+
+[[files]]
+name = "BIDMC32RR_TRAIN.ts"
+url = "https://zenodo.org/api/records/18485020/files/BIDMC32RR_TRAIN.ts/content"
+checksum = "md5:921bacb67efd21be6e4236a45376451c"
+
+[[files]]
+name = "BIDMC32RR_TEST.ts"
+url = "https://zenodo.org/api/records/18485020/files/BIDMC32RR_TEST.ts/content"
+checksum = "md5:d0f64c33e3426e3cdfe7520293913f4f"

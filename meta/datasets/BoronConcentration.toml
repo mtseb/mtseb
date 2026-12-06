@@ -1,0 +1,28 @@
+name = "BoronConcentration"
+description = "BoronConcentration: regression dataset of the TSER archive, 438 train and 188 test series."
+source = "tsml"
+archive = "TSER"
+types = ["Regression"]
+domain = "Environment"
+signal = "Spectrum"
+channels = "univariate"
+length = 2542
+revision = "zenodo:11235446"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/11235446"
+reference = "Tan et al. 2021, Time series extrinsic regression, doi:10.1007/s10618-021-00745-9"
+mentions = 3
+downloads = 70
+decision = "out"
+reason = "unstable (best-model RMSE sd/mean 0.88 > 0.5 over 30 resamples)"
+
+[[files]]
+name = "BoronConcentration_TRAIN.ts"
+url = "https://zenodo.org/api/records/11235446/files/BoronConcentration_TRAIN.ts/content"
+checksum = "md5:a8519617f062a35c8496c76a8c6b0c51"
+
+[[files]]
+name = "BoronConcentration_TEST.ts"
+url = "https://zenodo.org/api/records/11235446/files/BoronConcentration_TEST.ts/content"
+checksum = "md5:2296463bd99ca0372c40c50574a07c5c"

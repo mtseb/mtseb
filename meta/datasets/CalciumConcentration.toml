@@ -1,0 +1,28 @@
+name = "CalciumConcentration"
+description = "CalciumConcentration: regression dataset of the TSER archive, 444 train and 191 test series."
+source = "tsml"
+archive = "TSER"
+types = ["Regression"]
+domain = "Environment"
+signal = "Spectrum"
+channels = "univariate"
+length = 2307
+revision = "zenodo:11235454"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/11235454"
+reference = "Tan et al. 2021, Time series extrinsic regression, doi:10.1007/s10618-021-00745-9"
+mentions = 5
+downloads = 63
+decision = "in"
+reason = "v1 regression rank 9 by references"
+
+[[files]]
+name = "CalciumConcentration_TRAIN.ts"
+url = "https://zenodo.org/api/records/11235454/files/CalciumConcentration_TRAIN.ts/content"
+checksum = "md5:23dec40141453d17d119cb59c93b5421"
+
+[[files]]
+name = "CalciumConcentration_TEST.ts"
+url = "https://zenodo.org/api/records/11235454/files/CalciumConcentration_TEST.ts/content"
+checksum = "md5:bb1e6831edaa87dc63f66eb2a0fb4ae1"

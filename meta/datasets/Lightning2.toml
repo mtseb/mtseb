@@ -1,0 +1,28 @@
+name = "Lightning2"
+description = "Lightning2: classification dataset of the UCR archive (archive problem type SENSOR), 60 train and 61 test series."
+source = "tsml"
+archive = "UCR"
+types = ["Classification"]
+domain = "Environment"
+signal = "Physical sensor"
+channels = "univariate"
+length = 637
+revision = "zenodo:11197697"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/11197697"
+reference = "Dau et al. 2019, The UCR time series archive, doi:10.1109/JAS.2019.1911747"
+mentions = 235
+downloads = 2118
+decision = "out"
+reason = "test too small (61 < 100)"
+
+[[files]]
+name = "Lightning2_TRAIN.ts"
+url = "https://zenodo.org/api/records/11197697/files/Lightning2_TRAIN.ts/content"
+checksum = "md5:217b80cf7d827330455b7a1defa9292e"
+
+[[files]]
+name = "Lightning2_TEST.ts"
+url = "https://zenodo.org/api/records/11197697/files/Lightning2_TEST.ts/content"
+checksum = "md5:1bc804f54a2b4dc4a8cb5e5fb4aaa781"

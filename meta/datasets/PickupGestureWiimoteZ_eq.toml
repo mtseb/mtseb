@@ -1,0 +1,28 @@
+name = "PickupGestureWiimoteZ_eq"
+description = "PickupGestureWiimoteZ_eq: classification dataset of the Bakeoff2024 archive (archive problem type HAR), 50 train and 50 test series."
+source = "tsml"
+archive = "Bakeoff2024"
+types = ["Classification"]
+domain = "Human activity"
+signal = "Motion/IMU"
+channels = "univariate"
+length = 361
+revision = "zenodo:11197898"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/11197898"
+reference = "Middlehurst et al. 2024, Bake off redux, doi:10.1007/s10618-024-01022-1"
+mentions = 67
+downloads = 666
+decision = "out"
+reason = "test too small (50 < 100)"
+
+[[files]]
+name = "PickupGestureWiimoteZ_eq_TRAIN.ts"
+url = "https://zenodo.org/api/records/11197898/files/PickupGestureWiimoteZ_eq_TRAIN.ts/content"
+checksum = "md5:108debf89de2ae06524c49afbf259a33"
+
+[[files]]
+name = "PickupGestureWiimoteZ_eq_TEST.ts"
+url = "https://zenodo.org/api/records/11197898/files/PickupGestureWiimoteZ_eq_TEST.ts/content"
+checksum = "md5:1cf3ecf4408503ae66f10063fbb05605"

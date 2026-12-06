@@ -1,0 +1,28 @@
+name = "GunPointMaleVersusFemale"
+description = "GunPointMaleVersusFemale: classification dataset of the UCR archive (archive problem type HAR), 135 train and 316 test series."
+source = "tsml"
+archive = "UCR"
+types = ["Classification"]
+domain = "Human activity"
+signal = "Motion/IMU"
+channels = "univariate"
+length = 150
+revision = "zenodo:11194429"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/11194429"
+reference = "Dau et al. 2019, The UCR time series archive, doi:10.1109/JAS.2019.1911747"
+mentions = 128
+downloads = 1176
+decision = "out"
+reason = "saturated (HC2 1.000 >= 0.99)"
+
+[[files]]
+name = "GunPointMaleVersusFemale_TRAIN.ts"
+url = "https://zenodo.org/api/records/11194429/files/GunPointMaleVersusFemale_TRAIN.ts/content"
+checksum = "md5:34f614a99c58899f1532fbc229f4845f"
+
+[[files]]
+name = "GunPointMaleVersusFemale_TEST.ts"
+url = "https://zenodo.org/api/records/11194429/files/GunPointMaleVersusFemale_TEST.ts/content"
+checksum = "md5:488e14b429e12e4c38dd9731f8fcf61c"

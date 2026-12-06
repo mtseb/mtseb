@@ -1,0 +1,28 @@
+name = "FordB"
+description = "FordB: classification dataset of the UCR archive (archive problem type SENSOR), 3636 train and 810 test series."
+source = "tsml"
+archive = "UCR"
+types = ["Classification", "Clustering"]
+domain = "Industry"
+signal = "Physical sensor"
+channels = "univariate"
+length = 500
+revision = "zenodo:11191172"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/11191172"
+reference = "Dau et al. 2019, The UCR time series archive, doi:10.1109/JAS.2019.1911747"
+mentions = 290
+downloads = 2502
+decision = "in"
+reason = "v1 classification rank 18 by references; v1 clustering rank 12 by references"
+
+[[files]]
+name = "FordB_TRAIN.ts"
+url = "https://zenodo.org/api/records/11191172/files/FordB_TRAIN.ts/content"
+checksum = "md5:0f7212c4d8ad21f4db68bb80ea6f7771"
+
+[[files]]
+name = "FordB_TEST.ts"
+url = "https://zenodo.org/api/records/11191172/files/FordB_TEST.ts/content"
+checksum = "md5:aa629c17ab3715bd6a217c62c0959532"

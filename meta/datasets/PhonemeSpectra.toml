@@ -1,0 +1,28 @@
+name = "PhonemeSpectra"
+description = "PhonemeSpectra: classification dataset of the UEA archive (archive problem type AUDIO), 3315 train and 3353 test series."
+source = "tsml"
+archive = "UEA"
+types = ["Clustering"]
+domain = "Human activity"
+signal = "Audio"
+channels = "multivariate"
+length = 217
+revision = "zenodo:11206261"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/11206261"
+reference = "Bagnall et al. 2018, The UEA multivariate time series classification archive, arXiv:1811.00075"
+mentions = 109
+downloads = 1452
+decision = "in"
+reason = "v1 clustering rank 41 by references"
+
+[[files]]
+name = "PhonemeSpectra_TRAIN.ts"
+url = "https://zenodo.org/api/records/11206261/files/PhonemeSpectra_TRAIN.ts/content"
+checksum = "md5:18255e934ffb415d88d34c5ff93f2936"
+
+[[files]]
+name = "PhonemeSpectra_TEST.ts"
+url = "https://zenodo.org/api/records/11206261/files/PhonemeSpectra_TEST.ts/content"
+checksum = "md5:9e675ea6745ddcb82f6c2bc82a370dbd"

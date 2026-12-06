@@ -1,0 +1,28 @@
+name = "MetroInterstateTrafficVolume"
+description = "MetroInterstateTrafficVolume: regression dataset of the TSER archive, 849 train and 365 test series."
+source = "tsml"
+archive = "TSER"
+types = ["Regression"]
+domain = "Transport"
+signal = "Count/Traffic"
+channels = "multivariate"
+length = 24
+revision = "zenodo:11236686"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/11236686"
+reference = "Tan et al. 2021, Time series extrinsic regression, doi:10.1007/s10618-021-00745-9"
+mentions = 3
+downloads = 63
+decision = "in"
+reason = "v1 regression rank 25 by references"
+
+[[files]]
+name = "MetroInterstateTrafficVolume_TRAIN.ts"
+url = "https://zenodo.org/api/records/11236686/files/MetroInterstateTrafficVolume_TRAIN.ts/content"
+checksum = "md5:7e63f7c9ec9b37f68f2f648d9d150052"
+
+[[files]]
+name = "MetroInterstateTrafficVolume_TEST.ts"
+url = "https://zenodo.org/api/records/11236686/files/MetroInterstateTrafficVolume_TEST.ts/content"
+checksum = "md5:5aa149b00a85e032f16e3cb2b4a95dd0"

@@ -1,0 +1,28 @@
+name = "StandWalkJump"
+description = "StandWalkJump: classification dataset of the UEA archive (archive problem type ECG), 12 train and 15 test series."
+source = "tsml"
+archive = "UEA"
+types = ["Classification"]
+domain = "Health"
+signal = "ECG"
+channels = "multivariate"
+length = 2500
+revision = "zenodo:11206278"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/11206278"
+reference = "Bagnall et al. 2018, The UEA multivariate time series classification archive, arXiv:1811.00075"
+mentions = 188
+downloads = 1342
+decision = "out"
+reason = "test too small (15 < 100); unstable (HC2 sd 0.127 > 0.05 over 30 resamples)"
+
+[[files]]
+name = "StandWalkJump_TRAIN.ts"
+url = "https://zenodo.org/api/records/11206278/files/StandWalkJump_TRAIN.ts/content"
+checksum = "md5:cb142f3c62d8fddddc05bd5485337a06"
+
+[[files]]
+name = "StandWalkJump_TEST.ts"
+url = "https://zenodo.org/api/records/11206278/files/StandWalkJump_TEST.ts/content"
+checksum = "md5:fe2823e0da31f67c6923dbf645004b0c"

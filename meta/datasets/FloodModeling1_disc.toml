@@ -1,0 +1,28 @@
+name = "FloodModeling1_disc"
+description = "FloodModeling1_disc: classification dataset of the Bakeoff2024 archive (archive problem type unknown), 471 train and 202 test series."
+source = "tsml"
+archive = "Bakeoff2024"
+types = ["Classification"]
+domain = "Environment"
+signal = "Simulated"
+channels = "univariate"
+length = 266
+revision = "zenodo:11218009"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/11218009"
+reference = "Middlehurst et al. 2024, Bake off redux, doi:10.1007/s10618-024-01022-1"
+mentions = 2
+downloads = 132
+decision = "out"
+reason = "duplicate of a regression dataset (_disc)"
+
+[[files]]
+name = "FloodModeling1_disc_TRAIN.ts"
+url = "https://zenodo.org/api/records/11218009/files/FloodModeling1_disc_TRAIN.ts/content"
+checksum = "md5:524a8102a1c9acb79297732997d50fef"
+
+[[files]]
+name = "FloodModeling1_disc_TEST.ts"
+url = "https://zenodo.org/api/records/11218009/files/FloodModeling1_disc_TEST.ts/content"
+checksum = "md5:96715b08dddccfac591306f1ad4b654c"

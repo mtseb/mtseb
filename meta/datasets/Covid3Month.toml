@@ -1,0 +1,28 @@
+name = "Covid3Month"
+description = "Covid3Month: regression dataset of the TSER archive, 140 train and 61 test series."
+source = "tsml"
+archive = "TSER"
+types = ["Regression"]
+domain = "Health"
+signal = "Count/Traffic"
+channels = "univariate"
+length = 84
+revision = "zenodo:18484843"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/18484843"
+reference = "Tan et al. 2021, Time series extrinsic regression, doi:10.1007/s10618-021-00745-9"
+mentions = 21
+downloads = 117
+decision = "out"
+reason = "test too small (61 < 100)"
+
+[[files]]
+name = "Covid3Month_TRAIN.ts"
+url = "https://zenodo.org/api/records/18484843/files/Covid3Month_TRAIN.ts/content"
+checksum = "md5:6225a49554ec1946b7ef4d45001bab5e"
+
+[[files]]
+name = "Covid3Month_TEST.ts"
+url = "https://zenodo.org/api/records/18484843/files/Covid3Month_TEST.ts/content"
+checksum = "md5:65896eff63e5bb8f87588ef19009735c"

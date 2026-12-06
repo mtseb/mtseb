@@ -1,0 +1,28 @@
+name = "Car"
+description = "Car: classification dataset of the UCR archive (archive problem type SENSOR), 60 train and 60 test series."
+source = "tsml"
+archive = "UCR"
+types = ["Classification"]
+domain = "Image-derived"
+signal = "Shape outline"
+channels = "univariate"
+length = 577
+revision = "zenodo:11185322"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/11185322"
+reference = "Dau et al. 2019, The UCR time series archive, doi:10.1109/JAS.2019.1911747"
+mentions = 1280
+downloads = 2307
+decision = "out"
+reason = "test too small (60 < 100)"
+
+[[files]]
+name = "Car_TRAIN.ts"
+url = "https://zenodo.org/api/records/11185322/files/Car_TRAIN.ts/content"
+checksum = "md5:2e871e85c8a09417f08af5b226c2d0b4"
+
+[[files]]
+name = "Car_TEST.ts"
+url = "https://zenodo.org/api/records/11185322/files/Car_TEST.ts/content"
+checksum = "md5:b3a4fbe7abaa2cee18b2b193b007237d"

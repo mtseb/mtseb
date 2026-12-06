@@ -1,0 +1,28 @@
+name = "InsectEPGSmallTrain"
+description = "InsectEPGSmallTrain: classification dataset of the UCR archive (archive problem type EPG), 17 train and 249 test series."
+source = "tsml"
+archive = "UCR"
+types = ["Classification"]
+domain = "Environment"
+signal = "Physical sensor"
+channels = "univariate"
+length = 601
+revision = "zenodo:11197608"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/11197608"
+reference = "Dau et al. 2019, The UCR time series archive, doi:10.1109/JAS.2019.1911747"
+mentions = 95
+downloads = 1044
+decision = "out"
+reason = "saturated (HC2 1.000 >= 0.99)"
+
+[[files]]
+name = "InsectEPGSmallTrain_TRAIN.ts"
+url = "https://zenodo.org/api/records/11197608/files/InsectEPGSmallTrain_TRAIN.ts/content"
+checksum = "md5:bd505832bb224c04aa6773c70902fa50"
+
+[[files]]
+name = "InsectEPGSmallTrain_TEST.ts"
+url = "https://zenodo.org/api/records/11197608/files/InsectEPGSmallTrain_TEST.ts/content"
+checksum = "md5:16316464bac72db2888d44aafba056c6"

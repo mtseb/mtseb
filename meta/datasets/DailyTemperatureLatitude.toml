@@ -1,0 +1,28 @@
+name = "DailyTemperatureLatitude"
+description = "DailyTemperatureLatitude: regression dataset of the TSER archive, 27440 train and 11760 test series."
+source = "tsml"
+archive = "TSER"
+types = ["Regression"]
+domain = "Environment"
+signal = "Physical sensor"
+channels = "univariate"
+length = 365
+revision = "zenodo:11235506"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/11235506"
+reference = "Tan et al. 2021, Time series extrinsic regression, doi:10.1007/s10618-021-00745-9"
+mentions = 3
+downloads = 81
+decision = "in"
+reason = "v1 regression rank 23 by references"
+
+[[files]]
+name = "DailyTemperatureLatitude_TRAIN.ts"
+url = "https://zenodo.org/api/records/11235506/files/DailyTemperatureLatitude_TRAIN.ts/content"
+checksum = "md5:8336558051848022dea176a011bd87be"
+
+[[files]]
+name = "DailyTemperatureLatitude_TEST.ts"
+url = "https://zenodo.org/api/records/11235506/files/DailyTemperatureLatitude_TEST.ts/content"
+checksum = "md5:c2a93402c20134b68c3e30ffa95a324f"

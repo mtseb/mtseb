@@ -1,0 +1,31 @@
+name = "YAHOO-U"
+description = "YAHOO series of TSB-AD-U: 30 evaluation series, length 1420 to 1680."
+source = "tsbad"
+archive = "TSB-AD"
+types = ["Anomaly"]
+domain = "Web/IT"
+signal = "Count/Traffic"
+channels = "univariate"
+length = 1424
+revision = "tsb-ad:303dffb"
+license = "Yahoo Webscope agreement"
+license_use = "open"
+license_source = "https://webscope.sandbox.yahoo.com/catalog.php?datatype=s&did=70"
+reference = "Liu and Paparrizos 2024, The elephant in the room: towards a reliable time-series anomaly detection benchmark (TSB-AD), NeurIPS Datasets and Benchmarks"
+mentions = 1613
+decision = "out"
+reason = "access needs an agreement"
+
+[parameters]
+tsbad_source = "YAHOO"
+variant = "U"
+
+[[files]]
+name = "TSB-AD-U.zip"
+url = "https://www.thedatum.org/datasets/TSB-AD-U.zip"
+checksum = "md5:df863947c975567ad2b96f0603adb0ad"
+
+[[files]]
+name = "TSB-AD-U-Eva.csv"
+url = "https://raw.githubusercontent.com/TheDatumOrg/TSB-AD/303dffbfc11612995b17b06633f8c9d0ea0e38e5/Datasets/File_List/TSB-AD-U-Eva.csv"
+checksum = "md5:af4cdb76ed8006e4cf689d892d9c1f1e"

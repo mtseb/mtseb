@@ -1,0 +1,28 @@
+name = "EOGVerticalSignal"
+description = "EOGVerticalSignal: classification dataset of the UCR archive (archive problem type EOG), 362 train and 362 test series."
+source = "tsml"
+archive = "UCR"
+types = ["Classification"]
+domain = "Health"
+signal = "Physical sensor"
+channels = "univariate"
+length = 1250
+revision = "zenodo:11190951"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/11190951"
+reference = "Dau et al. 2019, The UCR time series archive, doi:10.1109/JAS.2019.1911747"
+mentions = 104
+downloads = 1544
+decision = "out"
+reason = "same recordings as EOGHorizontalSignal (one per family)"
+
+[[files]]
+name = "EOGVerticalSignal_TRAIN.ts"
+url = "https://zenodo.org/api/records/11190951/files/EOGVerticalSignal_TRAIN.ts/content"
+checksum = "md5:b5fb10462770c8ac798c33df9a3c6ce6"
+
+[[files]]
+name = "EOGVerticalSignal_TEST.ts"
+url = "https://zenodo.org/api/records/11190951/files/EOGVerticalSignal_TEST.ts/content"
+checksum = "md5:55dc8eb6305309866f24d6f20cd027e9"

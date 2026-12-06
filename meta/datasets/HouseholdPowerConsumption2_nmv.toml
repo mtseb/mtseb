@@ -1,0 +1,28 @@
+name = "HouseholdPowerConsumption2_nmv"
+description = "HouseholdPowerConsumption2_nmv: regression dataset of the TSER archive, 745 train and 686 test series."
+source = "tsml"
+archive = "TSER"
+types = ["Regression"]
+domain = "Energy"
+signal = "Electrical power"
+channels = "multivariate"
+length = 1440
+revision = "zenodo:18484955"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/18484955"
+reference = "Tan et al. 2021, Time series extrinsic regression, doi:10.1007/s10618-021-00745-9"
+mentions = 9
+downloads = 120
+decision = "out"
+reason = "same input series as HouseholdPowerConsumption1_nmv (one per family)"
+
+[[files]]
+name = "HouseholdPowerConsumption2_nmv_TRAIN.ts"
+url = "https://zenodo.org/api/records/18484955/files/HouseholdPowerConsumption2_nmv_TRAIN.ts/content"
+checksum = "md5:a894f39d31a9d052e4eb23deaefa776e"
+
+[[files]]
+name = "HouseholdPowerConsumption2_nmv_TEST.ts"
+url = "https://zenodo.org/api/records/18484955/files/HouseholdPowerConsumption2_nmv_TEST.ts/content"
+checksum = "md5:e27178de6f1d975efab1746b19662c62"

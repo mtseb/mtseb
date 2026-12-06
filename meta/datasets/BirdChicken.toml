@@ -1,0 +1,28 @@
+name = "BirdChicken"
+description = "BirdChicken: classification dataset of the UCR archive (archive problem type IMAGE), 20 train and 20 test series."
+source = "tsml"
+archive = "UCR"
+types = ["Classification"]
+domain = "Image-derived"
+signal = "Shape outline"
+channels = "univariate"
+length = 512
+revision = "zenodo:11185259"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/11185259"
+reference = "Dau et al. 2019, The UCR time series archive, doi:10.1109/JAS.2019.1911747"
+mentions = 290
+downloads = 2506
+decision = "out"
+reason = "test too small (20 < 100); unstable (HC2 sd 0.061 > 0.05 over 30 resamples)"
+
+[[files]]
+name = "BirdChicken_TRAIN.ts"
+url = "https://zenodo.org/api/records/11185259/files/BirdChicken_TRAIN.ts/content"
+checksum = "md5:00a85db742610d8961eb4606268cda1a"
+
+[[files]]
+name = "BirdChicken_TEST.ts"
+url = "https://zenodo.org/api/records/11185259/files/BirdChicken_TEST.ts/content"
+checksum = "md5:ad5a8f0c438162501ac8e687a74744d5"

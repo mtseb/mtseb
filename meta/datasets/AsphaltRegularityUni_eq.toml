@@ -1,0 +1,28 @@
+name = "AsphaltRegularityUni_eq"
+description = "AsphaltRegularityUni_eq: classification dataset of the Bakeoff2024 archive (archive problem type MOTION), 751 train and 751 test series."
+source = "tsml"
+archive = "Bakeoff2024"
+types = ["Classification"]
+domain = "Transport"
+signal = "Motion/IMU"
+channels = "univariate"
+length = 4201
+revision = "zenodo:11217996"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/11217996"
+reference = "Middlehurst et al. 2024, Bake off redux, doi:10.1007/s10618-024-01022-1"
+mentions = 1
+downloads = 305
+decision = "out"
+reason = "same recordings as AsphaltPavementTypeUni_eq (one per family)"
+
+[[files]]
+name = "AsphaltRegularityUni_eq_TRAIN.ts"
+url = "https://zenodo.org/api/records/11217996/files/AsphaltRegularityUni_eq_TRAIN.ts/content"
+checksum = "md5:dab04bf55d84b1bd8abf56d719795f6c"
+
+[[files]]
+name = "AsphaltRegularityUni_eq_TEST.ts"
+url = "https://zenodo.org/api/records/11217996/files/AsphaltRegularityUni_eq_TEST.ts/content"
+checksum = "md5:9544b719ad7a35ba718809e5ce7ab233"

@@ -1,0 +1,28 @@
+name = "OccupancyDetectionLight"
+description = "OccupancyDetectionLight: regression dataset of the TSER archive, 237 train and 103 test series."
+source = "tsml"
+archive = "TSER"
+types = ["Regression"]
+domain = "Energy"
+signal = "Physical sensor"
+channels = "multivariate"
+length = 60
+revision = "zenodo:11236697"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/11236697"
+reference = "Tan et al. 2021, Time series extrinsic regression, doi:10.1007/s10618-021-00745-9"
+mentions = 3
+downloads = 71
+decision = "in"
+reason = "v1 regression rank 19 by references"
+
+[[files]]
+name = "OccupancyDetectionLight_TRAIN.ts"
+url = "https://zenodo.org/api/records/11236697/files/OccupancyDetectionLight_TRAIN.ts/content"
+checksum = "md5:19a1599cceb6d523cc809bd03f2562c5"
+
+[[files]]
+name = "OccupancyDetectionLight_TEST.ts"
+url = "https://zenodo.org/api/records/11236697/files/OccupancyDetectionLight_TEST.ts/content"
+checksum = "md5:5276e0741684ef6298d55e4fe00927d9"

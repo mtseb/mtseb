@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+dist/
+build/
+.tmp/
+.env
+.pytest_cache/
+.ruff_cache/
+.hypothesis/
+/data/
+/cache/
+/results/

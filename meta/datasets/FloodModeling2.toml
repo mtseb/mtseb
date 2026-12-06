@@ -1,0 +1,28 @@
+name = "FloodModeling2"
+description = "FloodModeling2: regression dataset of the TSER archive, 466 train and 201 test series."
+source = "tsml"
+archive = "TSER"
+types = ["Regression"]
+domain = "Environment"
+signal = "Simulated"
+channels = "univariate"
+length = 266
+revision = "zenodo:18484871"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/18484871"
+reference = "Tan et al. 2021, Time series extrinsic regression, doi:10.1007/s10618-021-00745-9"
+mentions = 19
+downloads = 1362
+decision = "out"
+reason = "same input series as FloodModeling1 (one per family)"
+
+[[files]]
+name = "FloodModeling2_TRAIN.ts"
+url = "https://zenodo.org/api/records/18484871/files/FloodModeling2_TRAIN.ts/content"
+checksum = "md5:e37169a750fba46b49b43f42ee635f83"
+
+[[files]]
+name = "FloodModeling2_TEST.ts"
+url = "https://zenodo.org/api/records/18484871/files/FloodModeling2_TEST.ts/content"
+checksum = "md5:0faef5154db8b70c1c66f50b66fd1f1e"

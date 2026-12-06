@@ -1,0 +1,28 @@
+name = "Wine"
+description = "Wine: classification dataset of the UCR archive (archive problem type SPECTRO), 57 train and 54 test series."
+source = "tsml"
+archive = "UCR"
+types = ["Classification"]
+domain = "Food/Chemistry"
+signal = "Spectrum"
+channels = "univariate"
+length = 234
+revision = "zenodo:11198391"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/11198391"
+reference = "Dau et al. 2019, The UCR time series archive, doi:10.1109/JAS.2019.1911747"
+mentions = 440
+downloads = 2173
+decision = "out"
+reason = "test too small (54 < 100)"
+
+[[files]]
+name = "Wine_TRAIN.ts"
+url = "https://zenodo.org/api/records/11198391/files/Wine_TRAIN.ts/content"
+checksum = "md5:6944bd6da106a838eccdb00ac0da3c0e"
+
+[[files]]
+name = "Wine_TEST.ts"
+url = "https://zenodo.org/api/records/11198391/files/Wine_TEST.ts/content"
+checksum = "md5:9348abc595869c6a81fa425e11426b74"

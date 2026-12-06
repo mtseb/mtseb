@@ -1,0 +1,28 @@
+name = "TwoPatterns"
+description = "TwoPatterns: classification dataset of the UCR archive (archive problem type SIMULATED), 1000 train and 4000 test series."
+source = "tsml"
+archive = "UCR"
+types = ["Classification"]
+domain = "Synthetic"
+signal = "Simulated"
+channels = "univariate"
+length = 128
+revision = "zenodo:11198356"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/11198356"
+reference = "Dau et al. 2019, The UCR time series archive, doi:10.1109/JAS.2019.1911747"
+mentions = 264
+downloads = 2037
+decision = "out"
+reason = "saturated (HC2 1.000 >= 0.99)"
+
+[[files]]
+name = "TwoPatterns_TRAIN.ts"
+url = "https://zenodo.org/api/records/11198356/files/TwoPatterns_TRAIN.ts/content"
+checksum = "md5:fc24c1a21d414ac29856318a47d48370"
+
+[[files]]
+name = "TwoPatterns_TEST.ts"
+url = "https://zenodo.org/api/records/11198356/files/TwoPatterns_TEST.ts/content"
+checksum = "md5:7a76362db35227cb0f94042ec5aba643"

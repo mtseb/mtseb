@@ -1,0 +1,28 @@
+name = "ProximalPhalanxOutlineAgeGroup"
+description = "ProximalPhalanxOutlineAgeGroup: classification dataset of the UCR archive (archive problem type IMAGE), 400 train and 205 test series."
+source = "tsml"
+archive = "UCR"
+types = ["Classification"]
+domain = "Image-derived"
+signal = "Shape outline"
+channels = "univariate"
+length = 80
+revision = "zenodo:11197960"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/11197960"
+reference = "Dau et al. 2019, The UCR time series archive, doi:10.1109/JAS.2019.1911747"
+mentions = 177
+downloads = 1332
+decision = "out"
+reason = "same recordings as PhalangesOutlinesCorrect (one per family)"
+
+[[files]]
+name = "ProximalPhalanxOutlineAgeGroup_TRAIN.ts"
+url = "https://zenodo.org/api/records/11197960/files/ProximalPhalanxOutlineAgeGroup_TRAIN.ts/content"
+checksum = "md5:82b11f20167cd3b0fdcd7f259af6c198"
+
+[[files]]
+name = "ProximalPhalanxOutlineAgeGroup_TEST.ts"
+url = "https://zenodo.org/api/records/11197960/files/ProximalPhalanxOutlineAgeGroup_TEST.ts/content"
+checksum = "md5:6e39495f8f50526ed505f1cf29a87d46"

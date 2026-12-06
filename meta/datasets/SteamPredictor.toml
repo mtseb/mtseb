@@ -1,0 +1,28 @@
+name = "SteamPredictor"
+description = "SteamPredictor: regression dataset of the TSER archive, 210 train and 90 test series."
+source = "tsml"
+archive = "TSER"
+types = ["Regression"]
+domain = "Energy"
+signal = "Physical sensor"
+channels = "multivariate"
+length = 168
+revision = "zenodo:11236757"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/11236757"
+reference = "Tan et al. 2021, Time series extrinsic regression, doi:10.1007/s10618-021-00745-9"
+mentions = 4
+downloads = 60
+decision = "out"
+reason = "test too small (90 < 100)"
+
+[[files]]
+name = "SteamPredictor_TRAIN.ts"
+url = "https://zenodo.org/api/records/11236757/files/SteamPredictor_TRAIN.ts/content"
+checksum = "md5:6ebf6369165e0d4aff243cfd43d81337"
+
+[[files]]
+name = "SteamPredictor_TEST.ts"
+url = "https://zenodo.org/api/records/11236757/files/SteamPredictor_TEST.ts/content"
+checksum = "md5:2cb283c55ed7bd73c688148a4c61c1af"

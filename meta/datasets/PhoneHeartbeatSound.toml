@@ -1,0 +1,28 @@
+name = "PhoneHeartbeatSound"
+description = "PhoneHeartbeatSound: classification dataset of the Bakeoff2024 archive (archive problem type unknown), 424 train and 182 test series."
+source = "tsml"
+archive = "Bakeoff2024"
+types = ["Classification"]
+domain = "Health"
+signal = "Audio"
+channels = "univariate"
+length = 3053
+revision = "zenodo:11218017"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/11218017"
+reference = "Middlehurst et al. 2024, Bake off redux, doi:10.1007/s10618-024-01022-1"
+mentions = 4
+downloads = 135
+decision = "out"
+reason = "passes the checks but is outside the v1 top 50 by references"
+
+[[files]]
+name = "PhoneHeartbeatSound_TRAIN.ts"
+url = "https://zenodo.org/api/records/11218017/files/PhoneHeartbeatSound_TRAIN.ts/content"
+checksum = "md5:d6d284606f9a33470f3b12eed9601e53"
+
+[[files]]
+name = "PhoneHeartbeatSound_TEST.ts"
+url = "https://zenodo.org/api/records/11218017/files/PhoneHeartbeatSound_TEST.ts/content"
+checksum = "md5:43c2aefb236fc602f0b79b8696c69ac1"

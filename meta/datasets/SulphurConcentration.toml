@@ -1,0 +1,28 @@
+name = "SulphurConcentration"
+description = "SulphurConcentration: regression dataset of the TSER archive, 444 train and 191 test series."
+source = "tsml"
+archive = "TSER"
+types = ["Regression"]
+domain = "Environment"
+signal = "Spectrum"
+channels = "univariate"
+length = 2307
+revision = "zenodo:11236761"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/11236761"
+reference = "Tan et al. 2021, Time series extrinsic regression, doi:10.1007/s10618-021-00745-9"
+mentions = 3
+downloads = 61
+decision = "out"
+reason = "unstable (best-model RMSE sd/mean 0.53 > 0.5 over 30 resamples)"
+
+[[files]]
+name = "SulphurConcentration_TRAIN.ts"
+url = "https://zenodo.org/api/records/11236761/files/SulphurConcentration_TRAIN.ts/content"
+checksum = "md5:1a65ce2a85e998d5335fbb6f3fee4d95"
+
+[[files]]
+name = "SulphurConcentration_TEST.ts"
+url = "https://zenodo.org/api/records/11236761/files/SulphurConcentration_TEST.ts/content"
+checksum = "md5:51975b638344fef75f7cc08438541ae8"

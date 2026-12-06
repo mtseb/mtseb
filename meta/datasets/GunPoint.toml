@@ -1,0 +1,28 @@
+name = "GunPoint"
+description = "GunPoint: classification dataset of the UCR archive (archive problem type HAR), 50 train and 150 test series."
+source = "tsml"
+archive = "UCR"
+types = ["Classification"]
+domain = "Human activity"
+signal = "Motion/IMU"
+channels = "univariate"
+length = 150
+revision = "zenodo:11191244"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/11191244"
+reference = "Dau et al. 2019, The UCR time series archive, doi:10.1109/JAS.2019.1911747"
+mentions = 455
+downloads = 2507
+decision = "out"
+reason = "saturated (HC2 0.998 >= 0.99)"
+
+[[files]]
+name = "GunPoint_TRAIN.ts"
+url = "https://zenodo.org/api/records/11191244/files/GunPoint_TRAIN.ts/content"
+checksum = "md5:b7901fea64f1478306a5b2fd24bbadf3"
+
+[[files]]
+name = "GunPoint_TEST.ts"
+url = "https://zenodo.org/api/records/11191244/files/GunPoint_TEST.ts/content"
+checksum = "md5:29b4dcc6cc288913e3d4b9dc414844ad"

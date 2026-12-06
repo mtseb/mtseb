@@ -1,0 +1,31 @@
+name = "CreditCard-M"
+description = "CreditCard series of TSB-AD-M: 1 evaluation series, length 284807 to 284807."
+source = "tsbad"
+archive = "TSB-AD"
+types = ["Anomaly"]
+domain = "Web/IT"
+signal = "Count/Traffic"
+channels = "multivariate"
+length = 284807
+revision = "tsb-ad:303dffb"
+license = "none stated"
+license_use = "open"
+license_source = "https://www.unb.ca/cic/datasets/ids-2017.html"
+reference = "Liu and Paparrizos 2024, The elephant in the room: towards a reliable time-series anomaly detection benchmark (TSB-AD), NeurIPS Datasets and Benchmarks"
+mentions = 90
+decision = "out"
+reason = "no licence stated by the source"
+
+[parameters]
+tsbad_source = "CreditCard"
+variant = "M"
+
+[[files]]
+name = "TSB-AD-M.zip"
+url = "https://www.thedatum.org/datasets/TSB-AD-M.zip"
+checksum = "md5:bbcecf9c561669eefc84888789776f58"
+
+[[files]]
+name = "TSB-AD-M-Eva.csv"
+url = "https://raw.githubusercontent.com/TheDatumOrg/TSB-AD/303dffbfc11612995b17b06633f8c9d0ea0e38e5/Datasets/File_List/TSB-AD-M-Eva.csv"
+checksum = "md5:89c38b0042635ef85f3c849085e70481"

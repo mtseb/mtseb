@@ -1,0 +1,28 @@
+name = "IEEEPPG"
+description = "IEEEPPG: regression dataset of the TSER archive, 1768 train and 1328 test series."
+source = "tsml"
+archive = "TSER"
+types = ["Regression"]
+domain = "Health"
+signal = "Physical sensor"
+channels = "multivariate"
+length = 1000
+revision = "zenodo:18484606"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/18484606"
+reference = "Tan et al. 2021, Time series extrinsic regression, doi:10.1007/s10618-021-00745-9"
+mentions = 35
+downloads = 156
+decision = "out"
+reason = "unstable (best-model RMSE sd/mean 0.98 > 0.5 over 30 resamples)"
+
+[[files]]
+name = "IEEEPPG_TRAIN.ts"
+url = "https://zenodo.org/api/records/18484606/files/IEEEPPG_TRAIN.ts/content"
+checksum = "md5:9e6a90b3ee7d58278ba4d99e542b755a"
+
+[[files]]
+name = "IEEEPPG_TEST.ts"
+url = "https://zenodo.org/api/records/18484606/files/IEEEPPG_TEST.ts/content"
+checksum = "md5:723ba838cf50f0f07085fdc05130f094"

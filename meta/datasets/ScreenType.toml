@@ -1,0 +1,28 @@
+name = "ScreenType"
+description = "ScreenType: classification dataset of the UCR archive (archive problem type DEVICE), 375 train and 375 test series."
+source = "tsml"
+archive = "UCR"
+types = ["Classification", "Clustering"]
+domain = "Energy"
+signal = "Electrical power"
+channels = "univariate"
+length = 720
+revision = "zenodo:11198182"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/11198182"
+reference = "Dau et al. 2019, The UCR time series archive, doi:10.1109/JAS.2019.1911747"
+mentions = 191
+downloads = 1421
+decision = "in"
+reason = "v1 classification rank 46 by references; v1 clustering rank 29 by references"
+
+[[files]]
+name = "ScreenType_TRAIN.ts"
+url = "https://zenodo.org/api/records/11198182/files/ScreenType_TRAIN.ts/content"
+checksum = "md5:53225f4a14104baa30d67f0f0090843a"
+
+[[files]]
+name = "ScreenType_TEST.ts"
+url = "https://zenodo.org/api/records/11198182/files/ScreenType_TEST.ts/content"
+checksum = "md5:06d86353da6453dd68a28d64e379b777"

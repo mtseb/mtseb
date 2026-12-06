@@ -1,0 +1,28 @@
+name = "NewsTitleSentiment"
+description = "NewsTitleSentiment: regression dataset of the TSER archive, 58213 train and 24951 test series."
+source = "tsml"
+archive = "TSER"
+types = ["Regression"]
+domain = "Web/IT"
+signal = "Count/Traffic"
+channels = "multivariate"
+length = 144
+revision = "zenodo:18484638"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/18484638"
+reference = "Tan et al. 2021, Time series extrinsic regression, doi:10.1007/s10618-021-00745-9"
+mentions = 11
+downloads = 93
+decision = "out"
+reason = "same input series as NewsHeadlineSentiment (one per family)"
+
+[[files]]
+name = "NewsTitleSentiment_TRAIN.ts"
+url = "https://zenodo.org/api/records/18484638/files/NewsTitleSentiment_TRAIN.ts/content"
+checksum = "md5:f553899ab287a882941b6bea7e6c9624"
+
+[[files]]
+name = "NewsTitleSentiment_TEST.ts"
+url = "https://zenodo.org/api/records/18484638/files/NewsTitleSentiment_TEST.ts/content"
+checksum = "md5:cbf01effdf6783a5777aa3f44ecb701e"

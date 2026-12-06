@@ -1,0 +1,28 @@
+name = "BeetleFly"
+description = "BeetleFly: classification dataset of the UCR archive (archive problem type IMAGE), 20 train and 20 test series."
+source = "tsml"
+archive = "UCR"
+types = ["Classification"]
+domain = "Image-derived"
+signal = "Shape outline"
+channels = "univariate"
+length = 512
+revision = "zenodo:11185218"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/11185218"
+reference = "Dau et al. 2019, The UCR time series archive, doi:10.1109/JAS.2019.1911747"
+mentions = 312
+downloads = 4095
+decision = "out"
+reason = "test too small (20 < 100); unstable (HC2 sd 0.067 > 0.05 over 30 resamples)"
+
+[[files]]
+name = "BeetleFly_TRAIN.ts"
+url = "https://zenodo.org/api/records/11185218/files/BeetleFly_TRAIN.ts/content"
+checksum = "md5:eac1d4e590003456d1bdbed8cc0c8aa2"
+
+[[files]]
+name = "BeetleFly_TEST.ts"
+url = "https://zenodo.org/api/records/11185218/files/BeetleFly_TEST.ts/content"
+checksum = "md5:f44ba9cd945f034ccd9b21bc66208401"

@@ -1,0 +1,31 @@
+name = "SMAP-M"
+description = "SMAP series of TSB-AD-M: 25 evaluation series, length 4453 to 8640."
+source = "tsbad"
+archive = "TSB-AD"
+types = ["Anomaly"]
+domain = "Industry"
+signal = "Physical sensor"
+channels = "multivariate"
+length = 8294
+revision = "tsb-ad:303dffb"
+license = "BSD-3-Clause (Caltech/JPL)"
+license_use = "open"
+license_source = "https://github.com/khundman/telemanom"
+reference = "Liu and Paparrizos 2024, The elephant in the room: towards a reliable time-series anomaly detection benchmark (TSB-AD), NeurIPS Datasets and Benchmarks"
+mentions = 1024
+decision = "in"
+reason = "licence BSD-3-Clause (Caltech/JPL); 25 evaluation series in TSB-AD-M"
+
+[parameters]
+tsbad_source = "SMAP"
+variant = "M"
+
+[[files]]
+name = "TSB-AD-M.zip"
+url = "https://www.thedatum.org/datasets/TSB-AD-M.zip"
+checksum = "md5:bbcecf9c561669eefc84888789776f58"
+
+[[files]]
+name = "TSB-AD-M-Eva.csv"
+url = "https://raw.githubusercontent.com/TheDatumOrg/TSB-AD/303dffbfc11612995b17b06633f8c9d0ea0e38e5/Datasets/File_List/TSB-AD-M-Eva.csv"
+checksum = "md5:89c38b0042635ef85f3c849085e70481"

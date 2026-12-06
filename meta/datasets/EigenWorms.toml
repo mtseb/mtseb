@@ -1,0 +1,28 @@
+name = "EigenWorms"
+description = "EigenWorms: classification dataset of the UEA archive (archive problem type MOTION), 128 train and 131 test series."
+source = "tsml"
+archive = "UEA"
+types = ["Classification"]
+domain = "Image-derived"
+signal = "Motion/IMU"
+channels = "multivariate"
+length = 17984
+revision = "zenodo:11206196"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/11206196"
+reference = "Bagnall et al. 2018, The UEA multivariate time series classification archive, arXiv:1811.00075"
+mentions = 197
+downloads = 2094
+decision = "in"
+reason = "v1 classification rank 44 by references"
+
+[[files]]
+name = "EigenWorms_TRAIN.ts"
+url = "https://zenodo.org/api/records/11206196/files/EigenWorms_TRAIN.ts/content"
+checksum = "md5:ebbfd722d261b79abe0b34de63643846"
+
+[[files]]
+name = "EigenWorms_TEST.ts"
+url = "https://zenodo.org/api/records/11206196/files/EigenWorms_TEST.ts/content"
+checksum = "md5:3167f60aaf9a0aeba90aac3bea94569b"

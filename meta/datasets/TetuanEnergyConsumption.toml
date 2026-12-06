@@ -1,0 +1,28 @@
+name = "TetuanEnergyConsumption"
+description = "TetuanEnergyConsumption: regression dataset of the TSER archive, 254 train and 110 test series."
+source = "tsml"
+archive = "TSER"
+types = ["Regression"]
+domain = "Energy"
+signal = "Electrical power"
+channels = "multivariate"
+length = 144
+revision = "zenodo:18734328"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/18734328"
+reference = "Tan et al. 2021, Time series extrinsic regression, doi:10.1007/s10618-021-00745-9"
+mentions = 3
+downloads = 183
+decision = "in"
+reason = "v1 regression rank 20 by references"
+
+[[files]]
+name = "TetuanEnergyConsumption_TRAIN.ts"
+url = "https://zenodo.org/api/records/18734328/files/TetuanEnergyConsumption_TRAIN.ts/content"
+checksum = "md5:3405ddfd2337f7fe60a66527411faf8f"
+
+[[files]]
+name = "TetuanEnergyConsumption_TEST.ts"
+url = "https://zenodo.org/api/records/18734328/files/TetuanEnergyConsumption_TEST.ts/content"
+checksum = "md5:8a1ae5a11f485ff908fa4b0619be83bb"

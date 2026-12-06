@@ -1,0 +1,28 @@
+name = "UMD"
+description = "UMD: classification dataset of the UCR archive (archive problem type SIMULATED), 36 train and 144 test series."
+source = "tsml"
+archive = "UCR"
+types = ["Classification"]
+domain = "Synthetic"
+signal = "Simulated"
+channels = "univariate"
+length = 150
+revision = "zenodo:11198362"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/11198362"
+reference = "Dau et al. 2019, The UCR time series archive, doi:10.1109/JAS.2019.1911747"
+mentions = 175
+downloads = 1318
+decision = "out"
+reason = "passes the checks but is outside the v1 top 50 by references"
+
+[[files]]
+name = "UMD_TRAIN.ts"
+url = "https://zenodo.org/api/records/11198362/files/UMD_TRAIN.ts/content"
+checksum = "md5:9a9beed0831c9f97a223bdb57aa035ea"
+
+[[files]]
+name = "UMD_TEST.ts"
+url = "https://zenodo.org/api/records/11198362/files/UMD_TEST.ts/content"
+checksum = "md5:dda710c4331519823f5b2d3b719a813a"

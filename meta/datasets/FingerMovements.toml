@@ -1,0 +1,28 @@
+name = "FingerMovements"
+description = "FingerMovements: classification dataset of the UEA archive (archive problem type EEG), 316 train and 100 test series."
+source = "tsml"
+archive = "UEA"
+types = ["Classification"]
+domain = "Health"
+signal = "EEG"
+channels = "multivariate"
+length = 50
+revision = "zenodo:11206220"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/11206220"
+reference = "Bagnall et al. 2018, The UEA multivariate time series classification archive, arXiv:1811.00075"
+mentions = 212
+downloads = 2018
+decision = "out"
+reason = "near chance (best 0.561, chance 0.500)"
+
+[[files]]
+name = "FingerMovements_TRAIN.ts"
+url = "https://zenodo.org/api/records/11206220/files/FingerMovements_TRAIN.ts/content"
+checksum = "md5:9c29ef8253b497514007599cfe5b5439"
+
+[[files]]
+name = "FingerMovements_TEST.ts"
+url = "https://zenodo.org/api/records/11206220/files/FingerMovements_TEST.ts/content"
+checksum = "md5:e442e2451a2f7e9d1561147decd80e2f"

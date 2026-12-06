@@ -1,0 +1,28 @@
+name = "ShakeGestureWiimoteZ_eq"
+description = "ShakeGestureWiimoteZ_eq: classification dataset of the Bakeoff2024 archive (archive problem type HAR), 50 train and 50 test series."
+source = "tsml"
+archive = "Bakeoff2024"
+types = ["Classification"]
+domain = "Human activity"
+signal = "Motion/IMU"
+channels = "univariate"
+length = 385
+revision = "zenodo:11198219"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/11198219"
+reference = "Middlehurst et al. 2024, Bake off redux, doi:10.1007/s10618-024-01022-1"
+mentions = 72
+downloads = 1291
+decision = "out"
+reason = "test too small (50 < 100)"
+
+[[files]]
+name = "ShakeGestureWiimoteZ_eq_TRAIN.ts"
+url = "https://zenodo.org/api/records/11198219/files/ShakeGestureWiimoteZ_eq_TRAIN.ts/content"
+checksum = "md5:95370490521657cca90ad9824287fc96"
+
+[[files]]
+name = "ShakeGestureWiimoteZ_eq_TEST.ts"
+url = "https://zenodo.org/api/records/11198219/files/ShakeGestureWiimoteZ_eq_TEST.ts/content"
+checksum = "md5:6a3c24d9ecb7f2044dc384efbb8bf246"

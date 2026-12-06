@@ -1,0 +1,28 @@
+name = "GasSensorArrayAcetone"
+description = "GasSensorArrayAcetone: regression dataset of the TSER archive, 324 train and 140 test series."
+source = "tsml"
+archive = "TSER"
+types = ["Regression"]
+domain = "Food/Chemistry"
+signal = "Physical sensor"
+channels = "univariate"
+length = 7500
+revision = "zenodo:11235589"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/11235589"
+reference = "Tan et al. 2021, Time series extrinsic regression, doi:10.1007/s10618-021-00745-9"
+mentions = 3
+downloads = 85
+decision = "out"
+reason = "unstable (best-model RMSE sd/mean 0.58 > 0.5 over 30 resamples)"
+
+[[files]]
+name = "GasSensorArrayAcetone_TRAIN.ts"
+url = "https://zenodo.org/api/records/11235589/files/GasSensorArrayAcetone_TRAIN.ts/content"
+checksum = "md5:cb5859b8918ee22050c37da7d0a4fd94"
+
+[[files]]
+name = "GasSensorArrayAcetone_TEST.ts"
+url = "https://zenodo.org/api/records/11235589/files/GasSensorArrayAcetone_TEST.ts/content"
+checksum = "md5:6c809ebf515b14d6a837d0aa26ae78dc"

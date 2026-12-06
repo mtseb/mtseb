@@ -1,0 +1,28 @@
+name = "AcousticContaminationMadrid_nmv"
+description = "AcousticContaminationMadrid_nmv: regression dataset of the TSER archive, 166 train and 72 test series."
+source = "tsml"
+archive = "TSER"
+types = ["Regression"]
+domain = "Environment"
+signal = "Physical sensor"
+channels = "univariate"
+length = 365
+revision = "zenodo:11235178"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/11235178"
+reference = "Tan et al. 2021, Time series extrinsic regression, doi:10.1007/s10618-021-00745-9"
+mentions = 4
+downloads = 138
+decision = "out"
+reason = "test too small (72 < 100)"
+
+[[files]]
+name = "AcousticContaminationMadrid_nmv_TRAIN.ts"
+url = "https://zenodo.org/api/records/11235178/files/AcousticContaminationMadrid_nmv_TRAIN.ts/content"
+checksum = "md5:63d442a3a184e103eb4e85d19b2057d3"
+
+[[files]]
+name = "AcousticContaminationMadrid_nmv_TEST.ts"
+url = "https://zenodo.org/api/records/11235178/files/AcousticContaminationMadrid_nmv_TEST.ts/content"
+checksum = "md5:d8b83fcecd914661d79d3ebae24242df"

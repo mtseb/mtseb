@@ -1,0 +1,28 @@
+name = "CricketZ"
+description = "CricketZ: classification dataset of the UCR archive (archive problem type HAR), 390 train and 390 test series."
+source = "tsml"
+archive = "UCR"
+types = ["Classification"]
+domain = "Human activity"
+signal = "Motion/IMU"
+channels = "univariate"
+length = 300
+revision = "zenodo:11186333"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/11186333"
+reference = "Dau et al. 2019, The UCR time series archive, doi:10.1109/JAS.2019.1911747"
+mentions = 196
+downloads = 1583
+decision = "out"
+reason = "same recordings as CricketX (one per family)"
+
+[[files]]
+name = "CricketZ_TRAIN.ts"
+url = "https://zenodo.org/api/records/11186333/files/CricketZ_TRAIN.ts/content"
+checksum = "md5:713ca7d83ae33ad8b4af93c7b5175de9"
+
+[[files]]
+name = "CricketZ_TEST.ts"
+url = "https://zenodo.org/api/records/11186333/files/CricketZ_TEST.ts/content"
+checksum = "md5:d871c27a5e5b6daea7ad5c36d27286a9"

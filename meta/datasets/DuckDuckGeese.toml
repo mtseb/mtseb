@@ -1,0 +1,28 @@
+name = "DuckDuckGeese"
+description = "DuckDuckGeese: classification dataset of the UEA archive (archive problem type AUDIO), 50 train and 50 test series."
+source = "tsml"
+archive = "UEA"
+types = ["Classification"]
+domain = "Environment"
+signal = "Audio"
+channels = "multivariate"
+length = 270
+revision = "zenodo:11206189"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/11206189"
+reference = "Bagnall et al. 2018, The UEA multivariate time series classification archive, arXiv:1811.00075"
+mentions = 148
+downloads = 1902
+decision = "out"
+reason = "test too small (50 < 100); unstable (HC2 sd 0.063 > 0.05 over 30 resamples)"
+
+[[files]]
+name = "DuckDuckGeese_TRAIN.ts"
+url = "https://zenodo.org/api/records/11206189/files/DuckDuckGeese_TRAIN.ts/content"
+checksum = "md5:217c82261b0cd2b4abe19d475827e1a0"
+
+[[files]]
+name = "DuckDuckGeese_TEST.ts"
+url = "https://zenodo.org/api/records/11206189/files/DuckDuckGeese_TEST.ts/content"
+checksum = "md5:845ad3e9ccd4a54a277bd7a35b2ed8e0"

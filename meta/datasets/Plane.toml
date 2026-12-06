@@ -1,0 +1,28 @@
+name = "Plane"
+description = "Plane: classification dataset of the UCR archive (archive problem type SENSOR), 105 train and 105 test series."
+source = "tsml"
+archive = "UCR"
+types = ["Classification"]
+domain = "Image-derived"
+signal = "Shape outline"
+channels = "univariate"
+length = 144
+revision = "zenodo:11197940"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/11197940"
+reference = "Dau et al. 2019, The UCR time series archive, doi:10.1109/JAS.2019.1911747"
+mentions = 1061
+downloads = 2572
+decision = "out"
+reason = "saturated (HC2 1.000 >= 0.99)"
+
+[[files]]
+name = "Plane_TRAIN.ts"
+url = "https://zenodo.org/api/records/11197940/files/Plane_TRAIN.ts/content"
+checksum = "md5:76a3e760ab94b3d07683b2893c7d7c33"
+
+[[files]]
+name = "Plane_TEST.ts"
+url = "https://zenodo.org/api/records/11197940/files/Plane_TEST.ts/content"
+checksum = "md5:4464efa8ab0d2ae49278277bb2719e78"

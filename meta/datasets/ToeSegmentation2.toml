@@ -1,0 +1,28 @@
+name = "ToeSegmentation2"
+description = "ToeSegmentation2: classification dataset of the UCR archive (archive problem type MOTION), 36 train and 130 test series."
+source = "tsml"
+archive = "UCR"
+types = ["Classification"]
+domain = "Human activity"
+signal = "Motion/IMU"
+channels = "univariate"
+length = 343
+revision = "zenodo:11198342"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/11198342"
+reference = "Dau et al. 2019, The UCR time series archive, doi:10.1109/JAS.2019.1911747"
+mentions = 214
+downloads = 1460
+decision = "in"
+reason = "v1 classification rank 36 by references"
+
+[[files]]
+name = "ToeSegmentation2_TRAIN.ts"
+url = "https://zenodo.org/api/records/11198342/files/ToeSegmentation2_TRAIN.ts/content"
+checksum = "md5:264190954eb8337c3fefe51a5c30186e"
+
+[[files]]
+name = "ToeSegmentation2_TEST.ts"
+url = "https://zenodo.org/api/records/11198342/files/ToeSegmentation2_TEST.ts/content"
+checksum = "md5:9b97c008d78342720a8363430e84c01c"

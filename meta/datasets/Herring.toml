@@ -1,0 +1,28 @@
+name = "Herring"
+description = "Herring: classification dataset of the UCR archive (archive problem type IMAGE), 64 train and 64 test series."
+source = "tsml"
+archive = "UCR"
+types = ["Classification"]
+domain = "Image-derived"
+signal = "Shape outline"
+channels = "univariate"
+length = 512
+revision = "zenodo:11197540"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/11197540"
+reference = "Dau et al. 2019, The UCR time series archive, doi:10.1109/JAS.2019.1911747"
+mentions = 325
+downloads = 2063
+decision = "out"
+reason = "test too small (64 < 100)"
+
+[[files]]
+name = "Herring_TRAIN.ts"
+url = "https://zenodo.org/api/records/11197540/files/Herring_TRAIN.ts/content"
+checksum = "md5:24c56518a54a00ded42065c8004b9e49"
+
+[[files]]
+name = "Herring_TEST.ts"
+url = "https://zenodo.org/api/records/11197540/files/Herring_TEST.ts/content"
+checksum = "md5:5510c16f63ac9850312f407b6b1b3789"

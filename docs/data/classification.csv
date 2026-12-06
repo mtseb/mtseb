@@ -1,0 +1,169 @@
+dataset,source,test,train,classes,channels,length,hc2_acc,hc2_sd,dtw_acc,family,decision,reason
+ACSF1,UCR,100,100,10,1,1460,0.848,0.04,0.554,,in,
+Adiac,UCR,391,390,37,1,176,0.794,0.015,0.603,,in,
+ArrowHead,UCR,175,36,3,1,251,0.899,0.038,0.722,,in,
+Beef,UCR,30,30,5,1,470,0.721,0.08,0.504,,out,test too small (30 < 100); unstable (HC2 sd 0.080 > 0.05 over 30 resamples)
+BeetleFly,UCR,20,20,2,1,512,0.923,0.067,0.775,,out,test too small (20 < 100); unstable (HC2 sd 0.067 > 0.05 over 30 resamples)
+BirdChicken,UCR,20,20,2,1,512,0.948,0.061,0.84,,out,test too small (20 < 100); unstable (HC2 sd 0.061 > 0.05 over 30 resamples)
+BME,UCR,150,30,3,1,128,0.999,0.006,0.881,,out,saturated (HC2 0.999 >= 0.99)
+Car,UCR,60,60,4,1,577,0.921,0.038,0.675,,out,test too small (60 < 100)
+CBF,UCR,900,30,3,1,128,0.998,0.003,0.993,,out,saturated (HC2 0.998 >= 0.99)
+Chinatown,UCR,343,20,2,1,24,0.969,0.006,0.935,,in,
+ChlorineConcentration,UCR,3840,467,3,1,166,0.763,0.012,0.644,,in,
+CinCECGTorso,UCR,1380,40,4,1,1639,0.993,0.012,0.669,,out,saturated (HC2 0.993 >= 0.99)
+Coffee,UCR,28,28,2,1,286,1.0,0.0,0.986,,out,test too small (28 < 100); saturated (HC2 1.000 >= 0.99)
+Computers,UCR,250,250,2,1,720,0.862,0.027,0.703,,in,
+CricketX,UCR,390,390,12,1,300,0.841,0.015,0.767,Cricket,in,
+CricketY,UCR,390,390,12,1,300,0.844,0.017,0.737,Cricket,out,same recordings as CricketX (one per family)
+CricketZ,UCR,390,390,12,1,300,0.867,0.013,0.772,Cricket,out,same recordings as CricketX (one per family)
+Crop,UCR,16800,7200,24,1,46,0.762,0.003,0.711,,in,
+DiatomSizeReduction,UCR,306,16,4,1,345,0.929,0.031,0.962,,in,
+DistalPhalanxOutlineAgeGroup,UCR,139,400,3,1,80,0.813,0.02,0.749,Phalanges,out,same recordings as PhalangesOutlinesCorrect (one per family)
+DistalPhalanxOutlineCorrect,UCR,276,600,2,1,80,0.828,0.02,0.758,Phalanges,out,same recordings as PhalangesOutlinesCorrect (one per family)
+DistalPhalanxTW,UCR,139,400,6,1,80,0.709,0.019,0.606,Phalanges,out,same recordings as PhalangesOutlinesCorrect (one per family)
+Earthquakes,UCR,139,322,2,1,512,0.747,0.003,0.702,,in,
+ECG200,UCR,100,100,2,1,96,0.896,0.028,0.793,,in,
+ECG5000,UCR,4500,500,5,1,140,0.948,0.002,0.925,,in,
+ECGFiveDays,UCR,861,23,2,1,136,0.992,0.019,0.775,,out,saturated (HC2 0.992 >= 0.99)
+ElectricDevices,UCR,7711,8926,7,1,96,0.902,0.026,0.754,,in,
+EOGHorizontalSignal,UCR,362,362,12,1,1250,0.818,0.033,0.591,EOG,in,
+EOGVerticalSignal,UCR,362,362,12,1,1250,0.781,0.043,0.535,EOG,out,same recordings as EOGHorizontalSignal (one per family)
+EthanolLevel,UCR,500,504,4,1,1751,0.816,0.032,0.267,,in,
+FaceAll,UCR,1690,560,14,1,131,0.987,0.02,0.94,Faces,out,same recordings as FacesUCR (one per family)
+FaceFour,UCR,88,24,4,1,350,0.979,0.023,0.85,,out,test too small (88 < 100)
+FacesUCR,UCR,2050,200,14,1,131,0.974,0.005,0.899,Faces,in,
+FiftyWords,UCR,455,450,50,1,270,0.822,0.01,0.686,Words,out,same recordings as WordSynonyms (one per family)
+Fish,UCR,175,175,7,1,463,0.982,0.009,0.759,,in,
+FordA,UCR,1320,3601,2,1,500,0.955,0.006,0.578,,in,
+FordB,UCR,810,3636,2,1,500,0.934,0.02,0.646,,in,
+FreezerRegularTrain,UCR,2850,150,2,1,301,0.999,0.001,0.901,Freezer,out,saturated (HC2 0.999 >= 0.99)
+FreezerSmallTrain,UCR,2850,28,2,1,301,0.994,0.013,0.802,Freezer,out,saturated (HC2 0.994 >= 0.99)
+GunPoint,UCR,150,50,2,1,150,0.998,0.003,0.876,,out,saturated (HC2 0.998 >= 0.99)
+GunPointAgeSpan,UCR,316,135,2,1,150,0.997,0.004,0.989,GunPoint2018,out,saturated (HC2 0.997 >= 0.99)
+GunPointMaleVersusFemale,UCR,316,135,2,1,150,1.0,0.001,0.974,GunPoint2018,out,saturated (HC2 1.000 >= 0.99)
+GunPointOldVersusYoung,UCR,315,136,2,1,150,1.0,0.001,1.0,GunPoint2018,out,saturated (HC2 1.000 >= 0.99)
+Ham,UCR,105,109,2,1,431,0.86,0.035,0.687,,in,
+HandOutlines,UCR,370,1000,2,1,2709,0.938,0.009,0.857,,in,
+Haptics,UCR,308,155,5,1,1092,0.553,0.022,0.391,,in,
+Herring,UCR,64,64,2,1,512,0.619,0.046,0.567,,out,test too small (64 < 100)
+HouseTwenty,UCR,119,40,2,1,2000,0.984,0.009,0.92,,in,
+InlineSkate,UCR,550,100,7,1,1882,0.526,0.037,0.394,,in,
+InsectEPGRegularTrain,UCR,249,62,3,1,601,1.0,0.0,1.0,InsectEPG,out,saturated (HC2 1.000 >= 0.99)
+InsectEPGSmallTrain,UCR,249,17,3,1,601,1.0,0.0,1.0,InsectEPG,out,saturated (HC2 1.000 >= 0.99)
+InsectWingbeatSound,UCR,1980,220,11,1,256,0.657,0.013,0.346,,in,
+ItalyPowerDemand,UCR,1029,67,2,1,24,0.963,0.006,0.922,,in,
+LargeKitchenAppliances,UCR,375,375,3,1,720,0.939,0.01,0.796,,in,
+Lightning2,UCR,61,60,2,1,637,0.77,0.037,0.821,,out,test too small (61 < 100)
+Lightning7,UCR,73,70,7,1,319,0.793,0.059,0.706,,out,test too small (73 < 100); unstable (HC2 sd 0.059 > 0.05 over 30 resamples)
+Mallat,UCR,2345,55,8,1,1024,0.977,0.012,0.937,,in,
+Meat,UCR,60,60,3,1,448,0.984,0.018,0.971,,out,test too small (60 < 100)
+MedicalImages,UCR,760,381,10,1,99,0.811,0.012,0.737,,in,
+MiddlePhalanxOutlineAgeGroup,UCR,154,400,3,1,80,0.689,0.038,0.562,Phalanges,out,same recordings as PhalangesOutlinesCorrect (one per family)
+MiddlePhalanxOutlineCorrect,UCR,291,600,2,1,80,0.831,0.018,0.713,Phalanges,out,same recordings as PhalangesOutlinesCorrect (one per family)
+MiddlePhalanxTW,UCR,154,399,6,1,80,0.57,0.023,0.501,Phalanges,out,same recordings as PhalangesOutlinesCorrect (one per family)
+MixedShapesRegularTrain,UCR,2425,500,5,1,1024,0.975,0.003,0.853,MixedShapes,in,
+MixedShapesSmallTrain,UCR,2425,100,5,1,1024,0.954,0.007,0.794,MixedShapes,out,same recordings as MixedShapesRegularTrain (one per family)
+MoteStrain,UCR,1252,20,2,1,84,0.928,0.027,0.83,,in,
+NonInvasiveFetalECGThorax1,UCR,1965,1800,42,1,750,0.955,0.004,0.789,FetalECG,in,
+NonInvasiveFetalECGThorax2,UCR,1965,1800,42,1,750,0.964,0.004,0.861,FetalECG,out,same recordings as NonInvasiveFetalECGThorax1 (one per family)
+OliveOil,UCR,30,30,4,1,570,0.888,0.043,0.868,,out,test too small (30 < 100)
+OSULeaf,UCR,242,200,6,1,427,0.969,0.01,0.62,,in,
+PhalangesOutlinesCorrect,UCR,858,1800,2,1,80,0.843,0.01,0.752,Phalanges,in,
+Phoneme,UCR,1896,214,39,1,1024,0.397,0.02,0.233,,in,
+PigAirwayPressure,UCR,208,104,52,1,2000,0.957,0.017,0.182,Pig,in,
+PigArtPressure,UCR,208,104,52,1,2000,0.982,0.014,0.457,Pig,out,same recordings as PigAirwayPressure (one per family)
+PigCVP,UCR,208,104,52,1,2000,0.93,0.019,0.306,Pig,out,same recordings as PigAirwayPressure (one per family)
+Plane,UCR,105,105,7,1,144,1.0,0.0,0.999,,out,saturated (HC2 1.000 >= 0.99)
+PowerCons,UCR,180,180,2,1,144,0.976,0.009,0.889,,in,
+ProximalPhalanxOutlineAgeGroup,UCR,205,400,3,1,80,0.857,0.019,0.771,Phalanges,out,same recordings as PhalangesOutlinesCorrect (one per family)
+ProximalPhalanxOutlineCorrect,UCR,291,600,2,1,80,0.892,0.014,0.81,Phalanges,out,same recordings as PhalangesOutlinesCorrect (one per family)
+ProximalPhalanxTW,UCR,205,400,6,1,80,0.813,0.02,0.74,Phalanges,out,same recordings as PhalangesOutlinesCorrect (one per family)
+RefrigerationDevices,UCR,375,375,3,1,720,0.817,0.055,0.571,,out,unstable (HC2 sd 0.055 > 0.05 over 30 resamples)
+Rock,UCR,50,20,4,1,2844,0.877,0.033,0.655,,out,test too small (50 < 100)
+ScreenType,UCR,375,375,3,1,720,0.754,0.038,0.468,,in,
+SemgHandGenderCh2,UCR,600,300,2,1,1500,0.973,0.007,0.926,SemgHand,in,
+SemgHandMovementCh2,UCR,450,450,6,1,1500,0.903,0.016,0.799,SemgHand,out,same recordings as SemgHandGenderCh2 (one per family)
+SemgHandSubjectCh2,UCR,450,450,5,1,1500,0.955,0.013,0.876,SemgHand,out,same recordings as SemgHandGenderCh2 (one per family)
+ShapeletSim,UCR,180,20,2,1,500,1.0,0.0,0.656,,out,saturated (HC2 1.000 >= 0.99)
+ShapesAll,UCR,600,600,60,1,512,0.931,0.012,0.766,,in,
+SmallKitchenAppliances,UCR,375,375,3,1,720,0.842,0.015,0.635,,in,
+SmoothSubspace,UCR,150,150,3,1,15,0.98,0.015,0.823,,in,
+SonyAIBORobotSurface1,UCR,601,20,2,1,70,0.95,0.024,0.808,,in,
+SonyAIBORobotSurface2,UCR,953,27,2,1,65,0.94,0.03,0.848,,in,
+StarLightCurves,UCR,8236,1000,3,1,1024,0.982,0.001,0.915,,in,
+Strawberry,UCR,370,613,2,1,235,0.98,0.005,0.954,,in,
+SwedishLeaf,UCR,625,500,15,1,128,0.962,0.006,0.785,,in,
+Symbols,UCR,995,25,6,1,398,0.973,0.009,0.94,,in,
+SyntheticControl,UCR,300,300,6,1,60,0.999,0.002,0.992,,out,saturated (HC2 0.999 >= 0.99)
+ToeSegmentation1,UCR,228,40,2,1,277,0.955,0.016,0.736,,in,
+ToeSegmentation2,UCR,130,36,2,1,343,0.964,0.011,0.841,,in,
+Trace,UCR,100,100,4,1,275,1.0,0.0,1.0,,out,saturated (HC2 1.000 >= 0.99)
+TwoLeadECG,UCR,1139,23,2,1,82,0.998,0.003,0.918,,out,saturated (HC2 0.998 >= 0.99)
+TwoPatterns,UCR,4000,1000,4,1,128,1.0,0.0,1.0,,out,saturated (HC2 1.000 >= 0.99)
+UMD,UCR,144,36,3,1,150,0.986,0.01,0.843,,in,
+UWaveGestureLibraryAll,UCR,3582,896,8,1,945,0.975,0.003,0.896,UWave,in,
+UWaveGestureLibraryX,UCR,3582,896,8,1,315,0.863,0.006,0.728,UWave,out,same recordings as UWaveGestureLibraryAll (one per family)
+UWaveGestureLibraryY,UCR,3582,896,8,1,315,0.79,0.008,0.625,UWave,out,same recordings as UWaveGestureLibraryAll (one per family)
+UWaveGestureLibraryZ,UCR,3582,896,8,1,315,0.801,0.007,0.656,UWave,out,same recordings as UWaveGestureLibraryAll (one per family)
+Wafer,UCR,6164,1000,2,1,152,1.0,0.0,0.984,,out,saturated (HC2 1.000 >= 0.99)
+Wine,UCR,54,57,2,1,234,0.941,0.042,0.859,,out,test too small (54 < 100)
+WordSynonyms,UCR,638,267,25,1,270,0.767,0.011,0.646,Words,in,
+Worms,UCR,77,181,5,1,900,0.748,0.049,0.574,Worms,out,test too small (77 < 100)
+WormsTwoClass,UCR,77,181,2,1,900,0.803,0.027,0.675,Worms,out,test too small (77 < 100)
+Yoga,UCR,3000,300,2,1,426,0.929,0.008,0.847,,in,
+AconityMINIPrinterLarge_eq,Redux,1184,2403,2,1,300,0.955,0.006,,Aconity,in,
+AconityMINIPrinterSmall_eq,Redux,292,589,2,1,300,0.979,0.007,,Aconity,out,same recordings as AconityMINIPrinterLarge_eq (one per family)
+AllGestureWiimoteX_eq,Redux,700,300,10,1,500,0.738,0.015,,AllGestureWiimote,in,
+AllGestureWiimoteY_eq,Redux,700,300,10,1,500,0.776,0.011,,AllGestureWiimote,out,same recordings as AllGestureWiimoteX_eq (one per family)
+AllGestureWiimoteZ_eq,Redux,700,300,10,1,500,0.729,0.016,,AllGestureWiimote,out,same recordings as AllGestureWiimoteX_eq (one per family)
+AsphaltObstaclesUni_eq,Redux,391,390,4,1,736,0.889,0.01,,Asphalt,out,same recordings as AsphaltPavementTypeUni_eq (one per family)
+AsphaltPavementTypeUni_eq,Redux,1056,1055,3,1,2371,0.891,0.009,,Asphalt,in,
+AsphaltRegularityUni_eq,Redux,751,751,2,1,4201,0.958,0.006,,Asphalt,out,same recordings as AsphaltPavementTypeUni_eq (one per family)
+Colposcopy,Redux,101,99,6,1,180,0.397,0.033,,,in,
+Covid3Month_disc,Redux,61,140,3,1,84,0.655,0.045,,,out,duplicate of a regression dataset (_disc); test too small (61 < 100)
+DodgerLoopDay_nmv,Redux,77,67,7,1,288,0.608,0.039,,DodgerLoop,out,test too small (77 < 100)
+DodgerLoopGame_nmv,Redux,127,17,2,1,288,0.845,0.042,,DodgerLoop,in,
+DodgerLoopWeekend_nmv,Redux,126,18,2,1,288,0.984,0.006,,DodgerLoop,out,same recordings as DodgerLoopGame_nmv (one per family)
+ElectricDeviceDetection,Redux,3768,624,2,1,256,0.892,0.007,,,in,
+FloodModeling1_disc,Redux,202,471,2,1,266,0.872,0.022,,,out,duplicate of a regression dataset (_disc)
+FloodModeling2_disc,Redux,201,466,2,1,266,0.934,0.005,,,out,duplicate of a regression dataset (_disc)
+FloodModeling3_disc,Redux,184,429,2,1,266,0.8,0.019,,,out,duplicate of a regression dataset (_disc)
+GestureMidAirD1_eq,Redux,130,208,26,1,360,0.78,0.021,,GestureMidAir,in,
+GestureMidAirD2_eq,Redux,130,208,26,1,360,0.648,0.035,,GestureMidAir,out,same recordings as GestureMidAirD1_eq (one per family)
+GestureMidAirD3_eq,Redux,130,208,26,1,360,0.532,0.034,,GestureMidAir,out,same recordings as GestureMidAirD1_eq (one per family)
+GesturePebbleZ1_eq,Redux,172,132,6,1,455,0.959,0.02,,GesturePebble,in,
+GesturePebbleZ2_eq,Redux,158,146,6,1,455,0.968,0.02,,GesturePebble,out,same recordings as GesturePebbleZ1_eq (one per family)
+KeplerLightCurves,Redux,399,920,7,1,4767,0.967,0.005,,,in,
+MelbournePedestrian_nmv,Redux,2319,1138,10,1,24,0.947,0.005,,,in,
+PhoneHeartbeatSound,Redux,182,424,5,1,3053,0.646,0.023,,,in,
+PickupGestureWiimoteZ_eq,Redux,50,50,10,1,361,0.784,0.043,,,out,test too small (50 < 100)
+PLAID_eq,Redux,537,537,11,1,1345,0.893,0.012,,,in,
+ShakeGestureWiimoteZ_eq,Redux,50,50,10,1,385,0.931,0.026,,,out,test too small (50 < 100)
+SharePriceIncrease,Redux,966,965,2,1,60,0.686,0.004,,,in,
+Tools,Redux,134,310,5,1,2926,0.884,0.022,,,in,
+ArticularyWordRecognition,UEA,300,275,25,9,144,0.996,0.003,0.989,,out,saturated (HC2 0.996 >= 0.99)
+AtrialFibrillation,UEA,15,15,3,2,640,0.282,0.098,0.236,,out,test too small (15 < 100); unstable (HC2 sd 0.098 > 0.05 over 30 resamples)
+BasicMotions,UEA,40,40,4,6,100,0.989,0.012,0.953,,out,test too small (40 < 100)
+Cricket,UEA,72,108,12,6,1197,1.0,0.002,1.0,Cricket,out,test too small (72 < 100); saturated (HC2 1.000 >= 0.99)
+DuckDuckGeese,UEA,50,50,5,1345,270,0.499,0.063,0.492,,out,test too small (50 < 100); unstable (HC2 sd 0.063 > 0.05 over 30 resamples)
+EigenWorms,UEA,131,128,5,6,17984,0.894,0.031,0.646,,in,
+Epilepsy,UEA,138,137,4,3,206,0.998,0.006,0.963,,out,saturated (HC2 0.998 >= 0.99)
+EthanolConcentration,UEA,263,261,4,3,1751,0.791,0.023,0.302,,in,
+ERing,UEA,270,30,6,4,65,0.985,0.008,0.929,,in,
+FaceDetection,UEA,3524,5890,2,144,62,0.713,0.012,0.533,,in,
+FingerMovements,UEA,100,316,2,28,50,0.552,0.047,0.542,,out,"near chance (best 0.561, chance 0.500)"
+HandMovementDirection,UEA,74,160,4,10,400,0.398,0.048,0.303,,out,test too small (74 < 100)
+Handwriting,UEA,850,150,26,3,152,0.563,0.026,0.612,,in,
+Heartbeat,UEA,205,204,2,61,405,0.729,0.01,0.689,,in,
+Libras,UEA,180,180,15,2,45,0.927,0.02,0.88,,in,
+LSST,UEA,2466,2459,14,6,36,0.637,0.005,0.548,,in,
+MotorImagery,UEA,100,278,2,64,3000,0.532,0.048,0.521,,out,"near chance (best 0.540, chance 0.500)"
+NATOPS,UEA,180,180,6,24,51,0.892,0.019,0.82,,in,
+PenDigits,UEA,3498,7494,10,2,8,0.996,0.003,0.993,,out,saturated (HC2 0.996 >= 0.99)
+PEMS-SF,UEA,173,267,7,963,144,0.998,0.006,0.771,,out,saturated (HC2 0.998 >= 0.99)
+PhonemeSpectra,UEA,3353,3315,39,11,217,0.294,0.007,0.154,,in,
+RacketSports,UEA,152,151,4,6,30,0.93,0.016,0.856,,in,
+SelfRegulationSCP1,UEA,293,268,2,6,896,0.879,0.013,0.818,,in,
+SelfRegulationSCP2,UEA,180,200,2,7,1152,0.505,0.035,0.537,,out,"near chance (best 0.537, chance 0.500)"
+StandWalkJump,UEA,15,12,3,4,2500,0.438,0.127,0.22,,out,test too small (15 < 100); unstable (HC2 sd 0.127 > 0.05 over 30 resamples)
+UWaveGestureLibrary,UEA,320,120,8,3,315,0.949,0.009,0.923,UWave,out,same recordings as UWaveGestureLibraryAll (one per family)

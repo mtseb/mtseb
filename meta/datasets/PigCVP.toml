@@ -1,0 +1,28 @@
+name = "PigCVP"
+description = "PigCVP: classification dataset of the UCR archive (archive problem type HEMODYNAMICS), 104 train and 208 test series."
+source = "tsml"
+archive = "UCR"
+types = ["Classification"]
+domain = "Health"
+signal = "Physical sensor"
+channels = "univariate"
+length = 2000
+revision = "zenodo:11197924"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/11197924"
+reference = "Dau et al. 2019, The UCR time series archive, doi:10.1109/JAS.2019.1911747"
+mentions = 118
+downloads = 1033
+decision = "out"
+reason = "same recordings as PigAirwayPressure (one per family)"
+
+[[files]]
+name = "PigCVP_TRAIN.ts"
+url = "https://zenodo.org/api/records/11197924/files/PigCVP_TRAIN.ts/content"
+checksum = "md5:69b14dce192f9e493a5f04fd6a279817"
+
+[[files]]
+name = "PigCVP_TEST.ts"
+url = "https://zenodo.org/api/records/11197924/files/PigCVP_TEST.ts/content"
+checksum = "md5:e75ed8b93f55964c6756e21e0bc689d1"

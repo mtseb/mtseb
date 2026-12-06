@@ -1,0 +1,28 @@
+name = "ECG200"
+description = "ECG200: classification dataset of the UCR archive (archive problem type ECG), 100 train and 100 test series."
+source = "tsml"
+archive = "UCR"
+types = ["Classification"]
+domain = "Health"
+signal = "ECG"
+channels = "univariate"
+length = 96
+revision = "zenodo:11186675"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/11186675"
+reference = "Dau et al. 2019, The UCR time series archive, doi:10.1109/JAS.2019.1911747"
+mentions = 596
+downloads = 5764
+decision = "in"
+reason = "v1 classification rank 1 by references"
+
+[[files]]
+name = "ECG200_TRAIN.ts"
+url = "https://zenodo.org/api/records/11186675/files/ECG200_TRAIN.ts/content"
+checksum = "md5:808875aeac1c358a90c630fe369327c4"
+
+[[files]]
+name = "ECG200_TEST.ts"
+url = "https://zenodo.org/api/records/11186675/files/ECG200_TEST.ts/content"
+checksum = "md5:8953289f83e417446f910f2a8653a782"

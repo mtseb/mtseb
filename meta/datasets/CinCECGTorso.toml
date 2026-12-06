@@ -1,0 +1,28 @@
+name = "CinCECGTorso"
+description = "CinCECGTorso: classification dataset of the UCR archive (archive problem type ECG), 40 train and 1380 test series."
+source = "tsml"
+archive = "UCR"
+types = ["Classification"]
+domain = "Health"
+signal = "ECG"
+channels = "univariate"
+length = 1639
+revision = "zenodo:11186247"
+license = "cc-by-4.0"
+license_use = "open"
+license_source = "https://zenodo.org/records/11186247"
+reference = "Dau et al. 2019, The UCR time series archive, doi:10.1109/JAS.2019.1911747"
+mentions = 208
+downloads = 1834
+decision = "out"
+reason = "saturated (HC2 0.993 >= 0.99)"
+
+[[files]]
+name = "CinCECGTorso_TRAIN.ts"
+url = "https://zenodo.org/api/records/11186247/files/CinCECGTorso_TRAIN.ts/content"
+checksum = "md5:dc463f0ad092b67a524a60c1350e99d7"
+
+[[files]]
+name = "CinCECGTorso_TEST.ts"
+url = "https://zenodo.org/api/records/11186247/files/CinCECGTorso_TEST.ts/content"
+checksum = "md5:484c9be60ea1fe807d5102e7a800c3b7"

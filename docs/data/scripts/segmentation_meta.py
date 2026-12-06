@@ -116,7 +116,12 @@ def main(tcpd: Path) -> None:
         "TCPD",
         [
             'name = "TCPD"',
-            f"description = {quote(f'Turing Change Point Dataset: {len(kept)} of 42 real-world series (lengths {min(lengths)} to {max(lengths)}; run_log has 2 channels, the rest 1), each annotated by up to 5 people. Left out: {excluded}.')}",
+            "description = "
+            + quote(
+                f"Turing Change Point Dataset: {len(kept)} of 42 real-world series "
+                f"(lengths {min(lengths)} to {max(lengths)}; run_log has 2 channels, "
+                f"the rest 1), each annotated by up to 5 people. Left out: {excluded}."
+            ),
             'source = "tcpd"',
             'archive = "TCPD"',
             'types = ["Segmentation"]',
@@ -127,11 +132,15 @@ def main(tcpd: Path) -> None:
             f'revision = "tcpd:{TCPD_COMMIT[:7]}"',
             'license = "per series, see description and docs/data/scripts/segmentation_meta.py"',
             'license_use = "open"',
-            'license_source = "https://github.com/alan-turing-institute/TCPD/tree/e8f19a3/datasets"',
-            'reference = "van den Burg and Williams 2020, An evaluation of change point detection algorithms, arXiv:2003.06222"',
+            'license_source = "https://github.com/alan-turing-institute/TCPD/tree/e8f19a3/'
+            'datasets"',
+            'reference = "van den Burg and Williams 2020, An evaluation of change point '
+            'detection algorithms, arXiv:2003.06222"',
             "mentions = 342",
             'decision = "out"',
-            "reason = \"dropped from v1 by the owner (2026-12-06): series too short for window embeddings (median about 300 points, 4 shorter than 48); kept here for a later version\"",
+            'reason = "dropped from v1 by the owner (2026-12-06): series too short for '
+            "window embeddings (median about 300 points, 4 shorter than 48); kept here "
+            'for a later version"',
         ],
         files,
         "margin_points = 5",
@@ -140,7 +149,8 @@ def main(tcpd: Path) -> None:
         "TSSB",
         [
             'name = "TSSB"',
-            'description = "Time Series Segmentation Benchmark: 75 univariate series made by joining UCR classes, length 240 to 20700, one annotation each."',
+            'description = "Time Series Segmentation Benchmark: 75 univariate series made '
+            'by joining UCR classes, length 240 to 20700, one annotation each."',
             'source = "tssb"',
             'archive = "UCR"',
             'types = ["Segmentation"]',
@@ -151,8 +161,10 @@ def main(tcpd: Path) -> None:
             f'revision = "tssb:{TSSB_COMMIT[:7]}"',
             'license = "BSD-3-Clause"',
             'license_use = "open"',
-            'license_source = "https://github.com/ermshaua/time-series-segmentation-benchmark/blob/e0c7a1f/LICENSE"',
-            'reference = "Schäfer, Ermshaus and Leser 2021, ClaSP: time series segmentation, CIKM (TSSB introduced there)"',
+            'license_source = "https://github.com/ermshaua/'
+            'time-series-segmentation-benchmark/blob/e0c7a1f/LICENSE"',
+            'reference = "Schäfer, Ermshaus and Leser 2021, ClaSP: time series '
+            'segmentation, CIKM (TSSB introduced there)"',
             "mentions = 78",
             'decision = "in"',
             'reason = "v1 segmentation; built from UCR, so a model that saw UCR has seen it"',
@@ -160,7 +172,8 @@ def main(tcpd: Path) -> None:
         [
             (
                 "tssb.csv.zip",
-                f"https://raw.githubusercontent.com/ermshaua/time-series-segmentation-benchmark/{TSSB_COMMIT}/tssb/datasets/tssb.csv.zip",
+                "https://raw.githubusercontent.com/ermshaua/time-series-segmentation-benchmark/"
+                f"{TSSB_COMMIT}/tssb/datasets/tssb.csv.zip",
                 "md5:a83d6533e46cb2c3b72be93bf1dab100",
             )
         ],
@@ -170,7 +183,9 @@ def main(tcpd: Path) -> None:
         "HAS",
         [
             'name = "HAS"',
-            'description = "Human Activity Segmentation challenge (ECML/PKDD 2023): 250 smartphone recordings, accelerometer and magnetometer (6 channels), length 340 to 41465, one annotation each."',
+            'description = "Human Activity Segmentation challenge (ECML/PKDD 2023): 250 '
+            "smartphone recordings, accelerometer and magnetometer (6 channels), length 340 "
+            'to 41465, one annotation each."',
             'source = "has"',
             'archive = "HAS"',
             'types = ["Segmentation"]',
@@ -181,8 +196,10 @@ def main(tcpd: Path) -> None:
             f'revision = "has:{HAS_COMMIT[:7]}"',
             'license = "CC BY-NC-SA 4.0"',
             'license_use = "research-only"',
-            'license_source = "https://github.com/patrickzib/human_activity_segmentation_challenge/blob/a77bf78/README.md"',
-            'reference = "Ermshaus et al. 2023, Human Activity Segmentation Challenge, ECML/PKDD 2023 discovery challenge"',
+            'license_source = "https://github.com/patrickzib/'
+            'human_activity_segmentation_challenge/blob/a77bf78/README.md"',
+            'reference = "Ermshaus et al. 2023, Human Activity Segmentation Challenge, '
+            'ECML/PKDD 2023 discovery challenge"',
             "mentions = 7",
             'decision = "in"',
             'reason = "v1 segmentation; only multivariate segmentation set with real annotations"',

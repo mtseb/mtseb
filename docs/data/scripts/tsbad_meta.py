@@ -34,33 +34,222 @@ REFERENCE = (
 # 0 = name is a common word, count not usable.
 SOURCES: dict[str, tuple[str, str, str, str, str, int]] = {
     "NAB": ("MIT", "open", "https://github.com/numenta/NAB", "Web/IT", "Count/Traffic", 799),
-    "SMD": ("MIT", "open", "https://github.com/NetManAIOps/OmniAnomaly", "Web/IT", "Count/Traffic", 1070),
-    "SMAP": ("BSD-3-Clause (Caltech/JPL)", "open", "https://github.com/khundman/telemanom", "Industry", "Physical sensor", 1024),
-    "MSL": ("BSD-3-Clause (Caltech/JPL)", "open", "https://github.com/khundman/telemanom", "Industry", "Physical sensor", 971),
-    "PSM": ("BSD-3-Clause", "open", "https://github.com/eBay/RANSynCoders", "Web/IT", "Count/Traffic", 645),
-    "TODS": ("Apache-2.0", "open", "https://github.com/datamllab/tods/tree/benchmark", "Synthetic", "Simulated", 606),
-    "Genesis": ("CC BY-NC-SA 4.0", "research-only", "https://www.kaggle.com/inIT-OWL/genesis-demonstrator-data-for-machine-learning", "Industry", "Physical sensor", 695),
-    "GECCO": ("CC BY 4.0", "open", "https://zenodo.org/records/3884398", "Environment", "Physical sensor", 381),
-    "MITDB": ("ODC-By 1.0", "open", "https://physionet.org/content/mitdb/1.0.0/", "Health", "ECG", 312),
-    "SVDB": ("ODC-By 1.0", "open", "https://physionet.org/content/svdb/1.0.0/", "Health", "ECG", 82),
-    "LTDB": ("ODC-By 1.0", "open", "https://physionet.org/content/ltdb/1.0.0/", "Health", "ECG", 50),
-    "Exathlon": ("Apache-2.0", "open", "https://github.com/exathlonbenchmark/exathlon", "Web/IT", "Count/Traffic", 142),
-    "Daphnet": ("CC BY 4.0", "open", "https://archive.ics.uci.edu/dataset/245/daphnet+freezing+of+gait", "Health", "Motion/IMU", 91),
-    "MGAB": ("CC0-1.0", "open", "https://github.com/MarkusThill/MGAB", "Synthetic", "Simulated", 51),
-    "CATSv2": ("CC BY 4.0", "open", "https://zenodo.org/records/8338435", "Synthetic", "Simulated", 28),
-    "OPPORTUNITY": ("CC BY 4.0", "open", "https://archive.ics.uci.edu/dataset/226/opportunity+activity+recognition", "Human activity", "Motion/IMU", 0),
-    "UCR": ("none stated", "out:no licence stated by the source", "https://wu.renjie.im/research/anomaly-benchmarks-are-flawed/", "Industry", "Physical sensor", 1314),
-    "YAHOO": ("Yahoo Webscope agreement", "out:access needs an agreement", "https://webscope.sandbox.yahoo.com/catalog.php?datatype=s&did=70", "Web/IT", "Count/Traffic", 1613),
-    "SWaT": ("request form", "out:access needs a request form", "https://itrust.sutd.edu.sg/itrust-labs_datasets/dataset_info/", "Industry", "Physical sensor", 1806),
-    "IOPS": ("none stated", "out:no licence stated by the source", "https://github.com/iopsai/iops", "Web/IT", "Count/Traffic", 0),
-    "WSD": ("none stated", "out:no licence stated by the source", "https://github.com/alumik/AnoTransfer-data", "Web/IT", "Count/Traffic", 107),
-    "SED": ("none stated", "out:no licence stated by the source", "https://helios2.mi.parisdescartes.fr/~themisp/SAND/", "Industry", "Physical sensor", 576),
-    "NEK": ("none stated", "out:no licence stated by the source", "https://github.com/CSTCloudOps/datasets", "Web/IT", "Count/Traffic", 46),
-    "Stock": ("WRDS subscription", "out:access needs a WRDS subscription", "https://wrds-www.wharton.upenn.edu/", "Finance", "Price/Volume", 0),
-    "Power": ("none stated", "out:no licence stated by the source", "https://link.springer.com/article/10.1007/s10115-006-0034-6", "Energy", "Electrical power", 0),
-    "GHL": ("none stated", "out:no licence stated by the source", "https://kas.pr/ics-research/dataset_ghl_1", "Industry", "Physical sensor", 55),
-    "CreditCard": ("none stated", "out:no licence stated by the source", "https://www.unb.ca/cic/datasets/ids-2017.html", "Web/IT", "Count/Traffic", 90),
-    "TAO": ("not in the TSB-AD licence table", "out:licence not checked yet", "https://www.pmel.noaa.gov/tao/", "Environment", "Physical sensor", 0),
+    "SMD": (
+        "MIT",
+        "open",
+        "https://github.com/NetManAIOps/OmniAnomaly",
+        "Web/IT",
+        "Count/Traffic",
+        1070,
+    ),
+    "SMAP": (
+        "BSD-3-Clause (Caltech/JPL)",
+        "open",
+        "https://github.com/khundman/telemanom",
+        "Industry",
+        "Physical sensor",
+        1024,
+    ),
+    "MSL": (
+        "BSD-3-Clause (Caltech/JPL)",
+        "open",
+        "https://github.com/khundman/telemanom",
+        "Industry",
+        "Physical sensor",
+        971,
+    ),
+    "PSM": (
+        "BSD-3-Clause",
+        "open",
+        "https://github.com/eBay/RANSynCoders",
+        "Web/IT",
+        "Count/Traffic",
+        645,
+    ),
+    "TODS": (
+        "Apache-2.0",
+        "open",
+        "https://github.com/datamllab/tods/tree/benchmark",
+        "Synthetic",
+        "Simulated",
+        606,
+    ),
+    "Genesis": (
+        "CC BY-NC-SA 4.0",
+        "research-only",
+        "https://www.kaggle.com/inIT-OWL/genesis-demonstrator-data-for-machine-learning",
+        "Industry",
+        "Physical sensor",
+        695,
+    ),
+    "GECCO": (
+        "CC BY 4.0",
+        "open",
+        "https://zenodo.org/records/3884398",
+        "Environment",
+        "Physical sensor",
+        381,
+    ),
+    "MITDB": (
+        "ODC-By 1.0",
+        "open",
+        "https://physionet.org/content/mitdb/1.0.0/",
+        "Health",
+        "ECG",
+        312,
+    ),
+    "SVDB": (
+        "ODC-By 1.0",
+        "open",
+        "https://physionet.org/content/svdb/1.0.0/",
+        "Health",
+        "ECG",
+        82,
+    ),
+    "LTDB": (
+        "ODC-By 1.0",
+        "open",
+        "https://physionet.org/content/ltdb/1.0.0/",
+        "Health",
+        "ECG",
+        50,
+    ),
+    "Exathlon": (
+        "Apache-2.0",
+        "open",
+        "https://github.com/exathlonbenchmark/exathlon",
+        "Web/IT",
+        "Count/Traffic",
+        142,
+    ),
+    "Daphnet": (
+        "CC BY 4.0",
+        "open",
+        "https://archive.ics.uci.edu/dataset/245/daphnet+freezing+of+gait",
+        "Health",
+        "Motion/IMU",
+        91,
+    ),
+    "MGAB": (
+        "CC0-1.0",
+        "open",
+        "https://github.com/MarkusThill/MGAB",
+        "Synthetic",
+        "Simulated",
+        51,
+    ),
+    "CATSv2": (
+        "CC BY 4.0",
+        "open",
+        "https://zenodo.org/records/8338435",
+        "Synthetic",
+        "Simulated",
+        28,
+    ),
+    "OPPORTUNITY": (
+        "CC BY 4.0",
+        "open",
+        "https://archive.ics.uci.edu/dataset/226/opportunity+activity+recognition",
+        "Human activity",
+        "Motion/IMU",
+        0,
+    ),
+    "UCR": (
+        "none stated",
+        "out:no licence stated by the source",
+        "https://wu.renjie.im/research/anomaly-benchmarks-are-flawed/",
+        "Industry",
+        "Physical sensor",
+        1314,
+    ),
+    "YAHOO": (
+        "Yahoo Webscope agreement",
+        "out:access needs an agreement",
+        "https://webscope.sandbox.yahoo.com/catalog.php?datatype=s&did=70",
+        "Web/IT",
+        "Count/Traffic",
+        1613,
+    ),
+    "SWaT": (
+        "request form",
+        "out:access needs a request form",
+        "https://itrust.sutd.edu.sg/itrust-labs_datasets/dataset_info/",
+        "Industry",
+        "Physical sensor",
+        1806,
+    ),
+    "IOPS": (
+        "none stated",
+        "out:no licence stated by the source",
+        "https://github.com/iopsai/iops",
+        "Web/IT",
+        "Count/Traffic",
+        0,
+    ),
+    "WSD": (
+        "none stated",
+        "out:no licence stated by the source",
+        "https://github.com/alumik/AnoTransfer-data",
+        "Web/IT",
+        "Count/Traffic",
+        107,
+    ),
+    "SED": (
+        "none stated",
+        "out:no licence stated by the source",
+        "https://helios2.mi.parisdescartes.fr/~themisp/SAND/",
+        "Industry",
+        "Physical sensor",
+        576,
+    ),
+    "NEK": (
+        "none stated",
+        "out:no licence stated by the source",
+        "https://github.com/CSTCloudOps/datasets",
+        "Web/IT",
+        "Count/Traffic",
+        46,
+    ),
+    "Stock": (
+        "WRDS subscription",
+        "out:access needs a WRDS subscription",
+        "https://wrds-www.wharton.upenn.edu/",
+        "Finance",
+        "Price/Volume",
+        0,
+    ),
+    "Power": (
+        "none stated",
+        "out:no licence stated by the source",
+        "https://link.springer.com/article/10.1007/s10115-006-0034-6",
+        "Energy",
+        "Electrical power",
+        0,
+    ),
+    "GHL": (
+        "none stated",
+        "out:no licence stated by the source",
+        "https://kas.pr/ics-research/dataset_ghl_1",
+        "Industry",
+        "Physical sensor",
+        55,
+    ),
+    "CreditCard": (
+        "none stated",
+        "out:no licence stated by the source",
+        "https://www.unb.ca/cic/datasets/ids-2017.html",
+        "Web/IT",
+        "Count/Traffic",
+        90,
+    ),
+    "TAO": (
+        "not in the TSB-AD licence table",
+        "out:licence not checked yet",
+        "https://www.pmel.noaa.gov/tao/",
+        "Environment",
+        "Physical sensor",
+        0,
+    ),
 }
 
 
@@ -72,11 +261,13 @@ def quote(text: str) -> str:
 def main(eva_u: Path, eva_m: Path) -> None:
     """Write one TOML per (source, variant) that has evaluation series."""
     evaluation = {
-        variant: {row["file_name"] for row in csv.DictReader(path.open())}
+        variant: {row["file_name"] for row in csv.DictReader(path.read_text().splitlines())}
         for variant, path in (("U", eva_u), ("M", eva_m))
     }
     groups: dict[tuple[str, str], list[dict[str, str]]] = {}
-    for row in csv.DictReader(Path("docs/data/tsbad-stats.tsv").open(), delimiter="\t"):
+    with Path("docs/data/tsbad-stats.tsv").open(newline="") as handle:
+        stats = list(csv.DictReader(handle, delimiter="\t"))
+    for row in stats:
         if row["file_name"] in evaluation[row["variant"]]:
             groups.setdefault((row["source"], row["variant"]), []).append(row)
     OUT.mkdir(parents=True, exist_ok=True)
@@ -93,7 +284,11 @@ def main(eva_u: Path, eva_m: Path) -> None:
         eva = f"TSB-AD-{variant}-Eva.csv"
         lines = [
             f"name = {quote(name)}",
-            f"description = {quote(f'{source} series of TSB-AD-{variant}: {len(rows)} evaluation series, length {min(lengths)} to {max(lengths)}.')}",
+            "description = "
+            + quote(
+                f"{source} series of TSB-AD-{variant}: {len(rows)} evaluation series, "
+                f"length {min(lengths)} to {max(lengths)}."
+            ),
             'source = "tsbad"',
             'archive = "TSB-AD"',
             'types = ["Anomaly"]',

@@ -182,22 +182,28 @@ def quote(text: str) -> str:
     return json.dumps(text, ensure_ascii=False)
 
 
+def rows(path: Path, delimiter: str = ",") -> list[dict[str, str]]:
+    """Read a CSV or TSV file into a list of row dicts."""
+    with path.open(newline="") as handle:
+        return list(csv.DictReader(handle, delimiter=delimiter))
+
+
 def main() -> None:
     """Write one TOML per reviewed dataset."""
     records = {r["name"]: r for r in json.loads((DATA / "zenodo-tsml.json").read_text())}
-    problem = {r["Dataset"]: r["Type"] for r in csv.DictReader(open(DATA / "aeon-problem-types.csv"))}
-    sizes = {r["dataset"]: r for r in csv.DictReader(open(DATA / "classification.csv"))}
-    sizes |= {r["dataset"]: r for r in csv.DictReader(open(DATA / "regression.csv"))}
-    ranking = {(r["task"], r["dataset"]): r for r in csv.DictReader(open(DATA / "ranking.csv"))}
+    problem = {r["Dataset"]: r["Type"] for r in rows(DATA / "aeon-problem-types.csv")}
+    sizes = {r["dataset"]: r for r in rows(DATA / "classification.csv")}
+    sizes |= {r["dataset"]: r for r in rows(DATA / "regression.csv")}
+    ranking = {(r["task"], r["dataset"]): r for r in rows(DATA / "ranking.csv")}
     downloads = {
         r["dataset"]: int(r["unique_downloads"])
-        for r in csv.DictReader(open(DATA / "popularity.tsv"), delimiter="\t")
+        for r in rows(DATA / "popularity.tsv", "\t")
         if r["unique_downloads"]
     }
     picked: dict[str, list[tuple[str, int]]] = {}
-    for row in csv.DictReader(open(DATA / "selection-v1-top50.csv")):
+    for row in rows(DATA / "selection-v1-top50.csv"):
         picked.setdefault(row["dataset"], []).append((row["type"], int(row["rank"])))
-    regression_set = {r["dataset"] for r in csv.DictReader(open(DATA / "regression.csv"))}
+    regression_set = {r["dataset"] for r in rows(DATA / "regression.csv")}
     OUT.mkdir(parents=True, exist_ok=True)
     missing = []
     for name, size in sorted(sizes.items()):
@@ -246,10 +252,10 @@ def main() -> None:
             f"signal = {quote(signal)}",
             f"channels = {quote('univariate' if int(size['channels']) == 1 else 'multivariate')}",
             f"length = {int(size['length'])}",
-            f"revision = {quote(f'zenodo:{record['id']}')}",
+            f"revision = {quote(f'zenodo:{record["id"]}')}",
             f"license = {quote(record['license'])}",
             'license_use = "open"',
-            f"license_source = {quote(f'https://zenodo.org/records/{record['id']}')}",
+            f"license_source = {quote(f'https://zenodo.org/records/{record["id"]}')}",
             f"reference = {quote(reference)}",
             f"mentions = {int(rank['mentions'])}",
         ]

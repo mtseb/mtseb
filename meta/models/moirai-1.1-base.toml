@@ -1,0 +1,20 @@
+name = "moirai-1.1-base"
+family = "Moirai"
+wrapper = "moirai-1"
+hf_id = "Salesforce/moirai-1.1-R-base"
+revision = "a0358780de4cdd7ac7963b12ae9985d225d55026"
+release_date = "unknown"
+embed_dim = 768
+# context not in config.json: conservative value, longer input resampled
+context_length = 2048
+is_univariate = true
+layer = "encoder output, context tokens (patch 16)"
+pooling = "mean"
+long_input = "resample"
+venv = "tsfm-embed-moirai"
+license = "unknown"
+open_weights = true
+reference = "https://huggingface.co/Salesforce/moirai-1.1-R-base"
+training_datasets = ["Monash", "GIFT-Eval"]
+is_training_disclosed = true
+training_note = "Moirai paper (arXiv 2402.02592): LOTSA, which holds Monash and GIFT-Eval test series."

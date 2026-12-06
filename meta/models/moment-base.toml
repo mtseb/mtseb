@@ -1,0 +1,19 @@
+name = "moment-base"
+family = "MOMENT"
+wrapper = "moment"
+hf_id = "AutonLab/MOMENT-1-base"
+revision = "5e44b0ea26376a176360f87831124e018f876d96"
+release_date = "unknown"
+embed_dim = 768
+context_length = 512
+is_univariate = true
+layer = "T5 encoder last_hidden_state (embedding task)"
+pooling = "mean"
+long_input = "resample"
+venv = "tsfm-embed"
+license = "unknown"
+open_weights = true
+reference = "https://huggingface.co/AutonLab/MOMENT-1-base"
+training_datasets = ["UCR", "UEA", "Monash", "GIFT-Eval", "Daphnet-M", "Daphnet-U", "Genesis-M", "MGAB-U", "MITDB-M", "MITDB-U", "MSL-M", "MSL-U", "NAB-U", "OPPORTUNITY-M", "OPPORTUNITY-U", "SMAP-M", "SMAP-U", "SMD-M", "SMD-U", "SVDB-M", "SVDB-U"]
+is_training_disclosed = true
+training_note = "MOMENT paper (arXiv 2402.03885, Sec. 3.1): Time Series Pile = train parts of UCR/UEA, Monash, Informer, TSB-UAD."

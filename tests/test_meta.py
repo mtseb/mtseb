@@ -157,3 +157,25 @@ def test_read_model_meta_rejects_bool_as_integer(tmp_path: Path) -> None:
     )
     with pytest.raises(MetadataError, match="embed_dim"):
         read_model_meta(write(tmp_path, "m", text))
+
+
+def test_every_model_file_names_a_known_wrapper_and_full_revision() -> None:
+    from mtseb.models import WRAPPERS
+
+    for meta in read_all_models():
+        assert meta.wrapper in WRAPPERS, meta.name
+        if meta.hf_id:
+            assert len(meta.revision) == 40, f"{meta.name}: pin the full commit hash"
+            assert meta.venv.startswith("tsfm-embed"), meta.name
+
+
+# Collections a model can have seen that are not MTSEB datasets or archives yet.
+OUTSIDE_COLLECTIONS = {"Monash", "GIFT-Eval"}
+
+
+def test_every_listed_training_dataset_exists() -> None:
+    datasets = read_all_datasets()
+    known = {meta.name for meta in datasets} | {meta.archive for meta in datasets}
+    for meta in read_all_models():
+        unknown = set(meta.training_datasets) - known - OUTSIDE_COLLECTIONS
+        assert not unknown, f"{meta.name}: unknown training datasets {sorted(unknown)}"

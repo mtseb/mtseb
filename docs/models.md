@@ -60,7 +60,21 @@ GPU machine: one finite vector of the declared size per series, the same vectors
 input, no batch effects, no collapsed vectors, channels joined in order, short and long input
 handled as declared.
 
+## Input rules (owner, 2026-12-06)
+
+- Each model gets the raw series and applies its own scaling.
+- Univariate models encode each channel alone; the channel vectors are joined in order.
+- A series longer than the model's context is linearly resampled to the context length.
+- Kronos is out of v1: it needs OHLCV input, which the general datasets do not have. v1 has
+  50 foundation models and 3 baselines.
+
 ## Open points for MTSEB
 
-- The 093 adapters were built for univariate 1-minute price windows. MTSEB needs multichannel input and long series (see pipelines.md, shared step).
-- Kronos needs OHLCV input, so on general datasets it gets close-only input, or it is limited to the finance tasks.
+- Licence, release date and parameter count are "unknown" in `meta/models/` until they are
+  read from the Hugging Face cards on the GPU machine.
+- Context length is not in the config of Moirai, t0, Toto and TimesFM 3.0: set to 2048 for
+  now (longer input is resampled), to be checked against each paper.
+- Pretraining data of TimesFM 2.5, TimesFM 3.0 and FlowState is not audited yet: their
+  evaluations show as unknown.
+- Random-init versions of the foundation models are not implemented yet.
+- The baselines run in the project venv, named `mtseb` under `$MTSEB_VENVS`.

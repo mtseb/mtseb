@@ -1,0 +1,20 @@
+name = "t0-alpha"
+family = "t0"
+wrapper = "t0"
+hf_id = "theforecastingcompany/t0-alpha"
+revision = "741927847fe02367624749bb9290b2f09f128e7d"
+release_date = "unknown"
+embed_dim = 512
+# context not in config.json: conservative value, longer input resampled
+context_length = 2048
+is_univariate = true
+layer = "transformer output over the context"
+pooling = "mean"
+long_input = "resample"
+venv = "tsfm-embed"
+license = "unknown"
+open_weights = true
+reference = "https://huggingface.co/theforecastingcompany/t0-alpha"
+training_datasets = []
+is_training_disclosed = false
+training_note = "t0 card and TeX source: corpus not disclosed (t0-beta/gamma use the GIFT-Eval train part, not the test part)."

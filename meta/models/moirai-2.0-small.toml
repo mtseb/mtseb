@@ -1,0 +1,20 @@
+name = "moirai-2.0-small"
+family = "Moirai"
+wrapper = "moirai-2"
+hf_id = "Salesforce/moirai-2.0-R-small"
+revision = "30f43ff08c8494f4943ae1521e9d4e94a0fbb389"
+release_date = "unknown"
+embed_dim = 384
+# context not in config.json: conservative value, longer input resampled
+context_length = 2048
+is_univariate = true
+layer = "encoder output, before out_proj"
+pooling = "mean"
+long_input = "resample"
+venv = "tsfm-embed-moirai"
+license = "unknown"
+open_weights = true
+reference = "https://huggingface.co/Salesforce/moirai-2.0-R-small"
+training_datasets = ["Monash"]
+is_training_disclosed = true
+training_note = "Moirai 2.0 paper: GIFT-Eval Pretrain (not the test part), Chronos data, synthetic."

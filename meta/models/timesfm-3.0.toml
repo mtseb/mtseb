@@ -1,0 +1,20 @@
+name = "timesfm-3.0"
+family = "TimesFM"
+wrapper = "timesfm-3.0"
+hf_id = "google/timesfm-3.0-pytorch"
+revision = "297aa8f81ab7e152fa70c00de64e2da596d50572"
+release_date = "unknown"
+embed_dim = 1280
+# context not in config.json: conservative value, longer input resampled
+context_length = 2048
+is_univariate = true
+layer = "transformer_stack output, before output_head"
+pooling = "mean"
+long_input = "resample"
+venv = "tsfm-embed"
+license = "unknown"
+open_weights = true
+reference = "https://huggingface.co/google/timesfm-3.0-pytorch"
+training_datasets = []
+is_training_disclosed = false
+training_note = "Not yet audited (open item): the training data of this release is not checked against MTSEB, so its evaluations are marked unknown."

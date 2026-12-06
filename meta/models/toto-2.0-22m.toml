@@ -1,0 +1,20 @@
+name = "toto-2.0-22m"
+family = "Toto"
+wrapper = "toto-2"
+hf_id = "Datadog/Toto-2.0-22m"
+revision = "685e4ae3e2be8d8998025e53dd98e7fdcb296a89"
+release_date = "unknown"
+embed_dim = 512
+# context not in config.json: conservative value, longer input resampled
+context_length = 2048
+is_univariate = true
+layer = "transformer output, input of output_head"
+pooling = "mean"
+long_input = "resample"
+venv = "tsfm-embed"
+license = "unknown"
+open_weights = true
+reference = "https://huggingface.co/Datadog/Toto-2.0-22m"
+training_datasets = []
+is_training_disclosed = true
+training_note = "Toto 2.0 card: synthetic data and Datadog internal observability data only."

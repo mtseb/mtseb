@@ -1,6 +1,7 @@
 """End to end: a tsml-format dataset on disk, the Raw baseline, one result file."""
 
 import json
+import logging
 from pathlib import Path
 
 import numpy as np
@@ -67,3 +68,24 @@ def test_cached_and_uncached_runs_give_the_same_scores(tmp_path: Path, task: Tas
         cache_folder=tmp_path / "cache",
     )
     assert plain.scores == cached.scores
+
+
+def test_a_failing_task_is_logged_and_the_others_still_run(
+    tmp_path: Path, task: Task, caplog: pytest.LogCaptureFixture
+) -> None:
+    broken = Task(dataset=make_dataset_meta(name="Broken"), type=TaskType.CLASSIFICATION)
+    model = Raw(make_model_meta())
+    with caplog.at_level(logging.INFO, logger="mtseb._evaluate"):
+        results = evaluate(
+            model,
+            [broken, task],
+            data_folder=tmp_path / "data",
+            results_folder=tmp_path / "results",
+        )
+    assert [result.task_name for result in results] == [task.name]
+    folder = tmp_path / "results" / "raw" / "v1"
+    assert (folder / f"{task.name}.json").exists()
+    assert not (folder / f"{broken.name}.json").exists()
+    failure = next(r for r in caplog.records if r.getMessage() == f"{broken.name}: failed")
+    assert failure.exc_info is not None
+    assert caplog.records[-1].getMessage() == f"1 tasks failed: {broken.name}"

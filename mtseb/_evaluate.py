@@ -95,7 +95,8 @@ def evaluate(
     """Evaluate a model on tasks; write one JSON file per task, as mteb does.
 
     A task whose result file already exists is read back and not run again, unless
-    ``overwrite`` is set.
+    ``overwrite`` is set. A task that raises is logged with its traceback and skipped
+    (no result file is written); the other tasks still run.
 
     Parameters
     ----------
@@ -115,10 +116,11 @@ def evaluate(
     Returns
     -------
     list[TaskResult]
-        One result per task, in the order of ``tasks``.
+        One result per task that did not fail, in the order of ``tasks``.
     """
     write_model_meta(model.meta, results_folder)
     results = []
+    failed: list[str] = []
     for task in tasks:
         path = result_path(results_folder, model.meta, task)
         if path.exists() and not overwrite:
@@ -126,7 +128,14 @@ def evaluate(
             results.append(read_result(path))
             continue
         logger.info("%s: running", task.name)
-        result = evaluate_task(model, task, data_folder=data_folder, cache_folder=cache_folder)
+        try:
+            result = evaluate_task(model, task, data_folder=data_folder, cache_folder=cache_folder)
+        except Exception:
+            logger.exception("%s: failed", task.name)
+            failed.append(task.name)
+            continue
         write_result(result, path)
         results.append(result)
+    if failed:
+        logger.error("%d tasks failed: %s", len(failed), ", ".join(failed))
     return results

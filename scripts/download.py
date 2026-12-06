@@ -4,7 +4,8 @@ Usage:
     python scripts/download.py                 # every dataset that is in
     python scripts/download.py ECG200 FordA    # only these datasets
 
-Files go to $MTSEB_DATA/<source>/. TCPD cannot be downloaded: build it with TCPD's own
+Files go to data/<source>/ inside the repository, or to $MTSEB_DATA/<source>/ if that
+variable is set. TCPD cannot be downloaded: build it with TCPD's own
 ``make export`` and copy the JSON files there (docs/data/sources.md).
 """
 
@@ -16,7 +17,8 @@ from pathlib import Path
 
 from mtseb._meta import Decision, read_all_datasets
 from mtseb.datasets import download
-from mtseb.errors import EnvironmentMismatchError
+
+REPOSITORY = Path(__file__).resolve().parent.parent
 
 
 def main() -> int:
@@ -25,9 +27,7 @@ def main() -> int:
     )
     parser.add_argument("names", nargs="*", help="dataset names; default: every dataset that is in")
     arguments = parser.parse_args()
-    data_folder = os.environ.get("MTSEB_DATA")
-    if not data_folder:
-        raise EnvironmentMismatchError("set MTSEB_DATA to an absolute folder (see README)")
+    data_folder = Path(os.environ.get("MTSEB_DATA") or REPOSITORY / "data")
 
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(message)s")
     datasets = [meta for meta in read_all_datasets() if meta.decision is Decision.IN]
@@ -38,7 +38,7 @@ def main() -> int:
         if missing:
             parser.error(f"unknown or excluded datasets: {sorted(missing)}")
     for meta in datasets:
-        download(meta, Path(data_folder))
+        download(meta, data_folder)
     return 0
 
 

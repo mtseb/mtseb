@@ -3,9 +3,10 @@
 1. A secret never enters code, git, an agent's memory or a log. It is read only from an
    environment variable or the system keyring.
 2. `.env` is in `.gitignore`. `.env.example` lists the key names, with no values.
-3. Data, model weights, embeddings and results never enter this repository. They live in
-   folders outside git, named by the environment variables that the README documents. Results
-   go to a separate results repository, as in mteb.
+3. Data, model weights, embeddings and results are never committed to this repository. Data,
+   embeddings and results live in `data/`, `cache/` and `results/` inside the repository,
+   which `.gitignore` excludes (the README says how to move them elsewhere). `results/` is a
+   clone of the separate results repository, github.com/mtseb/results, as in mteb.
 4. Sample data that a test needs lives in `tests/fixtures/`, small and documented.
 5. Every dataset records its licence. A dataset whose licence forbids redistribution is never
    re-uploaded; the benchmark downloads it from its source.

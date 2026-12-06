@@ -6,8 +6,9 @@ Usage:
     python scripts/run.py --model chronos-bolt-small --test  # the model's contract tests
 
 Each model names its venv in meta/models/<name>.toml. If this script runs in another
-interpreter, it starts itself again with ``$MTSEB_VENVS/<venv>/bin/python``. Folders come
-from the environment variables MTSEB_DATA, MTSEB_RESULTS and MTSEB_CACHE (see README).
+interpreter, it starts itself again with ``$MTSEB_VENVS/<venv>/bin/python``. Data, results
+and cache live in data/, results/ and cache/ inside the repository; the environment variables
+MTSEB_DATA, MTSEB_RESULTS and MTSEB_CACHE override them (see README).
 """
 
 import argparse
@@ -29,6 +30,12 @@ def folder_from_environment(name: str) -> Path:
     if not value:
         raise EnvironmentMismatchError(f"set {name} to an absolute folder (see README)")
     return Path(value)
+
+
+def folder_or_default(name: str, default: str) -> Path:
+    """The folder named by environment variable ``name``, else ``<repository>/<default>``."""
+    value = os.environ.get(name)
+    return Path(value) if value else REPOSITORY / default
 
 
 def model_python(venv: str) -> Path:
@@ -68,9 +75,9 @@ def main() -> int:
     mtseb.evaluate(
         mtseb.get_model(meta.name),
         tasks,
-        data_folder=folder_from_environment("MTSEB_DATA"),
-        results_folder=folder_from_environment("MTSEB_RESULTS"),
-        cache_folder=folder_from_environment("MTSEB_CACHE"),
+        data_folder=folder_or_default("MTSEB_DATA", "data"),
+        results_folder=folder_or_default("MTSEB_RESULTS", "results"),
+        cache_folder=folder_or_default("MTSEB_CACHE", "cache"),
         overwrite=arguments.overwrite,
     )
     return 0

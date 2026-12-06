@@ -32,20 +32,30 @@ From the command line, each model runs in its own virtual environment:
 python scripts/download.py                     # every dataset, checksum-checked
 python scripts/run.py --model raw              # all MTSEB(v1) tasks
 python scripts/run.py --model raw --test       # the model's contract tests (GPU models: owner's OK)
-python scripts/leaderboard.py $MTSEB_RESULTS leaderboard.csv
+python scripts/leaderboard.py results leaderboard.csv
 ```
 
 ## Folders and environment variables
 
-Data, embeddings and results never enter this repository. Set these variables (see
-`.env.example`):
+Data, embeddings and results live in three folders inside the repository: `data/`,
+`cache/` and `results/`. All three are in `.gitignore`, so git never sees them, and data is
+never committed. `results/` is its own git repository, a clone of
+[github.com/mtseb/results](https://github.com/mtseb/results):
 
-| Variable | Holds |
-|---|---|
-| `MTSEB_DATA` | downloaded datasets, one folder per source |
-| `MTSEB_CACHE` | cached embeddings: `embeddings/<model>/<revision>/<dataset>/<key>.npy` |
-| `MTSEB_RESULTS` | the results repository: `<model>/<revision>/<task>.json` and `model_meta.json` |
-| `MTSEB_VENVS` | one virtual environment per model, named in its metadata file |
+```bash
+git clone git@github.com:mtseb/results.git results
+mkdir -p data cache
+```
+
+| Folder | Holds | Override with |
+|---|---|---|
+| `data/` | downloaded datasets, one folder per source | `MTSEB_DATA` |
+| `cache/` | cached embeddings: `embeddings/<model>/<revision>/<dataset>/<key>.npy` | `MTSEB_CACHE` |
+| `results/` | the results repository: `<model>/<revision>/<task>.json` and `model_meta.json` | `MTSEB_RESULTS` |
+
+The three variables are optional; set one only to keep that folder somewhere else. One
+variable is required: `MTSEB_VENVS`, the folder that holds one virtual environment per
+model, named in its metadata file (see `.env.example`).
 
 ## Repository
 

@@ -46,7 +46,9 @@ class Catch22:
     def _embed(self, rows: np.ndarray) -> np.ndarray:
         from aeon.transformations.collection.feature_based import Catch22 as AeonCatch22
 
-        series = resample(z_normalize(rows), RESAMPLED_LENGTH)[:, np.newaxis, :]
+        # float64 always: resampling gives float64, but a float32 series that already has
+        # 512 points is passed through, and aeon's numba code needs one dtype.
+        series = resample(z_normalize(rows.astype(np.float64)), RESAMPLED_LENGTH)[:, np.newaxis, :]
         features = AeonCatch22(replace_nans=True).fit_transform(series)
         return np.asarray(features, dtype=np.float32)
 
@@ -79,7 +81,9 @@ class MiniRocket:
         return f"MiniRocket(seed={self.seed})"
 
     def _embed(self, rows: np.ndarray) -> np.ndarray:
-        series = resample(z_normalize(rows), RESAMPLED_LENGTH)[:, np.newaxis, :]
+        # float64 always: resampling gives float64, but a float32 series that already has
+        # 512 points is passed through, and aeon's numba code needs one dtype.
+        series = resample(z_normalize(rows.astype(np.float64)), RESAMPLED_LENGTH)[:, np.newaxis, :]
         return np.asarray(self._transform.transform(series), dtype=np.float32)
 
     def encode(self, x: np.ndarray) -> np.ndarray:

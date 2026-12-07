@@ -102,3 +102,13 @@ def test_encode_in_batches_gives_multivariate_models_all_channels() -> None:
     )
     assert seen == [(2, 3, 4), (2, 3, 4), (1, 3, 4)]
     assert vectors.shape == (5, 12)
+
+
+@pytest.mark.parametrize("kind", [Catch22, MiniRocket])
+def test_float32_series_of_the_resampled_length_work(kind: type) -> None:
+    # Such series skip resampling; aeon's catch22 failed on them while they stayed float32.
+    x = np.random.default_rng(0).standard_normal((3, 1, 512)).astype(np.float32)
+    x[0, 0, 100] = 25.0
+    vectors = kind(make_model_meta()).encode(x)
+    assert np.isfinite(vectors).all()
+    np.testing.assert_allclose(vectors, kind(make_model_meta()).encode(x.astype(np.float64)))

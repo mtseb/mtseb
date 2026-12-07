@@ -8,6 +8,7 @@ import json
 from dataclasses import asdict, dataclass
 from pathlib import Path
 
+from mtseb._files import write_durably
 from mtseb._meta import ModelMeta, Task
 
 
@@ -44,11 +45,10 @@ def result_path(folder: Path, model: ModelMeta, task: Task) -> Path:
 
 
 def write_result(result: TaskResult, path: Path) -> None:
-    """Write a result as indented JSON, replacing the file in one step."""
+    """Write a result as indented JSON, replacing the file in one durable step."""
     path.parent.mkdir(parents=True, exist_ok=True)
-    part = path.with_suffix(".part")
-    part.write_text(json.dumps(asdict(result), indent=2) + "\n")
-    part.replace(path)
+    text = json.dumps(asdict(result), indent=2) + "\n"
+    write_durably(path, lambda file: file.write(text.encode()))
 
 
 def read_result(path: Path) -> TaskResult:

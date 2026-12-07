@@ -12,6 +12,7 @@ from pathlib import Path
 
 import numpy as np
 
+from mtseb._files import write_durably
 from mtseb.errors import CacheError
 from mtseb.models import Encoder
 
@@ -71,10 +72,8 @@ class EmbeddingCache:
             return np.load(vectors_path)
         vectors = self.encoder.encode(x)
         self.folder.mkdir(parents=True, exist_ok=True)
-        part = vectors_path.with_suffix(".part.npy")
-        np.save(part, vectors)
-        info_path.write_text(
-            json.dumps({"input_fingerprint": input_fingerprint, "shape": list(vectors.shape)})
-        )
-        part.replace(vectors_path)
+        info = json.dumps({"input_fingerprint": input_fingerprint, "shape": list(vectors.shape)})
+        # The info file first: the vectors file is what marks an entry as present.
+        write_durably(info_path, lambda file: file.write(info.encode()))
+        write_durably(vectors_path, lambda file: np.save(file, vectors))
         return vectors

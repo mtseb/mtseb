@@ -77,8 +77,13 @@ def point_scores(scores: np.ndarray, starts: np.ndarray, window: int, length: in
 
 
 def score_anomaly(labels: np.ndarray, scores: np.ndarray, period: int) -> dict[str, float]:
-    """Return VUS-PR (main score, buffer up to one period, as TSB-AD) and AUC-PR."""
-    from aeon.benchmarking.metrics.anomaly_detection import pr_auc_score, range_pr_vus_score
+    """Return VUS-PR (main score, buffer up to one period, as TSB-AD) and AUC-PR.
+
+    VUS-PR is aeon's ``range_pr_vus_score`` computed faster in ``_vus`` (same values).
+    """
+    from aeon.benchmarking.metrics.anomaly_detection import pr_auc_score
+
+    from mtseb.pipelines._vus import range_pr_vus_score
 
     return {
         "vus_pr": float(range_pr_vus_score(labels, scores, max_buffer_size=period)),

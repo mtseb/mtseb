@@ -33,7 +33,7 @@ description: How benchmark runs are done on the GPU machine - queue order, verif
 ## Environments
 
 - `MTSEB_VENVS` must point to the folder of model venvs.
-- Model venvs are copies named `<venv>-mtseb` with `numpy<2.5`; the original venvs are left
+- Model venvs are copies named after the model family (granite, moirai, timesfm1, toto, fincast), with `numpy<2.5`; the original `tsfm-embed*` venvs are left
   unchanged. Each `meta/models/<name>.toml` names its venv.
 
 ## Safety
